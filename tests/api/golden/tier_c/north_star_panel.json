@@ -1,0 +1,92 @@
+{
+ "contributions": {
+  "monthly_series": [
+   {
+    "amount": 20310.39,
+    "month": "2026-03"
+   },
+   {
+    "amount": 49000.0,
+    "month": "2026-10"
+   },
+   {
+    "amount": 5000.0,
+    "month": "2026-01"
+   },
+   {
+    "amount": 9900.0,
+    "month": "2026-02"
+   }
+  ],
+  "trailing_12m_sum": 84210.39,
+  "unclassified_count": 6,
+  "ytd_sum": 84210.39
+ },
+ "glide_path": {
+  "assumptions": {
+   "current_nw": 173834.72,
+   "current_run_rate_monthly": 6053.13,
+   "expected_return": 0.05,
+   "goal_id": 2,
+   "goal_name": "Retirement (persona)",
+   "goal_source": "goals",
+   "month_count": 12,
+   "monthly_contribution": 0.0,
+   "note": "deterministic compounding; all inputs are assumptions, not forecasts",
+   "nw_basis": "liquid (rebalanceable) assets",
+   "return_basis": "assumption",
+   "run_rate_basis": "(月度收支 net_external_ttm + RSU retained-in-window) / 12 (ADR-025 §5.2)",
+   "run_rate_status": "available",
+   "target": 3000000.0,
+   "trailing_twr_pct": null,
+   "twr_basis": "long-run assumption: north_star.long_run_return",
+   "volatility": 0.12,
+   "window_end": "2026-10-31",
+   "window_start": "2025-10-31"
+  },
+  "headline": {
+   "contribution_monthly": 6053.13,
+   "scenario_used": "current_run_rate",
+   "years_to_target": 20.38
+  },
+  "reachable": true,
+  "required_cagr_grid": [
+   {
+    "horizon_years": 10,
+    "required_cagr_pct": {
+     "current_run_rate": 19.34,
+     "scenario": 32.95,
+     "zero": 32.95
+    }
+   },
+   {
+    "horizon_years": 15,
+    "required_cagr_pct": {
+     "current_run_rate": 9.53,
+     "scenario": 20.91,
+     "zero": 20.91
+    }
+   },
+   {
+    "horizon_years": 20,
+    "required_cagr_pct": {
+     "current_run_rate": 5.23,
+     "scenario": 15.31,
+     "zero": 15.31
+    }
+   }
+  ],
+  "run_rate_monthly": 6053.13,
+  "run_rate_status": "available",
+  "years_to_target": 58.38,
+  "years_to_target_by_scenario": {
+   "run_rate": 20.38,
+   "scenario": null,
+   "zero": 58.38
+  }
+ },
+ "time_in_market": {
+  "insufficient_data": true
+ },
+ "unforced_errors": []
+}

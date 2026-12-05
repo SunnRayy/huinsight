@@ -1,0 +1,148 @@
+{
+ "all_passed": false,
+ "checks": [
+  {
+   "actual_value": "0 assets with >5x swing",
+   "details": "No assets have extreme value swings in the last 30 days.",
+   "name": "no_extreme_single_asset_change",
+   "passed": true,
+   "threshold": "0"
+  },
+  {
+   "actual_value": "0 assets with cost > 10x market value",
+   "details": "All cost bases are within 10x of market value.",
+   "name": "cost_basis_ratio_under_10x",
+   "passed": true,
+   "threshold": "0"
+  },
+  {
+   "actual_value": "0 cash assets with non-zero P&L",
+   "details": "All CASH assets have near-zero unrealized P&L.",
+   "name": "cash_pnl_is_zero",
+   "passed": true,
+   "threshold": "0"
+  },
+  {
+   "actual_value": "0 holdings with zero/null value",
+   "details": "All active holdings have positive market_value.",
+   "name": "active_holdings_have_positive_value",
+   "passed": true,
+   "threshold": "0"
+  },
+  {
+   "actual_value": "0 identity breaks in 1 known account rows; reconciliation within 1 CNY",
+   "details": "Breaks: none. Info: 3 account row(s) with an unknown part, 9 asset rows, total.complete=False, problems=reconciliation_unavailable.",
+   "name": "fx_effect_account_identity",
+   "passed": true,
+   "threshold": "price + currency = total within 0.01 per account row; sum of asset rows + remainder = account within 0.01 per row; |reconciliation difference| <= 1 CNY"
+  },
+  {
+   "actual_value": "0 orphaned transfer leg(s)",
+   "details": "All non-provisional security-transfer legs have a matching counterpart within 7 days.",
+   "name": "unmatched_security_transfer",
+   "passed": true,
+   "threshold": "0"
+  },
+  {
+   "actual_value": "0 reader rows with is_shadow=TRUE (qty-bearing, unsuperseded)",
+   "details": "No qty-bearing reader rows are marked is_shadow=TRUE without supersession (correct). Zero-qty tombstones and Consolidated-superseded rows are exempt.",
+   "name": "shadow_mutual_exclusion",
+   "passed": true,
+   "threshold": "0"
+  },
+  {
+   "actual_value": "0 suspect rows",
+   "details": "All Schwab holdings have CNY-range market values.",
+   "name": "no_raw_usd_in_schwab_holdings",
+   "passed": true,
+   "threshold": "0"
+  },
+  {
+   "actual_value": "0 violation(s)",
+   "details": "All insight_trade_links rows reference valid insights and trade_logs.",
+   "name": "insight_trade_links_no_orphans",
+   "passed": true,
+   "threshold": "0"
+  },
+  {
+   "actual_value": "0 violation(s)",
+   "details": "All trade_log verdict fields are internally consistent.",
+   "name": "trade_log_verdict_consistency",
+   "passed": true,
+   "threshold": "0"
+  },
+  {
+   "actual_value": "0.27% spread",
+   "details": "Investment TWR 12.86% vs same-scope XIRR 13.13%; spread 0.27%.",
+   "name": "twr_xirr_consistency",
+   "passed": true,
+   "threshold": "<25.0% spread"
+  },
+  {
+   "actual_value": "0/0 Consolidated rows mismatched",
+   "details": "All 0 active Consolidated row(s) match the sum of their contributing broker rows (within tolerance).",
+   "name": "consolidated_equals_sum",
+   "passed": true,
+   "threshold": "rel<=0.5% or abs<=1.0"
+  },
+  {
+   "actual_value": "341.8% return proxy",
+   "details": "XIRR proxy 341.8% outside plausible range — possible incorrect cash flow directions or phantom transactions.",
+   "name": "xirr_proxy_in_range",
+   "passed": false,
+   "threshold": "-80% to 200%"
+  },
+  {
+   "actual_value": "5/10 active reader rows",
+   "details": "5 of 10 reader rows are active (authoritative).",
+   "name": "reader_rows_not_all_shadowed",
+   "passed": true,
+   "threshold": "active > 0"
+  },
+  {
+   "actual_value": "USDCNY 1876 d uncovered, HKDCNY 1876 d uncovered",
+   "details": "USDCNY: 2 gap(s): 2019-11-01..2019-11-23 (23 d); 2019-12-06..2024-12-31 (1853 d) | HKDCNY: 2 gap(s): 2019-11-01..2019-11-23 (23 d); 2019-12-06..2024-12-31 (1853 d). Fix: the sync step P3.b_fx_rates backfills from FRED.",
+   "name": "fx_rate_coverage",
+   "passed": false,
+   "threshold": "every day 2019-11-01..today-10 has a rate within 5 days before it; newest rate on or after today-5"
+  },
+  {
+   "actual_value": "divergence=0.000% (path1=¥480,435, path2=¥480,435, path3=¥480,435)",
+   "details": "All 3 net worth paths agree.",
+   "name": "net_worth_cross_endpoint_consistency",
+   "passed": true,
+   "threshold": "<=0.1%"
+  },
+  {
+   "actual_value": "gap 0.00% of net worth; 0 USD rows off today's rate; 1 without native",
+   "details": "0 USD row(s) valued off today's rate; 1 USD row(s) without native amount. e.g. (US_STK_NONAT, Broker_IBKR, 2026-11-20) Fix: sync the stale source, or fill the native amount; the CNY figure of such a row is the stale one.",
+   "name": "usd_view_value_parity",
+   "passed": false,
+   "threshold": "|NW_USD x u - NW_CNY| <= 0.5% of NW_CNY; every current USD row has a native amount"
+  },
+  {
+   "actual_value": "insufficient_data",
+   "details": "No asset has valuation at BOTH 2025-11-20 and 2026-11-20 (365-day lookback) — nothing to compare like-for-like.",
+   "name": "twr_in_range",
+   "passed": true,
+   "threshold": "-80% to 200%"
+  },
+  {
+   "actual_value": "invariant 0, current_foreign_missing 1, cny_rate_not_1 0",
+   "details": "current_foreign_missing: 1 [Broker_IBKR 1] e.g. (US_STK_NONAT, Broker_IBKR, 2026-11-20). Info: 0 USD/HKD rows hold the native amount in market_value (not repaired; A2).",
+   "name": "holdings_native_value_consistency",
+   "passed": false,
+   "threshold": "|market_value - native x fx_rate| <= 0.05; current active USD/HKD reader rows have native and rate; CNY rows have rate 1"
+  },
+  {
+   "actual_value": "¥480,435",
+   "details": "Net worth ¥480,435 is outside plausible range — possible partial snapshot or currency mixing bug.",
+   "name": "net_worth_plausible",
+   "passed": false,
+   "threshold": "¥1,000,000 – ¥100,000,000"
+  }
+ ],
+ "passed_count": 14,
+ "run_at": "<run_at>",
+ "total_count": 20
+}

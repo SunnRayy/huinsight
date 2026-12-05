@@ -1,0 +1,51 @@
+# Currency exposure (docs/api-specs/native-values.md A4, fx-effect.md A2). Synthetic persona.
+# Copy to config/fx_exposure.yaml and use your own workbook column names. Each asset_id must be
+# the financial_summary fs_column mapping of its cny_column (reader_mappings), and every column
+# must appear in the workbook's balance-sheet payload; anything else is reported as a problem.
+version: 1
+accounts:
+  us_brokers:          # exact method: holdings, dated money in and out
+    currency: USD
+    holdings_sources: [Schwab_CSV, Broker_IBKR, Consolidated]
+    flow_sources: [Schwab, IBKR]
+    month_end_native_columns: [Brokerage_A_USD, Brokerage_B_USD]
+    cash_asset_id: CASH_USD
+  rsu:
+    currency: USD
+    holdings_sources: [RSU_Excel]
+    flow_sources: [RSU]
+    month_end_native_columns: [Employer_Stock_USD]
+  usd_deposits:        # estimate method: monthly balances only
+    currency: USD
+    assets:
+      - {asset_id: CASH_Deposit_BankA_USD, cny_column: USD_Deposit_BankA, native_column: USD_Deposit_BankA_USD}
+  usd_bonds:
+    currency: USD
+    assets:
+      - {asset_id: Bond_BankA_USD, cny_column: USD_Bond_BankA, native_column: USD_Bond_BankA_USD}
+  hkd_deposit:
+    currency: HKD
+    assets:
+      - {asset_id: CASH_Deposit_BankB_HKD, cny_column: HKD_Deposit_BankB, native_column: HKD_Deposit_BankB_HKD}
+cny_accounts:          # exposure for a USD reader (fx-effect.md A10); currency CNY
+  cn_funds:            # exact: fund platform month ends, dated platform money in and out
+    holdings_sources: [CN_Fund_Excel]
+    flow_sources: [TTFund]
+    month_end_native_columns: [Fund_Platform_CNY]
+    subtract_not_included: true        # QDII funds inside the platform are taken out (A10.4)
+  gold:
+    holdings_sources: [Gold_Excel]
+    flow_sources: [Gold]
+    month_end_native_columns: [Paper_Gold_CNY]
+  cny_balances:        # estimate: monthly balances only; native column = the CNY column
+    assets:
+      - {asset_id: CASH_CNY_BankA, cny_column: CNY_Cash_BankA}
+      - {asset_id: WM_BankA_CNY, cny_column: Wealth_Product_BankA}
+  insurance:           # estimate: the policy's latest reader value, held constant over the period (A10.14)
+    holdings_sources: [Insurance_Excel]
+    value: latest_constant             # not a workbook column: the policy's own value is the source
+not_included:          # CNY funds holding foreign assets (QDII): shown, never split
+  sub_classes: [US Equity, HK ETF]
+  holdings_sources: [CN_Fund_Excel]
+workbook_rate_columns: {USD: USD Rate, HKD: HKD Rate}
+workbook_rate_tolerance_pct: 0.5

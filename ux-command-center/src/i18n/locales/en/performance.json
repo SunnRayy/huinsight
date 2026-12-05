@@ -1,0 +1,515 @@
+{
+  "title": "Performance Analysis",
+  "liveFeed": "Live Feed: {{date}}",
+  "loadingEllipsis": "Loading...",
+  "errorLoadingData": "Error loading data.",
+  "insufficientData": "Insufficient data",
+  "exportAiContext": "Export AI Context",
+  "errors": {
+    "overview": "Unable to load overview data. Please refresh.",
+    "returns": "Unable to load returns data. Please refresh.",
+    "attribution": "Unable to load attribution data. Please refresh.",
+    "risk": "Unable to load risk metrics data. Please refresh."
+  },
+  "periods": {
+    "allTime": "All Time",
+    "last36m": "Last 36M",
+    "last12m": "Last 12M"
+  },
+  "tabs": {
+    "overview": "Overview",
+    "returns": "Returns",
+    "attribution": "Attribution",
+    "risk": "Risk Metrics"
+  },
+  "waterfall": {
+    "total": "Total",
+    "lifetimePl": "Lifetime P&L"
+  },
+  "overview": {
+    "lifetimePlContribution": "Lifetime P&L Contribution",
+    "cumulative": "(Cumulative)",
+    "totalLifetimePl": "Total Lifetime P&L",
+    "portfolioValue": "Portfolio Value",
+    "unrealizedPl": "Unrealized P&L",
+    "realizedPlFifo": "Realized P&L (FIFO)",
+    "lifetimePl": "Lifetime P&L",
+    "assetsTracked": "{{count}} assets tracked · Last sync: {{date}}",
+    "performanceByClass": "Performance by Asset Class",
+    "realizedPl": "Realized P&L",
+    "topBottomPerformers": "Top / Bottom Investment Performers",
+    "rankTop": "Top {{n}}",
+    "rankBottom": "Bot {{n}}",
+    "columns": {
+      "class": "Class",
+      "value": "Value",
+      "costBasis": "Cost Basis",
+      "returnPct": "Return %",
+      "weightPct": "Weight %",
+      "rank": "Rank",
+      "asset": "Asset",
+      "cost": "Cost",
+      "marketValue": "Market Value",
+      "unrealizedPct": "Unrealized %",
+      "lifetimePct": "Lifetime return %"
+    },
+    "noCostBasisRow": "No cost basis ({{count}} positions) — value only, no P&L",
+    "classTotalValue": "Class total incl. positions without cost basis: {{value}}",
+    "unrealizedPctHint": "Unrealized P&L ÷ remaining cost (the loss-review rule uses this)",
+    "lifetimePctHint": "Lifetime P&L ÷ total invested (everything ever put into the position)",
+    "xirrTooltip": "XIRR {{xirr}} per year · total invested {{invested}}",
+    "fxEffectNote": "P&L is in local-currency price terms; the currency effect is shown separately below.",
+    "fxEffectHint": "Gains and costs of {{foreign}} assets are measured in {{foreign}} and converted to {{currency}} at today's USD/CNY rate, so the exchange-rate move is not in these P&L figures. It is shown in the currency effect section.",
+    "bridge": {
+      "toggle": "How this reconciles with the Returns page",
+      "loading": "Building the bridge…",
+      "unavailable": "Bridge unavailable: {{reason}}",
+      "overview": "Overview lifetime P&L",
+      "lines": {
+        "returns_gain": "Returns investment gain ({{start}} → {{end}})",
+        "after_window": "After the Returns window ({{end}} → {{last}}, Returns' month-end values)",
+        "to_today": "{{last}} → {{today}} (Overview valuation)",
+        "fx": "Money in and the opening value at each date's rate instead of today's",
+        "before_window": "Gain before {{start}} (opening value − money put in before it)",
+        "scope": "Assets outside the Returns accounts",
+        "remainder": "Money-in records differ (by source below)"
+      },
+      "unexplainedOk": "Unexplained: {{amount}}, under the {{threshold}} threshold.",
+      "unexplainedHigh": "Unexplained: {{amount}}, above the {{threshold}} threshold.",
+      "sourceRemainder": "{{source}}: records differ by {{amount}}",
+      "items": {
+        "money_in_gap": "{{month}}: Returns flows and the ledger trades record different money in",
+        "timing": "{{month}}: same money, dated in different months (timing only)",
+        "smaller_differences": "Smaller monthly differences",
+        "engine_income": "Dividends, interest and fees the ledger counts as P&L"
+      }
+    },
+    "xirrUnderOneYear": "Held under 1 year",
+    "xirrTooltipShort": "XIRR {{xirr}} per year (annualized; held under one year) · total invested {{invested}}"
+  },
+  "returns": {
+    "openingValue": "Opening value",
+    "netContribution": "Net deposits minus withdrawals",
+    "investmentGain": "Investment gain / loss",
+    "closingValue": "Closing value",
+    "unavailableReasons": {
+      "default": "Investment return is unavailable because a complete matching value and flow series is missing.",
+      "source_not_imported": "Import a funding workbook with TWR flows and estimate metadata.",
+      "missing_twr_tabs": "The funding workbook is missing TWR flow or estimate tabs. Reimport both tabs together.",
+      "invalid_twr_tabs": "The funding workbook has invalid TWR inputs. Correct both tabs and reimport.",
+      "valuation_changed_or_incomplete": "Investment valuations changed or are incomplete. Check the Financial Summary and reimport the matching funding workbook.",
+      "coverage_or_valuation_incomplete": "Investment valuation dates or account values are incomplete for this return window."
+    },
+    "noHistoryData": "No history data available.",
+    "twrCumulative": "TWR (window)",
+    "twrCumulativeDesc": "Growth over the selected window.",
+    "twrYtd": "TWR YTD",
+    "twrYtdDesc": "Growth since year start.",
+    "twr1y": "TWR 1Y",
+    "twr1yDesc": "Growth over the latest 12 months.",
+    "twrEstimated": "Estimate: month-end values and some settlement dates are approximate",
+    "twrUnavailable": "Complete investment values or external flows are missing; return unavailable.",
+    "mwrXirr": "XIRR (annualized)",
+    "mwrXirrDesc": "Your money-weighted annual return.",
+    "xirrAmbiguity": "A rate was found, but additional XIRR solutions have not been ruled out.",
+    "xirrNoSolution": "A reliable XIRR solution is unavailable for these cash flows.",
+    "illiquidExcluded": "Excludes non-rebalanceable assets (such as property and insurance). Bank deposits and bank wealth/bonds can still be included here; they are outside the return calculation below.",
+    "methodology": "How this is measured",
+    "accountValue": "Investment account value",
+    "amountInvested": "Net amount invested",
+    "latestValue": "Latest value, not yet in returns",
+    "latestNote": "The dashed line is today's value from your accounts ({{date}}). The return figures use confirmed month-ends through {{asOf}}.",
+    "methodDetails": "Monthly Modified Dietz uses dated external flows and approximate month-end account values. XIRR uses the same boundary flows and endpoint values.",
+    "reviewState": "Review: {{state}}",
+    "review": {
+      "candidate": "unreviewed estimate",
+      "reviewed": "reviewed estimate"
+    },
+    "inputsBanner": {
+      "corrections": "Your funding workbook changes {{count}} record(s) in reviewed months (to {{date}}). Returns use the reviewed records until you approve the change.",
+      "link": "See what's missing →"
+    },
+    "status": {
+      "through": "Returns through {{end}}",
+      "waiting": "{{month}} is added when its month-end data is in · {{done}} of {{total}} ready",
+      "overdue": "{{month}} is waiting on you: {{done}} of {{total}} month-end inputs are in",
+      "readyNextSync": "{{month}}'s month-end data is all in; the next sync adds it",
+      "inProgress": "{{month}} is in progress",
+      "missingLabel": "What's missing",
+      "open": "Month-end data →"
+    },
+    "scope": "Investment accounts only: CN funds, Schwab, IBKR, RSU and paper gold, at month-end values from your Financial Summary. Deposits, bank wealth, insurance, pension and property are outside it, so this line sits below net worth.",
+    "ttfundKnown": "TTFund trades known to {{to}} ({{basis}})",
+    "measure": {
+      "method": "Method",
+      "accuracy": "Accuracy",
+      "review": "Review",
+      "ttfund": "TTFund trades",
+      "xirr": "XIRR",
+      "methodText": "Time-weighted return, month by month (Modified Dietz): month-end account values and every dated payment in or out. XIRR uses the same payments.",
+      "estimate": "Estimate",
+      "accuracyText": "Month-end values and some settlement dates are approximate."
+    }
+  },
+  "attribution": {
+    "noData": "No attribution data available",
+    "portfolioReturn": "Portfolio Return",
+    "benchmarkReturn": "Benchmark Return",
+    "excessReturn": "Excess Return",
+    "byClass": "Attribution by Class",
+    "allTime": "(All Time)",
+    "allocation": "Allocation",
+    "selection": "Selection",
+    "interaction": "Interaction",
+    "columns": {
+      "portW": "Port.W",
+      "benchW": "Bench.W",
+      "portR": "Port.R",
+      "benchR": "Bench.R",
+      "total": "Total"
+    },
+    "howToRead": {
+      "title": "How to Read Attribution",
+      "intro": "This view shows <strong>relative contribution vs benchmark</strong>, not absolute profit ranking.",
+      "formula": "Contribution = (Port.W - Bench.W) × (Class Return - Benchmark Return)",
+      "note1": "If a class loses money but you are underweight it, it can still show a positive contribution.",
+      "note2": "If a class makes money but you are underweight a strong benchmark class, it can show a negative contribution.",
+      "note3": "For absolute gain/loss by class, use the Performance by Class table in the Overview tab."
+    }
+  },
+  "risk": {
+    "noData": "No risk metrics data available",
+    "metrics": {
+      "sharpe": {
+        "title": "Sharpe Ratio",
+        "description": "Risk-adjusted return per unit of total volatility. > 1.0 is good."
+      },
+      "sortino": {
+        "title": "Sortino Ratio",
+        "description": "Risk-adjusted return per unit of downside volatility. > 2.0 is excellent."
+      },
+      "drawdown": {
+        "title": "Max Drawdown",
+        "description": "Largest peak-to-trough decline. Lower is better."
+      },
+      "calmar": {
+        "title": "Calmar Ratio",
+        "description": "Annualized return ÷ Max Drawdown. > 1.0 is good."
+      },
+      "volatility": {
+        "title": "Annual Volatility",
+        "description": "Annualized standard deviation of returns. Lower = less risk."
+      },
+      "return": {
+        "title": "Total Return",
+        "description": "Overall portfolio return since first data point."
+      }
+    },
+    "status": {
+      "excellent": "Excellent",
+      "monitor": "Monitor",
+      "warning": "Warning"
+    },
+    "limitedDataDrawdown": "May reflect limited data.",
+    "limitedDataVolatility": "High volatility may reflect limited data.",
+    "basedOnDataPoints": "Based on {{count}} data points",
+    "insufficientDataNote": " (Need 12+ monthly returns)"
+  },
+  "flows": {
+    "title": "Investment account confirmations",
+    "loading": "Loading…",
+    "saving": "Saving…",
+    "empty": "Nothing to confirm",
+    "loadError": "Could not load confirmations.",
+    "saveError": "Could not save. Please try again.",
+    "retry": "Retry",
+    "noDeposits": "No deposits this month",
+    "enterAmount": "Enter amount",
+    "signedAmount": "Signed amount (CNY)",
+    "save": "Save",
+    "invalidAmount": "Enter a nonzero CNY amount (+ in, − out).",
+    "externalIn": "External in",
+    "externalOut": "External out",
+    "internal": "Internal",
+    "sources": {
+      "TTFund": "TTFund",
+      "Gold": "Gold",
+      "RSU": "RSU",
+      "Schwab": "Schwab",
+      "IBKR": "IBKR",
+      "Financial Summary": "Financial Summary",
+      "CN Funds": "CN Funds"
+    },
+    "reasons": {
+      "cancelledPaid": "Confirm the paid cancellation",
+      "status": "Confirm transaction status",
+      "bankAccount": "Confirm the bank movement",
+      "cashAction": "Confirm the cash movement",
+      "transactionType": "Confirm the transaction",
+      "commission": "Check sale proceeds and fees",
+      "amount": "Confirm the amount",
+      "fx": "Dated exchange rate missing",
+      "ibkr": "Confirm monthly deposits / withdrawals",
+      "default": "Confirm this movement"
+    },
+    "noActivity": "No {{source}} activity in {{month}}",
+    "uploadNewer": "or upload a newer {{source}} file",
+    "uploadThrough": "Upload a newer {{source}} file (current data ends {{date}})",
+    "fsZero": "{{column}} is 0 for {{month}}, but about {{estimate}} was still held at month-end — please correct the Financial Summary row",
+    "fsUnchanged": "{{column}} for {{month}} equals last month exactly ({{value}}) — please update the Financial Summary row",
+    "fsValueCorrect": "Value is correct",
+    "fsColumns": {
+      "投资资产_股票基金_A股基金": "A-share funds",
+      "投资资产_股票基金_美股基金_Schwab": "Schwab",
+      "投资资产_股票基金_美股基金_IBKR": "IBKR",
+      "投资资产_公司RSU_Amazon Stock": "Amazon RSU",
+      "投资资产_公司RSU_Google Stock": "Google RSU",
+      "投资资产_黄金_纸黄金(元)": "Paper gold"
+    }
+  },
+  "returnsInputs": {
+    "title": "Month-end data",
+    "subtitle": "Returns add a month once all of its month-end data is in",
+    "upToDate": "Up to date",
+    "actionNeeded": "Action needed",
+    "whyLabel": "Why this is needed",
+    "cancel": "Cancel",
+    "ttfund": {
+      "title": "TTFund trades to month-end",
+      "why": "Returns count a month only when every TTFund trade in it is known. Your CN Funds workbook proves it: when every fund's units in the holdings you paste after month-end match the trades in 基金交易记录, nothing is missing.",
+      "statusOk_one": "TTFund trades confirmed through <d>{{date}}</d> · {{count}} coverage period",
+      "statusOk_other": "TTFund trades confirmed through <d>{{date}}</d> · {{count}} coverage periods",
+      "statusWaiting": "TTFund trades confirmed through <d>{{date}}</d> — Returns wait until the later months are confirmed.",
+      "showPeriods": "Show coverage periods",
+      "hidePeriods": "Hide coverage periods",
+      "periods": "Confirmed date ranges",
+      "period": "Period",
+      "source": "Source",
+      "basis": {
+        "cli_pull": "Export",
+        "owner_attestation": "Your declaration",
+        "holdings_check": "CN Funds workbook"
+      },
+      "upload": "Upload export",
+      "declareToggle": "No export? Declare no trades for these dates",
+      "declare": "Declare no trades",
+      "step1": "TTFund · Step 1 of 2",
+      "step2": "TTFund · Step 2 of 2",
+      "intro": "For months you can't export. Returns will treat the period as checked.",
+      "from": "From",
+      "to": "To",
+      "note": "How you checked",
+      "notePlaceholder": "e.g. Checked the TTFund app on 2026-11-09: no trades",
+      "continue": "Continue",
+      "back": "Back",
+      "confirm": "Confirm there were no TTFund trades from {{from}} to {{to}}?",
+      "shownAs": "Shown as",
+      "done": "Done. Returns are now calculated through {{date}}.",
+      "declareFailed": "Couldn't save the declaration. The server said:",
+      "uploadFailed": "Couldn't import the TTFund export. The server said:",
+      "editDeclaration": "Edit declaration"
+    },
+    "locked": {
+      "title": "Reviewed history (to {{date}})",
+      "why": "You reviewed the months up to {{date}}, so syncs never change them. A correction you make in the funding workbook takes effect only after you approve it here; the old records are kept in an archive.",
+      "match": "Matches your workbook · nothing to approve",
+      "comparing": "Comparing with the uploaded file…",
+      "compareAgain": "Check workbook again",
+      "waitingPill_one": "{{count}} correction waiting",
+      "waitingPill_other": "{{count}} corrections waiting",
+      "summary_one": "{{count}} record differs; money in/out changes by {{amount}}",
+      "summary_other": "{{count}} records differ; money in/out changes by {{amount}}",
+      "record": "Record",
+      "date": "Date",
+      "now": "Now",
+      "inFile": "In the file",
+      "change": {
+        "added": "new",
+        "removed": "removed",
+        "changed": "changed"
+      },
+      "textOnly_one": "{{count}} other record differs only in notes or file paths — no figure changes",
+      "textOnly_other": "{{count}} other records differ only in notes or file paths — no figure changes",
+      "valuesChanged": "Financial Summary month-end values up to {{date}} changed after your review. Returns already use the new values; approve to mark them reviewed.",
+      "reviewer": "Confirmed by",
+      "evidence": "Why (statement or reference)",
+      "apply": "Use the corrected records",
+      "fillBoth": "Fill in both fields to continue.",
+      "modalSub": "Locked months · up to {{date}}",
+      "confirm": "Replace the locked records up to {{date}} with the file's records and recalculate Returns?",
+      "confirmCount_one": "{{count}} record replaced · money in/out {{amount}}",
+      "confirmCount_other": "{{count}} records replaced · money in/out {{amount}}",
+      "confirmBy": "Confirmed by {{name}} · {{reason}}",
+      "archived": "The old records are archived.",
+      "replace": "Replace and recalculate",
+      "done": "Done. Locked records up to {{date}} replaced; Returns recalculated.",
+      "applyFailed": "Couldn't replace the locked records. The server said:",
+      "compareFailed": "Couldn't compare with the uploaded file. The server said:",
+      "unavailable": {
+        "no_frozen_history": "No months are locked yet.",
+        "workbook_missing": "Can't check: funding_transactions.xlsx is not on this computer.",
+        "twr_tabs_missing": "funding_transactions.xlsx has no TWR外部现金流 tab."
+      }
+    }
+  },
+  "fxEffect": {
+    "title": "Currency Effect",
+    "subtitle": "How much of the change came from exchange-rate moves. Positive = gain in {{currency}}.",
+    "loading": "Loading currency effect…",
+    "loadError": "Could not load the currency effect.",
+    "periodsLabel": "Period",
+    "periods": {
+      "this_month": "This month",
+      "ytd": "Year to date",
+      "1y": "1 year",
+      "all": "All time",
+      "since_last_sync": "Since last sync"
+    },
+    "currencyEffect": "Currency effect",
+    "priceEffect": "Price effect",
+    "priceEffectScoped": "Price effect (brokers and RSU)",
+    "priceScopeHint": "Covers {{groups}} only. Deposits and bonds have monthly balances only, which cannot separate a price move from money paid in or out.",
+    "method": {
+      "exact": "Exact",
+      "estimate": "Estimate (monthly balances)",
+      "mixed": "Exact and estimate (monthly balances)",
+      "estimate_constant": "Estimate (latest value held constant)"
+    },
+    "partial": "Partial: {{groups}}",
+    "partialHint": "The total is unknown because these accounts have no value yet.",
+    "groups": {
+      "us_brokers": "US brokerage accounts",
+      "rsu": "RSU",
+      "usd_deposits": "USD deposits",
+      "usd_bonds": "USD bonds",
+      "hkd_deposit": "HKD deposit",
+      "cn_funds": "CNY funds",
+      "gold": "Gold (CNY)",
+      "cny_balances": "CNY balances",
+      "insurance": "Insurance (CNY)"
+    },
+    "byAccount": "By account",
+    "balanceOnlyNote": "— under Price effect and Change in {{currency}}: {{reason}}.",
+    "columns": {
+      "account": "Account",
+      "method": "Method",
+      "currencyEffect": "Currency effect",
+      "priceEffect": "Price effect",
+      "total": "Change in {{currency}}",
+      "valueNow": "Value now"
+    },
+    "rate": {
+      "line": "{{pair}} {{start}} → {{end}} ({{change}})",
+      "startNone": "No start rate for this period: it begins before the first foreign flow.",
+      "changeNone": "No change: a start rate is needed.",
+      "unavailable": "{{pair}} rate unavailable",
+      "pair": "USD/CNY"
+    },
+    "monthly": {
+      "title": "Monthly currency effect",
+      "partialMonth": "{{month}} (month to date)",
+      "unknownMonth": "Unknown",
+      "unknownMonths": "Unknown (a month-end native amount or rate is missing): {{months}}",
+      "workbookFlag": "Workbook USD rate differs from the stored rate by more than the tolerance: {{months}}",
+      "workbookDiff": "Workbook rate {{rate}} ({{diff}} vs stored)",
+      "empty": "No monthly data."
+    },
+    "reconciliation": {
+      "line": "Check against the lifetime FX line: gap {{gap}} after a rate-source difference of {{rsd}}.",
+      "gapHigh": "Check against the lifetime FX line: gap {{gap}}, more than ¥1 after a rate-source difference of {{rsd}}."
+    },
+    "notIncluded": "Not included: CNY funds holding foreign assets (QDII): {{count}} funds, {{value}}",
+    "problems": {
+      "mixed_valuation_rates": "Current holdings carry different rates; the newest stored rate is used.",
+      "undated_valuation_rate": "The current valuation rate has no date; the newest stored rate is used.",
+      "reconciliation_gap": "The currency effect and the lifetime FX line differ by more than ¥1.",
+      "reconciliation_unavailable": "The check against the lifetime FX line is unavailable.",
+      "external_flows_unavailable": "External flow data is unavailable.",
+      "reconciliation_cny_only": "The check against the lifetime FX line is available in CNY only.",
+      "unassigned_exposure": "A holding in another currency belongs to no configured group."
+    },
+    "reasons": {
+      "missing_rate": "No exchange rate for a date this needs",
+      "missing_native": "The local-currency amount is missing for a month this needs",
+      "no_previous_sync_snapshot": "No earlier sync with a saved rate snapshot yet",
+      "not_configured": "This group is not set up in the currency exposure settings",
+      "period_not_supported": "Only available for All time",
+      "not_included": "A CNY fund holding foreign assets (QDII): its currency effect is not separated",
+      "request_failed": "The request failed",
+      "balance_only": "Monthly balances only: a price move cannot be separated from money paid in or out",
+      "unknown": "No reason given",
+      "start_before_history": "The account held assets before its first recorded money in, so All time cannot start at zero",
+      "not_included_unseparable": "The CNY funds holding foreign assets (QDII) inside this account cannot be separated for this period",
+      "constant_value": "Estimate at the latest value, held constant over the period: no price effect is separated"
+    },
+    "showColumns": "Show currency effect",
+    "assetColumns": {
+      "currencyEffect": "Currency effect",
+      "totalIncl": "Total incl. currency"
+    }
+  },
+  "monthEnd": {
+    "inputs": {
+      "fs_month_missing": "Financial Summary: add the {{month}} row and upload the workbook",
+      "cn_web_list_missing": "TTFund trades to {{end}}: known to {{through}}. Upload an export or declare no trades for the rest.",
+      "source_data_behind": "{{source}} file: data ends {{latest}}; upload one with data to {{end}}",
+      "source_data_behind_confirm": "{{source}} file: data ends {{latest}}. Upload a newer file, or confirm there was no {{source}} activity in {{month}}.",
+      "open_reviews_one": "{{count}} money movement to confirm",
+      "open_reviews_other": "{{count}} money movements to confirm",
+      "fs_value_check_one": "{{count}} Financial Summary value to check",
+      "fs_value_check_other": "{{count}} Financial Summary values to check",
+      "ibkr_cash_transactions_missing": "IBKR deposits and withdrawals for {{month}}",
+      "fx_unavailable": "Exchange rate for a transaction date"
+    },
+    "strip": "Months in Returns",
+    "needs": "What {{month}} needs",
+    "progress": "{{done}} of {{total}} ready",
+    "allIn": "Every finished month is in Returns. {{month}} is still in progress.",
+    "readyNextSync": "Everything for {{month}} is in. The next sync adds it to Returns.",
+    "overdue": "{{month}} ended more than 15 days ago and is waiting on you.",
+    "pill": {
+      "upToDate": "Up to date",
+      "waiting": "Waiting",
+      "needsYou": "Needs you",
+      "ready": "Ready to sync"
+    },
+    "state": {
+      "reviewed": "Reviewed",
+      "included": "Included",
+      "waiting": "Waiting",
+      "queued": "Next",
+      "in_progress": "In progress",
+      "overdue": "Needs you",
+      "ready": "Ready · next sync"
+    },
+    "done": {
+      "fs_row": "Financial Summary: the {{month}} row is in",
+      "ttfund": "TTFund trades known to {{through}}",
+      "source": "{{source}}: ready for {{month}} · data ends {{latest}}",
+      "ttfundWorkbook": "TTFund trades to {{through}}: known from your CN Funds workbook"
+    },
+    "ttfundTodo": "TTFund trades to {{end}}: known to {{through}}",
+    "ttfundHint": "Paste TTFund holdings dated {{end}} or later into the CN Funds workbook (raw_holdings_paste), then upload it.",
+    "howTo": "How to make the export",
+    "howToText": "Make the export on your Mac: <c>.venv/bin/python scripts/ttfund_pull.py --start {{from}} --end {{to}} --out pull.json</c> (run <c>ttskill login</c> first).",
+    "upload": "Upload",
+    "fallbackSource": "Financial Summary",
+    "uploading": "Uploading…",
+    "uploaded": "Uploaded. The next sync reads it.",
+    "uploadFailed": "Couldn't upload. The server said:",
+    "noActivity": "No {{source}} activity in {{month}}",
+    "confirmFailed": "Couldn't save the confirmation. Try again.",
+    "confirmations": "Money movements to confirm",
+    "flowsMoved": "The confirmations Returns need are now under Data Sources → Month-end data.",
+    "flowsMovedLink": "Open Month-end data →",
+    "ttfundWorkbookOk_one": "Units of the {{count}} fund on {{date}} match the trades in 基金交易记录.",
+    "ttfundWorkbookOk_other": "Units of all {{count}} funds on {{date}} match the trades in 基金交易记录.",
+    "ttfundGapTitle_one": "TTFund trades to {{end}}: units don't match for {{count}} fund",
+    "ttfundGapTitle_other": "TTFund trades to {{end}}: units don't match for {{count}} funds",
+    "ttfundGapFewer": "{{fund}}: {{units}} fewer units on {{date}} than the trades in 基金交易记录 explain (since {{since}})",
+    "ttfundGapMore": "{{fund}}: {{units}} more units on {{date}} than the trades in 基金交易记录 explain (since {{since}})",
+    "ttfundGapHint": "Add the missing trade or fix the row in the CN Funds workbook, then upload it.",
+    "uploadWorkbook": "Upload CN Funds workbook",
+    "otherWays": "Other ways: a TTFund export or a declaration"
+  }
+}

@@ -1,0 +1,151 @@
+{
+  "appName": "Huinsight",
+  "actions": {
+    "logout": "Logout"
+  },
+  "currency": {
+    "rateApprox": "1 USD = {{rate}} CNY",
+    "rateApproxAsOf": "1 USD = {{rate}} CNY · as of {{date}}",
+    "switchToCny": "Switch to CNY",
+    "switchToUsd": "Switch to USD",
+    "rateApproxStale": "1 USD = {{rate}} CNY · stale, as of {{date}}",
+    "rateUnavailable": "Rate unavailable",
+    "rateUnavailableReason": {
+      "no_rate_stored": "no USD/CNY rate is stored",
+      "request_failed": "the rate request failed"
+    }
+  },
+  "money": {
+    "currencyName": {
+      "CNY": "CNY",
+      "USD": "USD"
+    },
+    "unknown": {
+      "missing_rate": "No exchange rate is stored for this date.",
+      "missing_native": "The amount in the asset's own currency is not stored.",
+      "rate_unavailable": "No USD/CNY rate is stored, so amounts are shown in CNY.",
+      "computation_failed": "This figure could not be computed.",
+      "not_computed": "Not yet computed in this currency.",
+      "foreign_column_unpaired": "A workbook column in another currency has no matching column to convert from.",
+      "ledger_sibling_unpaired": "A ledger line in another currency has no matching line to convert from.",
+      "no_snapshot_date": "The workbook snapshot has no date, so no rate applies.",
+      "column_not_converted": "A workbook total or ratio column; it is not converted.",
+      "currency_mismatch": "Two figures came back in different currencies. Reload the page.",
+      "generic": "Value unknown."
+    },
+    "inTerms": "in {{currency}} terms",
+    "amountsIn": "Amounts in {{currency}}",
+    "servedCny": "Shown in CNY: {{reason}}",
+    "endpointNotConverted": "not yet available in USD",
+    "storedAtSync": "Stored at sync, in CNY",
+    "auditStoredCny": "Audit pages show the stored CNY values",
+    "configuredRate": "configured rate, not a market rate",
+    "writtenIn": "Written in {{currency}}",
+    "costAsTyped": "Cost as typed (CNY) · {{amount}} at the rate of {{date}}",
+    "switchFailed": "Could not change the currency. Try again."
+  },
+  "dashboard": {
+    "exportAiContext": "Export AI Context",
+    "filterDataError": "Some dashboard data failed to load. The server returned an error.",
+    "hoursAgo": "{{count}}h ago",
+    "lastSynced": "Last synced: {{time}}",
+    "marketRefreshFailed": "Market refresh failed",
+    "marketRefreshed": "Market sentiment refreshed",
+    "minutesAgo": "{{count}}m ago",
+    "never": "Never",
+    "priceRefreshFailed": "Price refresh failed",
+    "pricesRefreshed": "Prices refreshed: {{count}} assets updated",
+    "refreshMarkets": "Refresh Markets",
+    "refreshPrices": "Refresh Prices",
+    "streamConnectionLost": "Stream connection lost",
+    "syncAll": "Sync All",
+    "syncFiles": "Sync Files",
+    "syncTerminal": "Sync Terminal",
+    "syncingEllipsis": "Syncing..."
+  },
+  "filters": {
+    "demo": "Demo",
+    "demoModeAria": "Demo mode",
+    "demoModeTitle": "Demo mode: blur amounts",
+    "illiquid": "Illiquid",
+    "includeIlliquidAria": "Include illiquid assets",
+    "includeIlliquidTitle": "Include non-rebalanceable assets (Real Estate & Insurance)"
+  },
+  "login": {
+    "authenticate": "Huinsight · Authenticate",
+    "connectionError": "Connection error. Please check your network.",
+    "footer": "Huinsight — self-hosted personal finance dashboard",
+    "incorrectPassword": "Incorrect password. Please try again.",
+    "passwordPlaceholder": "Password",
+    "signIn": "Sign in",
+    "signingIn": "Signing in…",
+    "subtitle": "Sign in to your account"
+  },
+  "nav": {
+    "advisorBrief": "Brief",
+    "advisorDecisions": "Decisions",
+    "advisorLessons": "Lessons",
+    "advisorReviews": "Reviews",
+    "advisorStrategy": "Strategy",
+    "aiModels": "AI Models",
+    "aiPrompts": "AI Prompts",
+    "assetAudit": "Asset Audit",
+    "assetCaseFiles": "Asset Case Files",
+    "assetClassAudit": "Asset Class Audit",
+    "balanceSheet": "Balance Sheet",
+    "cashFlowClassification": "Cash Flow Classification",
+    "compassReport": "Allocation Report",
+    "dataSources": "Data Sources",
+    "forecast": "Forecast",
+    "incomeExpense": "Income & Expense",
+    "marketSentiment": "Market Sentiment",
+    "monthlyAttribution": "Monthly Attribution",
+    "performance": "Performance",
+    "portfolioAudit": "Portfolio Audit",
+    "riskMatrix": "Risk Matrix",
+    "riskProfiles": "Risk Profiles",
+    "rules": "Rules",
+    "settings": "Settings",
+    "syncHistory": "Sync History",
+    "taxonomy": "Taxonomy",
+    "tierAudit": "Tier Audit",
+    "transactions": "Transactions",
+    "unifiedPortfolio": "Unified Portfolio",
+    "valuation": "Valuation",
+    "wealthOS": "WealthOS"
+  },
+  "profile": {
+    "avatarAlt": "Profile",
+    "setYourName": "Set your name"
+  },
+  "section": {
+    "aiAdvisors": "AI Advisors",
+    "management": "Management",
+    "operations": "Operations",
+    "portfolio": "Portfolio",
+    "reports": "Reports",
+    "system": "System"
+  },
+  "settings": {
+    "chinese": "中文",
+    "english": "English",
+    "language": "Language",
+    "languageCode": "EN",
+    "toggleLanguageAria": "Switch to Chinese",
+    "toggleLanguageTitle": "Switch to Chinese"
+  },
+  "theme": {
+    "day": "Day",
+    "night": "Night",
+    "switchToDay": "Switch to Day mode",
+    "switchToNight": "Switch to Night mode"
+  },
+  "driftAlert": {
+    "title": "{{assetClass}} allocation drifted {{drift}}% from target",
+    "message": "Current: {{actual}}% | Target: {{target}}%",
+    "vsStrategic": "vs strategic targets",
+    "vsRiskProfile": "vs risk profile: {{name}} — <profiles>change</profiles>",
+    "vsRiskProfileDefault": "vs risk profile: {{name}} (default) — <profiles>change</profiles>",
+    "unnamedProfile": "active profile"
+  }
+}

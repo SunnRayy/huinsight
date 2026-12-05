@@ -1,0 +1,302 @@
+{
+ "asset_classes": [
+  {
+   "class_name": "CN Equity",
+   "class_name_cn": "A股",
+   "current_value": 12500.0,
+   "open_case_count": 0,
+   "source_signal_summary": [
+    {
+     "asset_count": 1,
+     "source_system": "CN_Fund_Excel"
+    }
+   ],
+   "status": "healthy"
+  },
+  {
+   "class_name": "Cash Checking",
+   "class_name_cn": "活期存款",
+   "current_value": 6600.0,
+   "open_case_count": 0,
+   "source_signal_summary": [
+    {
+     "asset_count": 1,
+     "source_system": "Schwab_CSV"
+    }
+   ],
+   "status": "healthy"
+  },
+  {
+   "class_name": "Cash Deposit",
+   "class_name_cn": "定期存款",
+   "current_value": 76634.72,
+   "open_case_count": 0,
+   "source_signal_summary": [
+    {
+     "asset_count": 2,
+     "source_system": "Financial_Summary_Excel"
+    }
+   ],
+   "status": "healthy"
+  },
+  {
+   "class_name": "Intl Equity",
+   "class_name_cn": null,
+   "current_value": 6600.0,
+   "open_case_count": 0,
+   "source_signal_summary": [
+    {
+     "asset_count": 1,
+     "source_system": "Broker_IBKR"
+    }
+   ],
+   "status": "healthy"
+  },
+  {
+   "class_name": "Property",
+   "class_name_cn": "住宅地产",
+   "current_value": 300000.0,
+   "open_case_count": 0,
+   "source_signal_summary": [
+    {
+     "asset_count": 1,
+     "source_system": "Financial_Summary_Excel"
+    }
+   ],
+   "status": "healthy"
+  },
+  {
+   "class_name": "US Equity",
+   "class_name_cn": "美股",
+   "current_value": 78100.0,
+   "open_case_count": 0,
+   "source_signal_summary": [
+    {
+     "asset_count": 1,
+     "source_system": "CN_Fund_Excel"
+    },
+    {
+     "asset_count": 1,
+     "source_system": "Schwab_CSV"
+    }
+   ],
+   "status": "healthy"
+  }
+ ],
+ "global_health": [
+  {
+   "key": "cost_basis_ratio_under_10x",
+   "label": "Value / cost outlier presence",
+   "status": "ok"
+  },
+  {
+   "key": "net_worth_plausible",
+   "label": "Net worth plausibility",
+   "status": "warning"
+  },
+  {
+   "key": "shadow_mutual_exclusion",
+   "label": "Shadow rule health",
+   "status": "ok"
+  },
+  {
+   "key": "source_reconciliation",
+   "label": "Source reconciliation presence",
+   "status": "ok"
+  }
+ ],
+ "integrity": {
+  "all_passed": false,
+  "passed": 14,
+  "skipped": 1,
+  "total": 20
+ },
+ "integrity_grouped": [
+  {
+   "cat": "Financial Bounds",
+   "fails": [
+    {
+     "actual": "¥480,435",
+     "details": "Net worth ¥480,435 is outside plausible range — possible partial snapshot or currency mixing bug.",
+     "name": "net_worth_plausible",
+     "thr": "¥1,000,000 – ¥100,000,000"
+    }
+   ],
+   "pass": 2,
+   "total": 3
+  },
+  {
+   "cat": "Other",
+   "fails": [
+    {
+     "actual": "USDCNY 1876 d uncovered, HKDCNY 1876 d uncovered",
+     "details": "USDCNY: 2 gap(s): 2019-11-01..2019-11-23 (23 d); 2019-12-06..2024-12-31 (1853 d) | HKDCNY: 2 gap(s): 2019-11-01..2019-11-23 (23 d); 2019-12-06..2024-12-31 (1853 d). Fix: the sync step P3.b_fx_rates backfills from FRED.",
+     "name": "fx_rate_coverage",
+     "thr": "every day 2019-11-01..today-10 has a rate within 5 days before it; newest rate on or after today-5"
+    },
+    {
+     "actual": "gap 0.00% of net worth; 0 USD rows off today's rate; 1 without native",
+     "details": "0 USD row(s) valued off today's rate; 1 USD row(s) without native amount. e.g. (US_STK_NONAT, Broker_IBKR, 2026-11-20) Fix: sync the stale source, or fill the native amount; the CNY figure of such a row is the stale one.",
+     "name": "usd_view_value_parity",
+     "thr": "|NW_USD x u - NW_CNY| <= 0.5% of NW_CNY; every current USD row has a native amount"
+    },
+    {
+     "actual": "invariant 0, current_foreign_missing 1, cny_rate_not_1 0",
+     "details": "current_foreign_missing: 1 [Broker_IBKR 1] e.g. (US_STK_NONAT, Broker_IBKR, 2026-11-20). Info: 0 USD/HKD rows hold the native amount in market_value (not repaired; A2).",
+     "name": "holdings_native_value_consistency",
+     "thr": "|market_value - native x fx_rate| <= 0.05; current active USD/HKD reader rows have native and rate; CNY rows have rate 1"
+    }
+   ],
+   "pass": 9,
+   "total": 12
+  },
+  {
+   "cat": "Return Metrics",
+   "fails": [
+    {
+     "actual": "341.8% return proxy",
+     "details": "XIRR proxy 341.8% outside plausible range — possible incorrect cash flow directions or phantom transactions.",
+     "name": "xirr_proxy_in_range",
+     "thr": "-80% to 200%"
+    }
+   ],
+   "pass": 2,
+   "total": 3
+  },
+  {
+   "cat": "Shadow & Structure",
+   "fails": [],
+   "pass": 2,
+   "total": 2
+  }
+ ],
+ "last_sync_timestamp": "2026-11-20T09:30:00",
+ "legacy_influence_cases": 0,
+ "open_anomalies": 6,
+ "reader_warnings": 0,
+ "source_reconciliation": [
+  {
+   "count_delta": 0,
+   "db_count": 1,
+   "db_value": 12500.0,
+   "last_sync": "2026-11-20T09:30:00",
+   "prior_count": 1,
+   "prior_value": 12000.0,
+   "source": "CN_Fund_Excel",
+   "status": "ok",
+   "value_delta_pct": 4.17
+  },
+  {
+   "count_delta": 0,
+   "db_count": 2,
+   "db_value": 73000.0,
+   "last_sync": "2026-11-20T09:30:00",
+   "prior_count": 2,
+   "prior_value": 72000.0,
+   "source": "Schwab_CSV",
+   "status": "ok",
+   "value_delta_pct": 1.39
+  },
+  {
+   "count_delta": null,
+   "db_count": 0,
+   "db_value": 0.0,
+   "last_sync": "2026-11-20T09:30:00",
+   "prior_count": null,
+   "prior_value": null,
+   "source": "Broker_IBKR",
+   "status": "missing",
+   "value_delta_pct": null
+  },
+  {
+   "count_delta": null,
+   "db_count": 0,
+   "db_value": 0.0,
+   "last_sync": "2026-11-20T09:30:00",
+   "prior_count": null,
+   "prior_value": null,
+   "source": "Financial_Summary_Excel",
+   "status": "missing",
+   "value_delta_pct": null
+  },
+  {
+   "count_delta": null,
+   "db_count": 0,
+   "db_value": 0.0,
+   "last_sync": "2026-11-20T09:30:00",
+   "prior_count": null,
+   "prior_value": null,
+   "source": "Gold_Excel",
+   "status": "missing",
+   "value_delta_pct": null
+  },
+  {
+   "count_delta": null,
+   "db_count": 0,
+   "db_value": 0.0,
+   "last_sync": "2026-11-20T09:30:00",
+   "prior_count": null,
+   "prior_value": null,
+   "source": "Insurance_Excel",
+   "status": "missing",
+   "value_delta_pct": null
+  },
+  {
+   "count_delta": null,
+   "db_count": 0,
+   "db_value": 0.0,
+   "last_sync": "2026-11-20T09:30:00",
+   "prior_count": null,
+   "prior_value": null,
+   "source": "RSU_Excel",
+   "status": "missing",
+   "value_delta_pct": null
+  }
+ ],
+ "source_strip": [
+  {
+   "flagged_asset_count": 0,
+   "source_system": "Broker_IBKR"
+  },
+  {
+   "flagged_asset_count": 0,
+   "source_system": "CN_Fund_Excel"
+  },
+  {
+   "flagged_asset_count": 0,
+   "source_system": "Financial_Summary_Excel"
+  },
+  {
+   "flagged_asset_count": 0,
+   "source_system": "Gold_Excel"
+  },
+  {
+   "flagged_asset_count": 0,
+   "source_system": "Insurance_Excel"
+  },
+  {
+   "flagged_asset_count": 0,
+   "source_system": "RSU_Excel"
+  },
+  {
+   "flagged_asset_count": 0,
+   "source_system": "Schwab_CSV"
+  }
+ ],
+ "sync_changelog": [
+  {
+   "date": "Nov 20",
+   "detail": "",
+   "kind": "info",
+   "title": "latest info",
+   "ts": "09:30"
+  },
+  {
+   "date": "Nov 20",
+   "detail": "",
+   "kind": "warning",
+   "title": "latest warning",
+   "ts": "09:30"
+  }
+ ]
+}

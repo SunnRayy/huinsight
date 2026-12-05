@@ -1,0 +1,38 @@
+[
+ {
+  "asset_class": "固定收益",
+  "current_pct": 0.0,
+  "current_value": 0.0,
+  "drift_pct": -20.0,
+  "status": "Drift > 5.0%",
+  "target_pct": 20.0,
+  "tolerance": 5.0
+ },
+ {
+  "asset_class": "房地产",
+  "current_pct": 67.92,
+  "current_value": 300000.0,
+  "drift_pct": 67.92,
+  "status": "Drift > 5.0%",
+  "target_pct": 0.0,
+  "tolerance": 5.0
+ },
+ {
+  "asset_class": "现金",
+  "current_pct": 12.81,
+  "current_value": 56600.0,
+  "drift_pct": -7.19,
+  "status": "Drift > 5.0%",
+  "target_pct": 20.0,
+  "tolerance": 5.0
+ },
+ {
+  "asset_class": "股票",
+  "current_pct": 19.27,
+  "current_value": 85100.0,
+  "drift_pct": -40.73,
+  "status": "Drift > 5.0%",
+  "target_pct": 60.0,
+  "tolerance": 5.0
+ }
+]

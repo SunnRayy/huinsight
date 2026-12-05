@@ -1,0 +1,14 @@
+-- V218: a goal's own currency (Program DCY WS-5d, ADR-030 D6,
+-- docs/api-specs/goals-target-currency.md G1). Additive only: one defaulted column on goals.
+--   target_currency  'CNY' | 'USD': the currency target_amount was typed in. HKD is refused (an
+--                    exposure, not a view currency). Existing rows are filled with the default
+--                    when the column is added: every amount typed before V218 was CNY, so the
+--                    default is stored, not implied. Readers still treat NULL as CNY (a row
+--                    written by an old binary between deploys).
+-- The legacy current_amount / monthly_contribution columns stay in the goal's currency as typed
+-- and are never converted or used (goals.py Goal docstring).
+-- Retention (AGENTS.md Rule 25): one column on a table of a few rows; nothing to prune.
+-- Reversal: ALTER TABLE goals DROP COLUMN target_currency, remove the V218 block in
+-- connector.py, the column in schema.sql and ensure_goals_table (goals.py), and the
+-- schema_version row 218. No data is lost: the amounts are untouched.
+ALTER TABLE goals ADD COLUMN IF NOT EXISTS target_currency VARCHAR DEFAULT 'CNY';

@@ -1,0 +1,75 @@
+## Investor Profile
+- Risk Profile: Balanced
+- Target Allocation: US Equity 27%, CN Equity 20%, US Bonds 12%, Gold 10%, HK ETF 8%, Cash Deposit 6%, CN Bonds 5%, Crypto 5%, Cash Checking 4%, Money Market 3%
+
+## Current Asset Allocation
+- Equity: 50.2% (¥90,600)
+- Cash: 46.1% (¥83,235)
+- Intl Equity: 3.7% (¥6,600)
+- Excluded from allocation: Real Estate ¥300,000
+
+### Largest Allocation Drift
+- Cash: current 46.1% vs target 10.0% (drift 36.1%)
+- Equity: current 50.2% vs target 55.0% (drift 4.8%)
+
+## Performance & Risk Metrics
+- Net Worth: ¥480,435
+- Cost Basis: ¥170,175
+- Unrealized P&L: ¥10,260 (6.03%)
+- Realized P&L: ¥4,644
+- Lifetime P&L: ¥14,904
+Investment-account returns — fixed investment_accounts scope; CNY.
+Includes Schwab, IBKR, TTFund, vested RSU, paper gold and their cash/receivables; excludes household cash, bank investments, pension, insurance and property.
+Monthly values and some flow dates are approximate.
+- TWR (Cumulative): 12.86% (estimated inputs; 2025-10-31 to 2026-10-31; candidate; method=monthly_modified_dietz).
+- TWR (Annualized): 12.86% (estimated inputs; 2025-10-31 to 2026-10-31; candidate; method=monthly_modified_dietz).
+- MWR (XIRR): 13.13% (estimated inputs; 2025-10-31 to 2026-10-31; candidate; method=dated_external_flow_xirr).
+- XIRR solver: solved.
+- Account Risk: estimated (scope: investment_accounts; sampling: monthly; 2025-10-31 to 2026-10-31)
+- Total Return (Historical): 12.86%
+- Volatility (Annualized): 9.42%
+- Max Drawdown: -3.09%
+- Sharpe Ratio: 1.02
+- Sortino Ratio: 2.04
+- Calmar Ratio: 4.17
+- Data Points: 12 monthly returns
+Currency (USD/CNY 6.6000, 2026-11-20, live):
+  rate change: 1M −0.7%, YTD −4.9%, 1Y −5.4%
+  foreign exposure: USD unknown (missing_native), HKD 2% of net worth; not included (QDII funds): 0%
+  currency effect: this month unknown (missing_native); YTD unknown (missing_native); all time unknown (missing_native)
+  asset P&L figures are in local-currency price terms; the currency effect is reported separately.
+
+### Holdings Detail
+| Asset | Market Value (CNY) | Lifetime P&L | Unrealized % (on cost) | Lifetime % (on invested) | Weight % |
+|------|-----------|--------------|----------|----------|-------|
+| HOME | ¥300,000 | — | — | — | 62.4% |
+| VTI | ¥72,600 | ¥6,600 | 10.0% | 10.0% | 15.1% |
+| Deposit_CNY | ¥50,000 | ¥0 | — | — | 10.4% |
+| Deposit_BankB_USD | ¥26,635 | ¥0 | — | — | 5.5% |
+| 1 | ¥12,500 | ¥4,900 | 25.0% | 28.8% | 2.6% |
+| USD | ¥6,600 | ¥0 | — | — | 1.4% |
+| NONAT | ¥6,600 | ¥660 | 11.1% | — | 1.4% |
+| QDII | ¥5,500 | ¥500 | 10.0% | — | 1.1% |
+
+## Market Sentiment
+Market data unavailable
+
+## Recent Transactions
+| Date | Asset | Action | Quantity | Price | Amount | Grade | Reason | AI Suggestion | Verification |
+|------|------|------|------|------|------|------|------|------|------|
+| 2026-11-20 | 1 | BUY | 800 | CNY 1.25 | CNY 1,000.00 |  |  |  |  |
+| 2026-11-12 | VTI | BUY | 3 | CNY 205.00 | CNY 615.00 |  |  |  |  |
+| 2026-11-10 | VTI | SELL | 5 | USD 215.00 | USD 1,075.00 |  |  |  |  |
+| 2026-10-05 | USD | transfer_in | — | — | USD 800.00 |  |  |  |  |
+| 2026-08-20 | 1 | transfer_out | — | — | CNY 2,000.00 |  |  |  |  |
+| 2026-06-20 | ACME | sell | -5 | USD 170.00 | USD -850.00 |  |  |  |  |
+| 2026-06-01 | 1 | sell | 2,000 | CNY 1.20 | CNY 2,400.00 |  |  |  |  |
+| 2026-05-15 | ACME | vest | 10 | USD 160.00 | USD 1,600.00 |  |  |  |  |
+| 2026-03-16 | USD | transfer_in | — | — | USD 1,000.00 |  |  |  |  |
+| 2026-02-15 | ACME | vest | 10 | USD 150.00 | USD 1,500.00 |  |  |  |  |
+| 2026-02-02 | SOLD | sell | 20 | USD 60.00 | USD 1,200.00 |  |  |  |  |
+| 2026-01-15 | 1 | transfer_in | — | — | CNY 5,000.00 |  |  |  |  |
+| 2025-08-15 | ACME | vest | 4 | USD 140.00 | USD 560.00 |  |  |  |  |
+| 2025-04-01 | SOLD | buy | 20 | USD 50.00 | USD -1,000.00 |  |  |  |  |
+| 2025-03-03 | 1 | buy | 12,000 | CNY 1.00 | CNY -12,000.00 |  |  |  |  |
+| 2025-03-03 | VTI | buy | 50 | USD 200.00 | USD -10,000.00 |  |  |  |  |

@@ -1,0 +1,61 @@
+{
+ "computed_at": "2026-11-20T09:30:00",
+ "exposure_rates": {
+  "USD": {
+   "change_pct": null,
+   "end": 6.6,
+   "end_date": "2026-11-20",
+   "legs": [
+    "USDCNY"
+   ],
+   "start": null,
+   "start_date": null
+  }
+ },
+ "from_date": null,
+ "not_included": {
+  "asset_count": 0,
+  "value": 0.0
+ },
+ "period": "all",
+ "problems": [],
+ "rates": {
+  "HKDCNY": {
+   "change_pct": null,
+   "end": null,
+   "start": null
+  },
+  "USDCNY": {
+   "change_pct": null,
+   "end": {
+    "date": "2026-11-20",
+    "pair": "USDCNY",
+    "rate": 6.6,
+    "source": "live:yfinance"
+   },
+   "start": null
+  }
+ },
+ "reconciliation": {
+  "bridge_fx": 7035.71,
+  "difference": 0.0,
+  "exact_groups_currency_effect": -7035.71,
+  "rate_source_difference": 0.0
+ },
+ "reporting_currency": "CNY",
+ "rows": [],
+ "to_date": "2026-11-20",
+ "total": {
+  "complete": true,
+  "currency_effect": -7035.71,
+  "method": "exact",
+  "missing": [],
+  "price_effect": 6600.0,
+  "price_reason": null,
+  "price_scope": [
+   "us_brokers"
+  ],
+  "reason": null,
+  "total_change": -435.71
+ }
+}

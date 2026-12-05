@@ -1,0 +1,2 @@
+src/api/routes/settings.py:1168:        import litellm  # noqa: PLC0415, LLMClient-bypass
+src/api/routes/settings.py:1169:        litellm.completion(

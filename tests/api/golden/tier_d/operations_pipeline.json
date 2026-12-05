@@ -1,0 +1,197 @@
+{
+ "generated_at": "2026-11-20T09:30:00",
+ "last_run": {
+  "alert": false,
+  "id": "td-sync-latest",
+  "integrity_result": "1/2",
+  "integrity_status": "failed",
+  "is_no_change": false,
+  "net_worth_after": 1000000.0,
+  "net_worth_change_pct": 5.26,
+  "steps": null,
+  "timestamp": "2026-11-20T09:30:00",
+  "warning_count": 1
+ },
+ "phases": [
+  {
+   "description": "ADVISORY post-sync refresh of the insights loop (never blocks sync). Five isolated sub-tasks sharing the orchestrator write connection: (a) bridge qualifying ai_insights → Decision Hub; (b) score_all_trades verdict/outcome backfill; (c) recompute_auto_links insight↔trade attribution; (d) compute_verification_report if stale >24 h; (e) behavioral-metrics compute (window_days=90). Each sub-task runs in its own try/except; failure logs WARNING only.",
+   "name": "Insights continuity",
+   "phase_id": "P9",
+   "tables_read": [
+    "ai_insights",
+    "holdings",
+    "insight_trade_links",
+    "insights",
+    "trade_logs",
+    "transactions",
+    "verification_logs"
+   ],
+   "tables_written": [
+    "ai_behavioral_log",
+    "insight_trade_links",
+    "insights",
+    "trade_logs",
+    "verification_logs"
+   ]
+  },
+  {
+   "description": "Before/after net-worth diff (alert >30%), the 14-check integrity gate (5 blocking), and sync audit persistence.",
+   "name": "Sync diff & integrity gate",
+   "phase_id": "P8",
+   "tables_read": [
+    "holdings",
+    "transactions"
+   ],
+   "tables_written": [
+    "sync_audit_reports"
+   ]
+  },
+  {
+   "description": "Cost-basis (1%) / allocation (5%) / divergence (10%) warnings; trade log linking, backfill from transactions, and scoring.",
+   "name": "Validation & decision layer",
+   "phase_id": "P7",
+   "tables_read": [
+    "holdings",
+    "trade_logs",
+    "transactions"
+   ],
+   "tables_written": [
+    "trade_logs"
+   ]
+  },
+  {
+   "description": "Fetch live quotes (yfinance / akshare / SGE) for all active holdings; update market_daily, reprice current holdings rows and revalue current foreign rows at the sync's run rate. The ONLY price path since A2. Then P3.b (non-critical) stores dated USDCNY/HKDCNY rates in fx_daily: today's live quote, then FRED official rows (backfill from 2019-10-25).",
+   "name": "Live price refresh",
+   "phase_id": "P3",
+   "tables_read": [
+    "fx_daily",
+    "holdings"
+   ],
+   "tables_written": [
+    "fx_daily",
+    "holdings",
+    "market_daily"
+   ]
+  },
+  {
+   "description": "Full DB backup (pre-sync-v3) unless dry-run; idempotent creation of classification tables.",
+   "name": "Backup & schema setup",
+   "phase_id": "P0",
+   "tables_read": [],
+   "tables_written": [
+    "classification tables"
+   ]
+  },
+  {
+   "description": "Pre-reader backup, legacy prefix normalization, the sync's one FX run rate per pair (fx_daily), the 6 source readers (Schwab, CN Fund, Gold, Insurance, RSU, Financial Summary), approved import adapters, auto-registration of new assets, position deltas, no-op backup cleanup and zero-ingest alert. Rows store native value, rate and rate date.",
+   "name": "Reader & adapter ingest",
+   "phase_id": "P2",
+   "tables_read": [
+    "fx_daily",
+    "import_adapter_staged_rows",
+    "source files"
+   ],
+   "tables_written": [
+    "asset_registry",
+    "balance_sheet_monthly",
+    "holdings",
+    "income_expense_monthly",
+    "sync_audit_logs",
+    "transactions"
+   ]
+  },
+  {
+   "description": "Recompute current allocation percentages from active holdings.",
+   "name": "Derived data",
+   "phase_id": "P6",
+   "tables_read": [
+    "holdings"
+   ],
+   "tables_written": [
+    "current_allocations"
+   ]
+  },
+  {
+   "description": "Register canonical asset IDs from config into asset_registry.",
+   "name": "Identity sync",
+   "phase_id": "P1",
+   "tables_read": [
+    "config/settings.yaml"
+   ],
+   "tables_written": [
+    "asset_registry"
+   ]
+  },
+  {
+   "description": "is_shadow writer #1 (staleness archival): stale-reader, non-tradable older snapshots, Financial Summary older snapshots, legacy PIS. Then UNKNOWN_/GOLD_PAPER_/BRK cleanup, FIFO cost-basis backfill, insurance cost from premiums, zero-P&L for non-tradeables, RSU price update.",
+   "name": "Shadow pipeline & post-ingest normalization",
+   "phase_id": "P4",
+   "tables_read": [
+    "holdings",
+    "transactions"
+   ],
+   "tables_written": [
+    "holdings",
+    "transactions"
+   ]
+  },
+  {
+   "description": "is_shadow writer #2 (source conflicts): per (asset, snapshot_date) pick the authoritative source per config/source_authority.yaml; shadow the losers and stamp authority_source.",
+   "name": "Authority resolution",
+   "phase_id": "P5",
+   "tables_read": [
+    "config/source_authority.yaml",
+    "holdings"
+   ],
+   "tables_written": [
+    "holdings"
+   ]
+  }
+ ],
+ "sources": [
+  {
+   "active_assets": 1,
+   "display_name": "IBKR",
+   "last_price_refresh": null,
+   "latest_snapshot": "2026-11-20",
+   "price_refreshed_assets": 0,
+   "snapshot_age_days": 0,
+   "source_system": "Broker_IBKR",
+   "staleness": "fresh",
+   "total_value": 6600.0
+  },
+  {
+   "active_assets": 2,
+   "display_name": "CN Funds",
+   "last_price_refresh": null,
+   "latest_snapshot": "2026-11-20",
+   "price_refreshed_assets": 0,
+   "snapshot_age_days": 0,
+   "source_system": "CN_Fund_Excel",
+   "staleness": "fresh",
+   "total_value": 18000.0
+  },
+  {
+   "active_assets": 2,
+   "display_name": "Schwab",
+   "last_price_refresh": null,
+   "latest_snapshot": "2026-11-20",
+   "price_refreshed_assets": 0,
+   "snapshot_age_days": 0,
+   "source_system": "Schwab_CSV",
+   "staleness": "fresh",
+   "total_value": 79200.0
+  },
+  {
+   "active_assets": 3,
+   "display_name": "Financial Summary",
+   "last_price_refresh": null,
+   "latest_snapshot": "2026-11-20",
+   "price_refreshed_assets": 0,
+   "snapshot_age_days": 0,
+   "source_system": "Financial_Summary_Excel",
+   "staleness": "fresh",
+   "total_value": 376634.72
+  }
+ ]
+}

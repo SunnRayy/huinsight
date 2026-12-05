@@ -1,0 +1,27 @@
+{
+ "as_of": "2026-10-31",
+ "calmar_ratio": 4.165323936321513,
+ "currency": "CNY",
+ "data_points": 12,
+ "drawdown_basis": "month_end_observed",
+ "input_fingerprint": "0fc042d0642ed3d5b20ebd2944dd0ed61ff9ce0031191b7d28fade3cac38c7d4",
+ "max_drawdown": 3.0882430781256223,
+ "min_annual_return_points": 12,
+ "observation_count": 13,
+ "period_start": "2025-10-31",
+ "periods_per_year": 12,
+ "quality": "estimated",
+ "reason": null,
+ "review_state": "candidate",
+ "risk_free": {
+  "annual_rate_decimal": 0.03,
+  "as_of": null,
+  "source": "fixed_assumption"
+ },
+ "sampling": "monthly",
+ "scope": "investment_accounts",
+ "sharpe_ratio": 1.019375800014645,
+ "sortino_ratio": 2.0352528555184404,
+ "total_return": 12.863532814495882,
+ "volatility_annual": 9.422845770794025
+}

@@ -1,0 +1,122 @@
+{
+ "account_returns": {
+  "account_series": [
+   {
+    "date": "2025-10-31",
+    "invested": 141260.39,
+    "value": 141260.39
+   },
+   {
+    "date": "2025-11-30",
+    "invested": 141260.39,
+    "value": 143771.38999999998
+   },
+   {
+    "date": "2025-12-31",
+    "invested": 141260.39,
+    "value": 139331.38
+   },
+   {
+    "date": "2026-01-31",
+    "invested": 146260.39,
+    "value": 144394.38
+   },
+   {
+    "date": "2026-02-28",
+    "invested": 146260.39,
+    "value": 152336.97999999998
+   },
+   {
+    "date": "2026-03-31",
+    "invested": 153125.78000000003,
+    "value": 159114.57
+   },
+   {
+    "date": "2026-04-30",
+    "invested": 153125.78000000003,
+    "value": 158612.6
+   },
+   {
+    "date": "2026-05-31",
+    "invested": 163340.70000000004,
+    "value": 175072.56
+   },
+   {
+    "date": "2026-06-30",
+    "invested": 163340.70000000004,
+    "value": 171333.51
+   },
+   {
+    "date": "2026-07-31",
+    "invested": 163340.70000000004,
+    "value": 177038.34999999998
+   },
+   {
+    "date": "2026-08-31",
+    "invested": 161340.70000000004,
+    "value": 178727.54
+   },
+   {
+    "date": "2026-09-30",
+    "invested": 161340.70000000004,
+    "value": 175160.57
+   },
+   {
+    "date": "2026-10-31",
+    "invested": 161340.70000000004,
+    "value": 181522.11
+   }
+  ],
+  "currency": "CNY",
+  "history_changed_since_review": false,
+  "input_fingerprint": "0fc042d0642ed3d5b20ebd2944dd0ed61ff9ce0031191b7d28fade3cac38c7d4",
+  "investment_bridge": {
+   "closing_value": 181522.11,
+   "investment_gain": 20181.409999999974,
+   "net_external_flow": 20080.309999999998,
+   "opening_value": 141260.39,
+   "period_end": "2026-10-31",
+   "period_start": "2025-10-31"
+  },
+  "mwr_as_of": "2026-10-31",
+  "mwr_method": "dated_external_flow_xirr",
+  "mwr_period_start": "2025-10-31",
+  "mwr_quality": "estimated",
+  "mwr_review_state": "candidate",
+  "mwr_scope": "investment_accounts",
+  "mwr_solver_status": "solved",
+  "mwr_unavailable_reason": null,
+  "mwr_xirr": 13.13,
+  "period": "all_time",
+  "scope": "investment_accounts",
+  "twr_1y": 12.86,
+  "twr_1y_start": "2025-10-31",
+  "twr_annualized": 12.863532814495882,
+  "twr_as_of": "2026-10-31",
+  "twr_cumulative": 12.86,
+  "twr_method": "monthly_modified_dietz",
+  "twr_period_start": "2025-10-31",
+  "twr_quality": "estimated",
+  "twr_review_state": "candidate",
+  "twr_scope": "investment_accounts",
+  "twr_unavailable_reason": null,
+  "twr_ytd": 14.43,
+  "twr_ytd_start": "2025-12-31"
+ },
+ "active_asset_count": 4,
+ "annualized_return": 13.13,
+ "currency_meta": {
+  "fx_basis": "stored",
+  "fx_pair": "USDCNY",
+  "fx_source": "live:yfinance",
+  "reason": null,
+  "requested": "CNY",
+  "requested_from": "default"
+ },
+ "fx_as_of": "2026-11-20",
+ "fx_rate": 6.6,
+ "remaining_cost_basis": 132600.0,
+ "reporting_currency": "CNY",
+ "total_asset_count": 3,
+ "total_lifetime_gain": 10820.0
+}

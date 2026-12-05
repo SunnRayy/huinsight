@@ -1,0 +1,515 @@
+{
+  "title": "业绩分析",
+  "liveFeed": "实时数据：{{date}}",
+  "loadingEllipsis": "加载中…",
+  "errorLoadingData": "数据加载失败。",
+  "insufficientData": "数据不足",
+  "exportAiContext": "导出 AI 上下文",
+  "errors": {
+    "overview": "概览数据加载失败，请刷新重试。",
+    "returns": "收益数据加载失败，请刷新重试。",
+    "attribution": "业绩归因数据加载失败，请刷新重试。",
+    "risk": "风险指标数据加载失败，请刷新重试。"
+  },
+  "periods": {
+    "allTime": "全部",
+    "last36m": "近36个月",
+    "last12m": "近12个月"
+  },
+  "tabs": {
+    "overview": "概览",
+    "returns": "收益",
+    "attribution": "业绩归因",
+    "risk": "风险指标"
+  },
+  "waterfall": {
+    "total": "总计",
+    "lifetimePl": "累计盈亏"
+  },
+  "overview": {
+    "lifetimePlContribution": "累计盈亏构成",
+    "cumulative": "（累计）",
+    "totalLifetimePl": "累计盈亏合计",
+    "portfolioValue": "组合市值",
+    "unrealizedPl": "浮动盈亏",
+    "realizedPlFifo": "已实现盈亏（FIFO）",
+    "lifetimePl": "累计盈亏",
+    "assetsTracked": "已追踪 {{count}} 项资产 · 最近同步：{{date}}",
+    "performanceByClass": "各资产类别业绩",
+    "realizedPl": "已实现盈亏",
+    "topBottomPerformers": "投资表现最佳／最差资产",
+    "rankTop": "优{{n}}",
+    "rankBottom": "差{{n}}",
+    "columns": {
+      "class": "类别",
+      "value": "市值",
+      "costBasis": "成本",
+      "returnPct": "收益率",
+      "weightPct": "占比",
+      "rank": "排名",
+      "asset": "资产",
+      "cost": "成本",
+      "marketValue": "市值",
+      "unrealizedPct": "浮动盈亏率",
+      "lifetimePct": "累计收益率"
+    },
+    "noCostBasisRow": "无成本基础（{{count}} 项）— 仅计市值，不计盈亏",
+    "classTotalValue": "含无成本基础持仓的类别总市值：{{value}}",
+    "unrealizedPctHint": "浮动盈亏 ÷ 剩余成本（止损复盘规则使用此口径）",
+    "lifetimePctHint": "累计盈亏 ÷ 累计投入（该持仓历次投入总额）",
+    "xirrTooltip": "年化 XIRR {{xirr}} · 累计投入 {{invested}}",
+    "fxEffectNote": "盈亏按本币价格口径；汇率影响在下方单独列示。",
+    "fxEffectHint": "{{foreign}}资产的盈亏和成本按{{foreign}}计量，再按今日美元兑人民币汇率折算，因此汇率变动不计入这些盈亏数字，而在汇率影响一节中单独列示。",
+    "bridge": {
+      "toggle": "与「收益率」页如何对账",
+      "loading": "正在生成对账…",
+      "unavailable": "对账不可用：{{reason}}",
+      "overview": "总览累计盈亏",
+      "lines": {
+        "returns_gain": "收益率页投资收益（{{start}} → {{end}}）",
+        "after_window": "收益率区间之后（{{end}} → {{last}}，按收益率页月末数据）",
+        "to_today": "{{last}} → {{today}}（按总览估值）",
+        "fx": "资金流入和期初值按当日汇率而非今日汇率",
+        "before_window": "{{start}} 之前的收益（期初市值 − 此前投入）",
+        "scope": "收益率账户范围之外的资产",
+        "remainder": "两边记录的投入金额不同（按来源列示如下）"
+      },
+      "unexplainedOk": "未解释差额：{{amount}}，低于 {{threshold}} 的阈值。",
+      "unexplainedHigh": "未解释差额：{{amount}}，高于 {{threshold}} 的阈值。",
+      "sourceRemainder": "{{source}}：记录差额 {{amount}}",
+      "items": {
+        "money_in_gap": "{{month}}：收益率资金流水与账本交易记录的投入金额不同",
+        "timing": "{{month}}：同一笔资金记在不同月份（仅时间差）",
+        "smaller_differences": "其他较小的月度差额",
+        "engine_income": "账本计入盈亏的分红、利息和费用"
+      }
+    },
+    "xirrUnderOneYear": "持有期不足一年",
+    "xirrTooltipShort": "年化 XIRR {{xirr}}（持有期不足一年，已年化）· 累计投入 {{invested}}"
+  },
+  "returns": {
+    "openingValue": "期初市值",
+    "netContribution": "入金减出金（净额）",
+    "investmentGain": "投资盈亏",
+    "closingValue": "期末市值",
+    "unavailableReasons": {
+      "default": "缺少相互匹配的完整估值与资金流水，暂无法计算投资收益。",
+      "source_not_imported": "请上传包含 TWR 外部现金流和估算口径的资金文件。",
+      "missing_twr_tabs": "资金文件缺少 TWR 现金流或估算口径工作表，请补齐后重新上传。",
+      "invalid_twr_tabs": "资金文件中的 TWR 数据不合法，请修正两张工作表后重新上传。",
+      "valuation_changed_or_incomplete": "投资账户估值已变化或不完整，请核对 Financial Summary 并重新上传与之匹配的资金文件。",
+      "coverage_or_valuation_incomplete": "该时间段的月度估值日期或账户金额不完整。"
+    },
+    "noHistoryData": "暂无历史数据。",
+    "twrCumulative": "TWR（所选区间）",
+    "twrCumulativeDesc": "所选区间的累计收益。",
+    "twrYtd": "TWR（年初至今）",
+    "twrYtdDesc": "年初至今的累计收益。",
+    "twr1y": "TWR（近12个月）",
+    "twr1yDesc": "最近 12 个月的累计收益。",
+    "twrEstimated": "估算：月末数值和部分结算日期为近似值",
+    "twrUnavailable": "缺少完整的投资账户估值或外部现金流，暂无法计算。",
+    "mwrXirr": "XIRR（年化）",
+    "mwrXirrDesc": "考虑资金进出的年化收益。",
+    "xirrAmbiguity": "已找到一个收益率，但尚不能排除其他 XIRR 解。",
+    "xirrNoSolution": "这些资金流目前无法得到可靠的 XIRR 解。",
+    "illiquidExcluded": "已排除不可再平衡资产（如房产和保险）。此图仍可能包含银行存款、银行理财及债券，它们不在下方收益计算范围内。",
+    "methodology": "计算方法",
+    "accountValue": "投资账户市值",
+    "amountInvested": "净投入金额",
+    "latestValue": "最新市值（尚未计入收益）",
+    "latestNote": "虚线为账户今日市值（{{date}}）。收益率只使用已确认的月末数据，截至 {{asOf}}。",
+    "methodDetails": "月度修正迪茨法使用带日期的外部现金流和近似月末账户市值。XIRR 使用相同边界的现金流及期初期末市值。",
+    "reviewState": "复核状态：{{state}}",
+    "review": {
+      "candidate": "待复核估算",
+      "reviewed": "已复核估算"
+    },
+    "inputsBanner": {
+      "corrections": "资金工作簿改动了已核对月份（至{{date}}）中的{{count}}条记录。批准前，收益率仍按已核对的记录计算。",
+      "link": "查看缺少的数据 →"
+    },
+    "status": {
+      "through": "收益率计算至{{end}}",
+      "waiting": "{{month}}的月末数据齐全后自动计入 · 已就绪{{done}}/{{total}}",
+      "overdue": "{{month}}的数据待补齐：月末数据已到{{done}}/{{total}}",
+      "readyNextSync": "{{month}}的月末数据已齐全，下次同步时计入",
+      "inProgress": "{{month}}尚在进行中",
+      "missingLabel": "缺少的数据",
+      "open": "月末数据 →"
+    },
+    "scope": "仅含投资账户：人民币基金、Schwab、IBKR、RSU和纸黄金，取Financial Summary的月末数值。存款、银行理财、保险、养老金和房产不在其中，因此低于净资产。",
+    "ttfundKnown": "天天基金交易已知至{{to}}（{{basis}}）",
+    "measure": {
+      "method": "方法",
+      "accuracy": "精度",
+      "review": "核对",
+      "ttfund": "天天基金交易",
+      "xirr": "XIRR",
+      "methodText": "按月计算时间加权收益率（修正迪茨法）：使用月末账户价值和每笔带日期的资金进出。XIRR 使用同样的资金进出。",
+      "estimate": "估算",
+      "accuracyText": "月末价值和部分结算日期为近似值。"
+    }
+  },
+  "attribution": {
+    "noData": "暂无业绩归因数据",
+    "portfolioReturn": "组合收益率",
+    "benchmarkReturn": "基准收益率",
+    "excessReturn": "超额收益率",
+    "byClass": "各类别业绩归因",
+    "allTime": "（全部）",
+    "allocation": "配置效应",
+    "selection": "选股效应",
+    "interaction": "交互效应",
+    "columns": {
+      "portW": "组合权重",
+      "benchW": "基准权重",
+      "portR": "组合收益",
+      "benchR": "基准收益",
+      "total": "总计"
+    },
+    "howToRead": {
+      "title": "如何解读业绩归因",
+      "intro": "此视图展示的是<strong>相对基准的贡献度</strong>，而非绝对盈亏排名。",
+      "formula": "贡献度 = (组合权重 - 基准权重) × (类别收益率 - 基准收益率)",
+      "note1": "如果某类别本身亏损，但你对它的配置权重低于基准（低配），仍可能显示正贡献。",
+      "note2": "如果某类别本身盈利，但你对一个强势的基准类别配置不足（低配），仍可能显示负贡献。",
+      "note3": "如需查看各类别的绝对盈亏，请前往「概览」标签页中的资产类别业绩表格。"
+    }
+  },
+  "risk": {
+    "noData": "暂无风险指标数据",
+    "metrics": {
+      "sharpe": {
+        "title": "夏普比率",
+        "description": "衡量每单位总波动率对应的风险调整后收益。大于1.0为佳。"
+      },
+      "sortino": {
+        "title": "索提诺比率",
+        "description": "衡量每单位下行波动率对应的风险调整后收益。大于2.0为优秀。"
+      },
+      "drawdown": {
+        "title": "最大回撤",
+        "description": "从峰值到谷值的最大跌幅。数值越低越好。"
+      },
+      "calmar": {
+        "title": "卡玛比率",
+        "description": "年化收益率 ÷ 最大回撤。大于1.0为佳。"
+      },
+      "volatility": {
+        "title": "年化波动率",
+        "description": "收益率的年化标准差。数值越低风险越小。"
+      },
+      "return": {
+        "title": "总收益率",
+        "description": "自首个数据点以来的组合整体收益率。"
+      }
+    },
+    "status": {
+      "excellent": "优秀",
+      "monitor": "关注",
+      "warning": "警告"
+    },
+    "limitedDataDrawdown": "可能受限于数据量不足。",
+    "limitedDataVolatility": "较高的波动率可能受限于数据量不足。",
+    "basedOnDataPoints": "基于 {{count}} 个数据点",
+    "insufficientDataNote": "（需至少 12 个月收益数据）"
+  },
+  "flows": {
+    "title": "投资账户确认",
+    "loading": "加载中…",
+    "saving": "保存中…",
+    "empty": "暂无待确认事项",
+    "loadError": "无法加载待确认事项。",
+    "saveError": "保存失败，请重试。",
+    "retry": "重试",
+    "noDeposits": "本月没有入金",
+    "enterAmount": "输入金额",
+    "signedAmount": "人民币金额（带正负号）",
+    "save": "保存",
+    "invalidAmount": "请输入非零人民币金额（正数转入，负数转出）。",
+    "externalIn": "外部转入",
+    "externalOut": "外部转出",
+    "internal": "内部划转",
+    "sources": {
+      "TTFund": "天天基金",
+      "Gold": "黄金",
+      "RSU": "限制性股票",
+      "Schwab": "嘉信",
+      "IBKR": "IBKR",
+      "Financial Summary": "Financial Summary",
+      "CN Funds": "人民币基金"
+    },
+    "reasons": {
+      "cancelledPaid": "请确认已支付的撤单",
+      "status": "请确认交易状态",
+      "bankAccount": "请确认银行资金进出",
+      "cashAction": "请确认现金进出",
+      "transactionType": "请确认交易类型",
+      "commission": "请核对卖出所得与费用",
+      "amount": "请确认金额",
+      "fx": "缺少交易日汇率",
+      "ibkr": "请确认本月入金与出金",
+      "default": "请确认这笔资金变动"
+    },
+    "noActivity": "{{month}}无{{source}}交易",
+    "uploadNewer": "或上传更新的{{source}}文件",
+    "uploadThrough": "请上传更新的{{source}}文件（当前数据截至 {{date}}）",
+    "fsZero": "{{month}}的{{column}}为 0，但月末仍持有约 {{estimate}}——请更正 Financial Summary 该月数据",
+    "fsUnchanged": "{{month}}的{{column}}与上月完全相同（{{value}}）——请更新 Financial Summary 该月数据",
+    "fsValueCorrect": "数值无误",
+    "fsColumns": {
+      "投资资产_股票基金_A股基金": "A股基金",
+      "投资资产_股票基金_美股基金_Schwab": "嘉信 Schwab",
+      "投资资产_股票基金_美股基金_IBKR": "IBKR",
+      "投资资产_公司RSU_Amazon Stock": "亚马逊 RSU",
+      "投资资产_公司RSU_Google Stock": "谷歌 RSU",
+      "投资资产_黄金_纸黄金(元)": "纸黄金"
+    }
+  },
+  "returnsInputs": {
+    "title": "月末数据",
+    "subtitle": "某月的月末数据齐全后，收益率才会计入该月",
+    "upToDate": "已是最新",
+    "actionNeeded": "需要操作",
+    "whyLabel": "为什么需要这一步",
+    "cancel": "取消",
+    "ttfund": {
+      "title": "天天基金交易（确认至月末）",
+      "why": "只有某月的天天基金交易全部已知，收益率才会计入该月。您的人民币基金工作簿可以证明这一点：月末后粘贴的持仓中，每只基金的份额都与“基金交易记录”中的交易一致，就说明没有遗漏。",
+      "statusOk_one": "天天基金交易已确认至 <d>{{date}}</d> · {{count}} 个已覆盖期间",
+      "statusOk_other": "天天基金交易已确认至 <d>{{date}}</d> · {{count}} 个已覆盖期间",
+      "statusWaiting": "天天基金交易已确认至 <d>{{date}}</d>——之后的月份确认后，收益才会继续计算。",
+      "showPeriods": "显示已覆盖期间",
+      "hidePeriods": "收起已覆盖期间",
+      "periods": "已确认的日期范围",
+      "period": "期间",
+      "source": "来源",
+      "basis": {
+        "cli_pull": "导出文件",
+        "owner_attestation": "您的声明",
+        "holdings_check": "人民币基金工作簿"
+      },
+      "upload": "上传导出文件",
+      "declareToggle": "无法导出？声明这些日期无交易",
+      "declare": "声明无交易",
+      "step1": "天天基金 · 第 1 步，共 2 步",
+      "step2": "天天基金 · 第 2 步，共 2 步",
+      "intro": "用于无法导出的月份。收益会将该期间视为已核对。",
+      "from": "开始日期",
+      "to": "结束日期",
+      "note": "核对方式",
+      "notePlaceholder": "例如：2026-11-09 在天天基金 App 核对，没有交易",
+      "continue": "下一步",
+      "back": "上一步",
+      "confirm": "确认 {{from}} 至 {{to}} 期间天天基金没有任何交易？",
+      "shownAs": "显示为",
+      "done": "完成。收益现已计算至 {{date}}。",
+      "declareFailed": "声明未能保存。服务器返回：",
+      "uploadFailed": "天天基金导出文件未能导入。服务器返回：",
+      "editDeclaration": "修改声明"
+    },
+    "locked": {
+      "title": "已核对的历史（至{{date}}）",
+      "why": "您已核对截至{{date}}的月份，同步不会再改动它们。在资金工作簿中所做的更正，需在此批准后才生效；旧记录会存档保留。",
+      "match": "与工作簿一致 · 无需处理",
+      "comparing": "正在与上传的文件比对……",
+      "compareAgain": "重新比对工作簿",
+      "waitingPill_one": "{{count}} 项更正待处理",
+      "waitingPill_other": "{{count}} 项更正待处理",
+      "summary_one": "{{count}} 条记录不一致；资金流入/流出变动 {{amount}}",
+      "summary_other": "{{count}} 条记录不一致；资金流入/流出变动 {{amount}}",
+      "record": "记录",
+      "date": "日期",
+      "now": "当前",
+      "inFile": "文件中",
+      "change": {
+        "added": "新增",
+        "removed": "删除",
+        "changed": "修改"
+      },
+      "textOnly_one": "另有 {{count}} 条记录仅备注或文件路径不同——数字均无变化",
+      "textOnly_other": "另有 {{count}} 条记录仅备注或文件路径不同——数字均无变化",
+      "valuesChanged": "截至{{date}}的Financial Summary月末数值在核对后有改动。收益率已采用新数值；批准后即标记为已核对。",
+      "reviewer": "确认人",
+      "evidence": "原因（对账单或参考编号）",
+      "apply": "使用更正后的记录",
+      "fillBoth": "填写以上两项后即可继续。",
+      "modalSub": "已锁定月份 · 截至 {{date}}",
+      "confirm": "用文件中的记录替换截至 {{date}} 的已锁定记录，并重新计算收益？",
+      "confirmCount_one": "替换 {{count}} 条记录 · 资金流入/流出 {{amount}}",
+      "confirmCount_other": "替换 {{count}} 条记录 · 资金流入/流出 {{amount}}",
+      "confirmBy": "确认人 {{name}} · {{reason}}",
+      "archived": "旧记录会被归档。",
+      "replace": "替换并重新计算",
+      "done": "完成。截至 {{date}} 的已锁定记录已替换，收益已重新计算。",
+      "applyFailed": "已锁定记录未能替换。服务器返回：",
+      "compareFailed": "未能与上传的文件比对。服务器返回：",
+      "unavailable": {
+        "no_frozen_history": "还没有锁定的月份。",
+        "workbook_missing": "无法比对：本机上没有funding_transactions.xlsx。",
+        "twr_tabs_missing": "funding_transactions.xlsx 中没有“TWR外部现金流”工作表。"
+      }
+    }
+  },
+  "fxEffect": {
+    "title": "汇率影响",
+    "subtitle": "变动中有多少来自汇率变化。正数为{{currency}}计价的收益。",
+    "loading": "汇率影响加载中…",
+    "loadError": "无法加载汇率影响。",
+    "periodsLabel": "区间",
+    "periods": {
+      "this_month": "本月",
+      "ytd": "今年以来",
+      "1y": "近1年",
+      "all": "全部",
+      "since_last_sync": "自上次同步"
+    },
+    "currencyEffect": "汇率影响",
+    "priceEffect": "价格影响",
+    "priceEffectScoped": "价格影响（券商与 RSU）",
+    "priceScopeHint": "仅含{{groups}}。存款和债券只有月末余额，无法区分价格变动与资金存取。",
+    "method": {
+      "exact": "精确",
+      "estimate": "估算（按月末余额）",
+      "mixed": "精确与估算（按月末余额）",
+      "estimate_constant": "估算（按最新价值保持不变）"
+    },
+    "partial": "部分：{{groups}}",
+    "partialHint": "以下账户暂无数值，因此合计未知。",
+    "groups": {
+      "us_brokers": "美元券商账户",
+      "rsu": "RSU",
+      "usd_deposits": "美元存款",
+      "usd_bonds": "美元债券",
+      "hkd_deposit": "HKD存款",
+      "cn_funds": "人民币基金",
+      "gold": "黄金（人民币）",
+      "cny_balances": "人民币余额",
+      "insurance": "保险（人民币）"
+    },
+    "byAccount": "按账户",
+    "balanceOnlyNote": "价格影响与{{currency}}计变动列中的 —：{{reason}}。",
+    "columns": {
+      "account": "账户",
+      "method": "方法",
+      "currencyEffect": "汇率影响",
+      "priceEffect": "价格影响",
+      "total": "{{currency}}计变动",
+      "valueNow": "当前价值"
+    },
+    "rate": {
+      "line": "{{pair}} {{start}} → {{end}}（{{change}}）",
+      "startNone": "此区间无起始汇率：区间起点早于首笔外币流水。",
+      "changeNone": "无变化幅度：需要起始汇率。",
+      "unavailable": "{{pair}} 汇率暂缺",
+      "pair": "美元/人民币"
+    },
+    "monthly": {
+      "title": "逐月汇率影响",
+      "partialMonth": "{{month}}（本月至今）",
+      "unknownMonth": "未知",
+      "unknownMonths": "未知（缺少月末外币金额或汇率）：{{months}}",
+      "workbookFlag": "工作簿美元汇率与存储汇率的差异超过容差：{{months}}",
+      "workbookDiff": "工作簿汇率 {{rate}}（较存储汇率 {{diff}}）",
+      "empty": "暂无月度数据。"
+    },
+    "reconciliation": {
+      "line": "与累计汇率项核对：差额 {{gap}}（已扣除汇率来源差异 {{rsd}}）。",
+      "gapHigh": "与累计汇率项核对：差额 {{gap}}，超过 ¥1（已扣除汇率来源差异 {{rsd}}）。"
+    },
+    "notIncluded": "未计入：持有境外资产的人民币基金（QDII）：{{count}} 只，{{value}}",
+    "problems": {
+      "mixed_valuation_rates": "当前持仓使用了不同的汇率，已采用最新存储汇率。",
+      "undated_valuation_rate": "当前估值汇率没有日期，已采用最新存储汇率。",
+      "reconciliation_gap": "汇率影响与累计汇率项相差超过 ¥1。",
+      "reconciliation_unavailable": "无法与累计汇率项核对。",
+      "external_flows_unavailable": "外部资金流水数据不可用。",
+      "reconciliation_cny_only": "与累计汇率项的核对仅在人民币视图中提供。",
+      "unassigned_exposure": "有一项其他币种的持仓未归入任何已配置的账户组。"
+    },
+    "reasons": {
+      "missing_rate": "缺少所需日期的汇率",
+      "missing_native": "缺少所需月份的外币金额",
+      "no_previous_sync_snapshot": "尚无带汇率快照的上一次同步",
+      "not_configured": "该账户组未在汇率敞口配置中设置",
+      "period_not_supported": "仅支持「全部」区间",
+      "not_included": "持有境外资产的人民币基金（QDII），汇率影响不单独拆分",
+      "request_failed": "请求失败",
+      "balance_only": "仅有月末余额：无法区分价格变动与资金存取",
+      "unknown": "原因未提供",
+      "start_before_history": "该账户在首笔记录的资金转入之前已有持仓，「全部」区间无法从零开始",
+      "not_included_unseparable": "该账户内持有境外资产的人民币基金（QDII）在此区间无法拆分",
+      "constant_value": "按最新价值在区间内保持不变估算：不单独拆分价格影响"
+    },
+    "showColumns": "显示汇率影响",
+    "assetColumns": {
+      "currencyEffect": "汇率影响",
+      "totalIncl": "含汇率合计"
+    }
+  },
+  "monthEnd": {
+    "inputs": {
+      "fs_month_missing": "Financial Summary：补上{{month}}的数据并上传工作簿",
+      "cn_web_list_missing": "天天基金交易需确认至{{end}}：目前已知至{{through}}。请上传导出文件，或声明其余日期无交易。",
+      "source_data_behind": "{{source}}文件：数据截至{{latest}}，请上传含{{end}}前数据的文件",
+      "source_data_behind_confirm": "{{source}}文件：数据截至{{latest}}。请上传更新的文件，或确认{{month}}没有{{source}}变动。",
+      "open_reviews_one": "{{count}}笔资金变动待确认",
+      "open_reviews_other": "{{count}}笔资金变动待确认",
+      "fs_value_check_one": "{{count}}项Financial Summary数值待核对",
+      "fs_value_check_other": "{{count}}项Financial Summary数值待核对",
+      "ibkr_cash_transactions_missing": "{{month}}的IBKR存取款记录",
+      "fx_unavailable": "交易日汇率"
+    },
+    "strip": "收益率中的月份",
+    "needs": "{{month}}还需要",
+    "progress": "已就绪{{done}}/{{total}}",
+    "allIn": "所有已结束的月份均已计入收益率。{{month}}尚在进行中。",
+    "readyNextSync": "{{month}}的数据已齐全，下次同步时计入收益率。",
+    "overdue": "{{month}}已结束超过15天，正等待您补齐数据。",
+    "pill": {
+      "upToDate": "已是最新",
+      "waiting": "等待中",
+      "needsYou": "待处理",
+      "ready": "待同步"
+    },
+    "state": {
+      "reviewed": "已核对",
+      "included": "已计入",
+      "waiting": "等待中",
+      "queued": "排队中",
+      "in_progress": "进行中",
+      "overdue": "待处理",
+      "ready": "已齐 · 待同步"
+    },
+    "done": {
+      "fs_row": "Financial Summary：{{month}}的数据已录入",
+      "ttfund": "天天基金交易已知至{{through}}",
+      "source": "{{source}}：{{month}}已就绪 · 数据截至{{latest}}",
+      "ttfundWorkbook": "天天基金交易已知至{{through}}：来自您的人民币基金工作簿"
+    },
+    "ttfundTodo": "天天基金交易需确认至{{end}}：目前已知至{{through}}",
+    "ttfundHint": "请将日期为{{end}}或之后的天天基金持仓粘贴到人民币基金工作簿（raw_holdings_paste），然后上传。",
+    "howTo": "如何生成导出文件",
+    "howToText": "在Mac上生成导出文件：<c>.venv/bin/python scripts/ttfund_pull.py --start {{from}} --end {{to}} --out pull.json</c>（需先运行<c>ttskill login</c>）。",
+    "upload": "上传",
+    "fallbackSource": "财务汇总",
+    "uploading": "上传中…",
+    "uploaded": "已上传，下次同步时读取。",
+    "uploadFailed": "上传失败。服务器返回：",
+    "noActivity": "{{month}}没有{{source}}变动",
+    "confirmFailed": "确认未能保存，请重试。",
+    "confirmations": "待确认的资金变动",
+    "flowsMoved": "收益率所需的确认已移至「数据源」→「月末数据」。",
+    "flowsMovedLink": "打开月末数据 →",
+    "ttfundWorkbookOk_one": "{{date}} 该基金的份额与“基金交易记录”中的交易一致。",
+    "ttfundWorkbookOk_other": "{{date}} 全部 {{count}} 只基金的份额与“基金交易记录”中的交易一致。",
+    "ttfundGapTitle_one": "天天基金交易需确认至{{end}}：{{count}} 只基金的份额对不上",
+    "ttfundGapTitle_other": "天天基金交易需确认至{{end}}：{{count}} 只基金的份额对不上",
+    "ttfundGapFewer": "{{fund}}：{{date}} 的份额比“基金交易记录”自{{since}}以来的交易所能解释的少 {{units}} 份",
+    "ttfundGapMore": "{{fund}}：{{date}} 的份额比“基金交易记录”自{{since}}以来的交易所能解释的多 {{units}} 份",
+    "ttfundGapHint": "请在人民币基金工作簿中补录缺失的交易或更正该行，然后上传。",
+    "uploadWorkbook": "上传人民币基金工作簿",
+    "otherWays": "其他方式：天天基金导出文件或声明"
+  }
+}

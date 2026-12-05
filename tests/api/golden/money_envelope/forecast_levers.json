@@ -1,0 +1,95 @@
+{
+ "assumption": {
+  "config_keys": [
+   "north_star.long_run_return",
+   "north_star.long_run_volatility"
+  ],
+  "expected_return": 0.05,
+  "max_history_days": 1095,
+  "min_history_days": 1095,
+  "reason": "Fewer than 36 qualified monthly account returns",
+  "volatility": 0.12
+ },
+ "base": {
+  "crossing_years": {
+   "p25": 21.33,
+   "p50": 30.32,
+   "p75": 43.09
+  },
+  "current_nw": 141700.0,
+  "expected_return": 0.05,
+  "median_return": 0.042467,
+  "month_count": 0,
+  "monthly_contribution": 0.0,
+  "return_basis": "assumption",
+  "target": 500000.0,
+  "volatility": 0.12,
+  "window_end": null,
+  "window_start": null,
+  "years_to_target": 30.32
+ },
+ "combined": {
+  "delta_years": -7.73,
+  "label": "+25% savings, +1pp return, -5pp volatility",
+  "years_to_target": 22.59
+ },
+ "goal": {
+  "fallback_reason": null,
+  "goal_id": 1,
+  "name": "Persona goal",
+  "source": "goals",
+  "target_amount": 500000.0,
+  "target_currency": "CNY",
+  "target_date": "2036-01-01"
+ },
+ "levers": {
+  "return": [
+   {
+    "delta_years": -5.63,
+    "expected_return": 0.06,
+    "label": "+1pp",
+    "years_to_target": 24.69
+   },
+   {
+    "delta_years": -9.46,
+    "expected_return": 0.07,
+    "label": "+2pp",
+    "years_to_target": 20.86
+   }
+  ],
+  "savings": [
+   {
+    "delta_years": 0.0,
+    "label": "+100% (¥0/mo)",
+    "monthly_contribution": 0.0,
+    "years_to_target": 30.32
+   },
+   {
+    "delta_years": 0.0,
+    "label": "+25% (¥0/mo)",
+    "monthly_contribution": 0.0,
+    "years_to_target": 30.32
+   },
+   {
+    "delta_years": 0.0,
+    "label": "+50% (¥0/mo)",
+    "monthly_contribution": 0.0,
+    "years_to_target": 30.32
+   }
+  ],
+  "volatility": [
+   {
+    "delta_years": -3.11,
+    "label": "-5pp",
+    "volatility": 0.07,
+    "years_to_target": 27.21
+   },
+   {
+    "delta_years": -4.05,
+    "label": "-8pp",
+    "volatility": 0.04,
+    "years_to_target": 26.27
+   }
+  ]
+ }
+}

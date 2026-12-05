@@ -1,0 +1,75 @@
+{
+ "contributions": {
+  "monthly_series": [],
+  "trailing_12m_sum": 0.0,
+  "unclassified_count": 2,
+  "ytd_sum": 0.0
+ },
+ "glide_path": {
+  "assumptions": {
+   "current_nw": 141700.0,
+   "current_run_rate_monthly": null,
+   "expected_return": 0.05,
+   "goal_id": 1,
+   "goal_name": "Persona goal",
+   "goal_source": "goals",
+   "month_count": 0,
+   "monthly_contribution": 0.0,
+   "note": "deterministic compounding; all inputs are assumptions, not forecasts",
+   "nw_basis": "liquid (rebalanceable) assets",
+   "return_basis": "assumption",
+   "run_rate_basis": "(月度收支 net_external_ttm + RSU retained-in-window) / 12 (ADR-025 §5.2)",
+   "run_rate_status": "no contribution data available",
+   "target": 500000.0,
+   "trailing_twr_pct": null,
+   "twr_basis": "long-run assumption: north_star.long_run_return",
+   "volatility": 0.12,
+   "window_end": null,
+   "window_start": null
+  },
+  "headline": {
+   "contribution_monthly": 0.0,
+   "scenario_used": "zero",
+   "years_to_target": 25.84
+  },
+  "reachable": true,
+  "required_cagr_grid": [
+   {
+    "horizon_years": 10,
+    "required_cagr_pct": {
+     "current_run_rate": 13.44,
+     "scenario": 13.44,
+     "zero": 13.44
+    }
+   },
+   {
+    "horizon_years": 15,
+    "required_cagr_pct": {
+     "current_run_rate": 8.77,
+     "scenario": 8.77,
+     "zero": 8.77
+    }
+   },
+   {
+    "horizon_years": 20,
+    "required_cagr_pct": {
+     "current_run_rate": 6.51,
+     "scenario": 6.51,
+     "zero": 6.51
+    }
+   }
+  ],
+  "run_rate_monthly": null,
+  "run_rate_status": "no contribution data available",
+  "years_to_target": 25.84,
+  "years_to_target_by_scenario": {
+   "run_rate": null,
+   "scenario": null,
+   "zero": 25.84
+  }
+ },
+ "time_in_market": {
+  "insufficient_data": true
+ },
+ "unforced_errors": []
+}

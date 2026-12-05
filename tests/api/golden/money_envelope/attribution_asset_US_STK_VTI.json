@@ -1,0 +1,34 @@
+{
+ "asset_id": "US_STK_VTI",
+ "asset_name": "US_STK_VTI",
+ "available": true,
+ "months": [
+  {
+   "asset_id": "US_STK_VTI",
+   "asset_name": "US_STK_VTI",
+   "delta": 71564.97,
+   "dq_detail": {
+    "kind": "first_seen",
+    "post_snapshot_tx_count": 0,
+    "post_snapshot_tx_sum": 0.0,
+    "snapshot_end_date": "2026-10-31"
+   },
+   "dq_flag": true,
+   "dq_reason": "本月首次出现 — 无期初快照 (mv_start=0)",
+   "events": [],
+   "fx_effect": 0.0,
+   "fx_not_included": 0,
+   "income_effect": 0.0,
+   "key": "US_STK_VTI",
+   "mv_end": 71564.97,
+   "mv_start": 0.0,
+   "price_effect": 0.0,
+   "residual": 71564.97,
+   "trade_effect": 0.0,
+   "transfer_effect": 0.0,
+   "unknown_assets": 0,
+   "unknown_reason": null
+  }
+ ],
+ "unavailable_reason": null
+}

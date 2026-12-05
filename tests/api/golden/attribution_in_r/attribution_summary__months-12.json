@@ -1,0 +1,80 @@
+{
+ "available": true,
+ "expense_basis_ttm": 0,
+ "gross_invested_ttm": 0,
+ "income_basis_ttm": 0,
+ "income_ttm": 0,
+ "internal_realloc_ttm": 0,
+ "investment_rate_ttm": null,
+ "months": [
+  {
+   "delta": 3585.9,
+   "dq_count": 0,
+   "flows": {
+    "external_in": 1030.0,
+    "external_out": 0.0,
+    "net_external": 1030.0
+   },
+   "flows_reason": null,
+   "fx_effect": -414.1,
+   "fx_not_included": 0,
+   "income_effect": 0.0,
+   "invest_ratio": 1.0,
+   "month": "2026-08",
+   "price_effect": 2970.0,
+   "residual": 0.0,
+   "savings_rate": null,
+   "trade_effect": 1030.0,
+   "transfer_effect": 0.0,
+   "unknown_assets": 0,
+   "unknown_reason": null
+  },
+  {
+   "delta": 4726.89,
+   "dq_count": 0,
+   "flows": {
+    "external_in": 3595.6,
+    "external_out": -1500.0,
+    "net_external": 2095.6
+   },
+   "flows_reason": null,
+   "fx_effect": -446.71,
+   "fx_not_included": 0,
+   "income_effect": 0.0,
+   "invest_ratio": 1.0,
+   "month": "2026-09",
+   "price_effect": 1578.0,
+   "residual": 0.0,
+   "savings_rate": null,
+   "trade_effect": 3595.6,
+   "transfer_effect": 0.0,
+   "unknown_assets": 0,
+   "unknown_reason": null
+  },
+  {
+   "delta": 7040.09,
+   "dq_count": 0,
+   "flows": null,
+   "flows_reason": null,
+   "fx_effect": -476.01,
+   "fx_not_included": 0,
+   "income_effect": 0.0,
+   "invest_ratio": null,
+   "month": "2026-10",
+   "price_effect": 7516.1,
+   "residual": 0.0,
+   "savings_rate": null,
+   "trade_effect": 0.0,
+   "transfer_effect": 0.0,
+   "unknown_assets": 0,
+   "unknown_reason": null
+  }
+ ],
+ "net_external_ttm": 0,
+ "rsu_retained_ttm": 0.0,
+ "savings_rate_ttm": null,
+ "unavailable_reason": null,
+ "undeployed_cash_ttm": 0.0,
+ "window_end_month": null,
+ "window_start_month": null
+}

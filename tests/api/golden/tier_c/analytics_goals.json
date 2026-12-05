@@ -1,0 +1,38 @@
+[
+ {
+  "created_at": "2026-11-20 09:30:00",
+  "current_amount": 0.0,
+  "goal_type": "retirement",
+  "id": 1,
+  "live": {
+   "current_amount": 173834.72,
+   "monthly_contribution": 6053.13,
+   "run_rate_status": "available"
+  },
+  "monthly_contribution": 0.0,
+  "months_remaining": 110,
+  "name": "Persona goal",
+  "notes": null,
+  "status": "active",
+  "target_amount": 500000.0,
+  "target_date": "2036-01-01"
+ },
+ {
+  "created_at": "2026-11-20 09:30:00",
+  "current_amount": 0.0,
+  "goal_type": "retirement",
+  "id": 2,
+  "live": {
+   "current_amount": 173834.72,
+   "monthly_contribution": 6053.13,
+   "run_rate_status": "available"
+  },
+  "monthly_contribution": 0.0,
+  "months_remaining": 158,
+  "name": "Retirement (persona)",
+  "notes": null,
+  "status": "active",
+  "target_amount": 3000000.0,
+  "target_date": "2040-01-01"
+ }
+]

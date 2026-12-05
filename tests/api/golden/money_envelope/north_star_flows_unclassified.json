@@ -1,0 +1,18 @@
+[
+ {
+  "amount": 1000.0,
+  "asset_id": "CASH_Deposit_CNY",
+  "flow_date": "2026-11-20",
+  "source_row_key": "fscash:CASH_Deposit_CNY|2026-11",
+  "source_table": "fs_cash_delta",
+  "transaction_type": "cash_delta"
+ },
+ {
+  "amount": 49000.0,
+  "asset_id": "CASH_Deposit_CNY",
+  "flow_date": "2026-10-31",
+  "source_row_key": "fscash:CASH_Deposit_CNY|2026-10",
+  "source_table": "fs_cash_delta",
+  "transaction_type": "cash_delta"
+ }
+]

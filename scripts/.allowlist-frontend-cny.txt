@@ -1,0 +1,10 @@
+# Allowlist for verify.sh check [c] (frontend divide-by-rate / literal-symbol guard, dual-currency-integrity.md I7.5).
+# One entry per line: <path relative to ux-command-center/>|<fixed text that must appear in the hit line>|<reason>.
+# An entry exempts only a hit in that file whose line contains that text. A line without all three fields is ignored.
+# The routes that are CNY by design format through useMoney(STORED_CNY), so no site needs an entry for a literal ¥.
+src/utils/useMoney.tsx|symbol: '¥' | '$'|the type of Money.symbol, not a formatter that hardcodes the symbol
+src/utils/useMoney.tsx|currency === 'USD' ? '$' : '¥'|the one place the served currency chooses the symbol
+src/utils/formatMoney.ts|symbol = '¥', decimals|formatMoneyStr default for an optional option; useMoney and useNativeMoney always pass the symbol
+src/utils/formatMoney.ts|if (code === 'CNY') return '¥'|symbolFor: the code-to-symbol table for native amounts
+src/utils/fxEffect.ts|symbol = '¥'|optional-parameter default of formatFxAmount; every caller passes the served symbol
+components/Layout.tsx|currency === 'CNY' ? '¥' : '$'|glyph on the currency toggle button showing the current reporting currency, not a figure

@@ -1,0 +1,18 @@
+{
+ "brent_crude": null,
+ "cash_available": 56600.0,
+ "market_pulse": null,
+ "market_pulse_sentiment": null,
+ "market_pulse_source": "unavailable",
+ "net_worth": 141700.0,
+ "pnl_24h": null,
+ "price_freshness": {
+  "holding_count": 3,
+  "last_price_at": null,
+  "status": "unpriced",
+  "unpriced_count": 3,
+  "unpriced_share": 1.0
+ },
+ "us10y": null,
+ "vix": null
+}
