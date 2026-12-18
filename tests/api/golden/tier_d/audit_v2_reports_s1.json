@@ -1,0 +1,54 @@
+{
+ "alert": false,
+ "asset_count_after": 5,
+ "asset_count_before": 4,
+ "by_source_after": {
+  "CN_Fund_Excel": {
+   "count": 1,
+   "value": 12000.0
+  },
+  "Schwab_CSV": {
+   "count": 2,
+   "value": 72000.0
+  }
+ },
+ "by_source_before": {
+  "Schwab_CSV": {
+   "count": 2,
+   "value": 70000.0
+  }
+ },
+ "created_at": "2026-11-19 09:30:00",
+ "id": "s1",
+ "info_messages": [
+  "prior info"
+ ],
+ "integrity_checks": [
+  {
+   "actual_value": "1234.5",
+   "name": "market_value_cny",
+   "passed": true,
+   "threshold": "<=2000"
+  },
+  {
+   "actual_value": "50000.0",
+   "name": "cash_floor",
+   "passed": false,
+   "threshold": ">=60000"
+  }
+ ],
+ "integrity_passed": 1,
+ "integrity_total": 2,
+ "is_no_change": false,
+ "net_worth_after": 950000.0,
+ "net_worth_before": 900000.0,
+ "net_worth_change_pct": 5.55,
+ "reader_counts": {
+  "Schwab_CSV": 2
+ },
+ "report_type": "sync",
+ "steps": null,
+ "warnings": [
+  "prior warning"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "alert": false,
+ "blocking_failed": 1,
+ "by_source_after": {
+  "CN_Fund_Excel": {
+   "count": 1,
+   "value": 12500.0
+  },
+  "Schwab_CSV": {
+   "count": 2,
+   "value": 73000.0
+  }
+ },
+ "by_source_before": {
+  "CN_Fund_Excel": {
+   "count": 1,
+   "value": 12000.0
+  },
+  "Schwab_CSV": {
+   "count": 2,
+   "value": 72000.0
+  }
+ },
+ "id": "td-sync-latest",
+ "info_messages": [
+  "latest info"
+ ],
+ "integrity_checks": [
+  {
+   "actual_value": "1234.5",
+   "name": "market_value_cny",
+   "passed": true,
+   "threshold": "<=2000"
+  },
+  {
+   "actual_value": "50000.0",
+   "name": "cash_floor",
+   "passed": false,
+   "threshold": ">=60000"
+  }
+ ],
+ "integrity_result": "1/2",
+ "integrity_status": "failed",
+ "is_no_change": false,
+ "net_worth_after": 1000000.0,
+ "net_worth_before": 950000.0,
+ "net_worth_delta": 5.26,
+ "reader_counts": {
+  "CN_Fund_Excel": 1,
+  "Schwab_CSV": 2
+ },
+ "steps": null,
+ "timestamp": "2026-11-20T09:30:00",
+ "type": "sync",
+ "warnings": [
+  "latest warning"
+ ]
+}

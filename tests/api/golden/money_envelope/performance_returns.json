@@ -1,0 +1,99 @@
+{
+ "account_series": [],
+ "coverage_status": {
+  "blockers": [],
+  "cn_coverage": {
+   "records": [],
+   "through": null
+  },
+  "coverage_end": "2026-11-20",
+  "frozen_end": "2026-11-20",
+  "in_progress": true,
+  "next_month": "2026-11-01",
+  "month_end": {
+   "included_through": "2026-11-20",
+   "months": [
+    {
+     "end": "2026-06-30",
+     "month": "2026-06",
+     "state": "reviewed"
+    },
+    {
+     "end": "2026-07-31",
+     "month": "2026-07",
+     "state": "reviewed"
+    },
+    {
+     "end": "2026-08-31",
+     "month": "2026-08",
+     "state": "reviewed"
+    },
+    {
+     "end": "2026-09-30",
+     "month": "2026-09",
+     "state": "reviewed"
+    },
+    {
+     "end": "2026-10-31",
+     "month": "2026-10",
+     "state": "reviewed"
+    },
+    {
+     "end": "2026-11-30",
+     "month": "2026-11",
+     "state": "in_progress"
+    }
+   ],
+   "reviewed_through": "2026-11-20"
+  }
+ },
+ "currency": "CNY",
+ "history_changed_since_review": false,
+ "input_fingerprint": null,
+ "investment_bridge": null,
+ "locked_history_corrections": null,
+ "mwr_as_of": null,
+ "mwr_method": null,
+ "mwr_period_start": null,
+ "mwr_quality": "unavailable",
+ "mwr_review_state": null,
+ "mwr_scope": null,
+ "mwr_solver_status": null,
+ "mwr_unavailable_reason": "coverage_or_endpoint_unavailable",
+ "mwr_xirr": null,
+ "period": "all_time",
+ "scope": "investment_accounts",
+ "twr_1y": null,
+ "twr_1y_start": null,
+ "twr_annualized": null,
+ "twr_as_of": null,
+ "twr_cumulative": null,
+ "twr_method": null,
+ "twr_period_start": null,
+ "twr_quality": "unavailable",
+ "twr_review_state": null,
+ "twr_scope": null,
+ "twr_unavailable_reason": "source_invalid",
+ "twr_ytd": null,
+ "twr_ytd_start": null,
+ "latest_point": {
+  "date": "2026-11-20",
+  "invested": null,
+  "invested_reason": "no_series",
+  "source": "readers",
+  "value": 91700.0
+ },
+ "scope_reconciliation": {
+  "excluded_from_net_worth": 0.0,
+  "include_non_rebalanceable": false,
+  "investment_accounts": 91700.0,
+  "net_worth": 141700.0,
+  "outside": [
+   {
+    "asset_class": "Cash Deposit",
+    "asset_class_cn": "定期存款",
+    "value": 50000.0
+   }
+  ]
+ }
+}

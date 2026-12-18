@@ -1,0 +1,46 @@
+{
+ "by_classification": {
+  "external_contribution": 0.0,
+  "income_reinvested": 0.0,
+  "internal_transfer": 0.0
+ },
+ "investment": {
+  "by_destination_ttm": {
+   "bank_wealth": 0,
+   "cn_fund": 0,
+   "gold": 0,
+   "us_ibkr": 0,
+   "us_schwab": 0
+  },
+  "expense_basis_ttm": 0,
+  "gross_invested_ttm": 0,
+  "income_basis_ttm": 0,
+  "income_ttm": 0,
+  "internal_realloc_ttm": 0,
+  "investment_numerator_ttm": 0.0,
+  "investment_rate_ttm": null,
+  "months_with_contribution": null,
+  "months_with_contribution_window": null,
+  "net_external_ttm": 0,
+  "pass_through_in_ttm": 0,
+  "pass_through_out_ttm": 0,
+  "redemptions_ttm": 0,
+  "rsu_retained_ttm": 0.0,
+  "savings_rate_ttm": null,
+  "series": [],
+  "undeployed_cash_ttm": 0.0,
+  "window_end_month": null,
+  "window_start_month": null
+ },
+ "rsu": {
+  "oversold_shares": 0.0,
+  "retained_shares": 0.0,
+  "retained_ttm": 0.0,
+  "vest_gross_ttm": 0.0,
+  "window_end_month": null,
+  "window_start_month": null
+ },
+ "trailing_12m_sum": 0.0,
+ "unclassified_count": 2,
+ "ytd_sum": 0.0
+}

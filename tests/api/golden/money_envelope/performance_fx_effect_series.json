@@ -1,0 +1,296 @@
+{
+ "computed_at": "2026-11-20T09:30:00",
+ "items": [
+  {
+   "by_group": {
+    "us_brokers": 0.0
+   },
+   "currency_effect": 0.0,
+   "method": "exact",
+   "month": "2025-12",
+   "partial": false,
+   "rate_diff_flag": false,
+   "rate_diff_pct": null,
+   "usd_rate_end": {
+    "date": "2025-12-31",
+    "pair": "USDCNY",
+    "rate": 6.93964,
+    "source": "FRED:DEXCHUS"
+   },
+   "usd_rate_start": {
+    "date": "2025-11-30",
+    "pair": "USDCNY",
+    "rate": 6.97033,
+    "source": "FRED:DEXCHUS"
+   },
+   "workbook_usd_rate": null
+  },
+  {
+   "by_group": {
+    "us_brokers": 0.0
+   },
+   "currency_effect": 0.0,
+   "method": "exact",
+   "month": "2026-01",
+   "partial": false,
+   "rate_diff_flag": false,
+   "rate_diff_pct": null,
+   "usd_rate_end": {
+    "date": "2026-01-31",
+    "pair": "USDCNY",
+    "rate": 6.90895,
+    "source": "FRED:DEXCHUS"
+   },
+   "usd_rate_start": {
+    "date": "2025-12-31",
+    "pair": "USDCNY",
+    "rate": 6.93964,
+    "source": "FRED:DEXCHUS"
+   },
+   "workbook_usd_rate": null
+  },
+  {
+   "by_group": {
+    "us_brokers": 0.0
+   },
+   "currency_effect": 0.0,
+   "method": "exact",
+   "month": "2026-02",
+   "partial": false,
+   "rate_diff_flag": false,
+   "rate_diff_pct": null,
+   "usd_rate_end": {
+    "date": "2026-02-28",
+    "pair": "USDCNY",
+    "rate": 6.88123,
+    "source": "FRED:DEXCHUS"
+   },
+   "usd_rate_start": {
+    "date": "2026-01-31",
+    "pair": "USDCNY",
+    "rate": 6.90895,
+    "source": "FRED:DEXCHUS"
+   },
+   "workbook_usd_rate": null
+  },
+  {
+   "by_group": {
+    "us_brokers": 0.0
+   },
+   "currency_effect": 0.0,
+   "method": "exact",
+   "month": "2026-03",
+   "partial": false,
+   "rate_diff_flag": false,
+   "rate_diff_pct": null,
+   "usd_rate_end": {
+    "date": "2026-03-31",
+    "pair": "USDCNY",
+    "rate": 6.85054,
+    "source": "FRED:DEXCHUS"
+   },
+   "usd_rate_start": {
+    "date": "2026-02-28",
+    "pair": "USDCNY",
+    "rate": 6.88123,
+    "source": "FRED:DEXCHUS"
+   },
+   "workbook_usd_rate": null
+  },
+  {
+   "by_group": {
+    "us_brokers": 0.0
+   },
+   "currency_effect": 0.0,
+   "method": "exact",
+   "month": "2026-04",
+   "partial": false,
+   "rate_diff_flag": false,
+   "rate_diff_pct": null,
+   "usd_rate_end": {
+    "date": "2026-04-30",
+    "pair": "USDCNY",
+    "rate": 6.82084,
+    "source": "FRED:DEXCHUS"
+   },
+   "usd_rate_start": {
+    "date": "2026-03-31",
+    "pair": "USDCNY",
+    "rate": 6.85054,
+    "source": "FRED:DEXCHUS"
+   },
+   "workbook_usd_rate": null
+  },
+  {
+   "by_group": {
+    "us_brokers": 0.0
+   },
+   "currency_effect": 0.0,
+   "method": "exact",
+   "month": "2026-05",
+   "partial": false,
+   "rate_diff_flag": false,
+   "rate_diff_pct": null,
+   "usd_rate_end": {
+    "date": "2026-05-31",
+    "pair": "USDCNY",
+    "rate": 6.79015,
+    "source": "FRED:DEXCHUS"
+   },
+   "usd_rate_start": {
+    "date": "2026-04-30",
+    "pair": "USDCNY",
+    "rate": 6.82084,
+    "source": "FRED:DEXCHUS"
+   },
+   "workbook_usd_rate": null
+  },
+  {
+   "by_group": {
+    "us_brokers": 0.0
+   },
+   "currency_effect": 0.0,
+   "method": "exact",
+   "month": "2026-06",
+   "partial": false,
+   "rate_diff_flag": false,
+   "rate_diff_pct": null,
+   "usd_rate_end": {
+    "date": "2026-06-30",
+    "pair": "USDCNY",
+    "rate": 6.76045,
+    "source": "FRED:DEXCHUS"
+   },
+   "usd_rate_start": {
+    "date": "2026-05-31",
+    "pair": "USDCNY",
+    "rate": 6.79015,
+    "source": "FRED:DEXCHUS"
+   },
+   "workbook_usd_rate": null
+  },
+  {
+   "by_group": {
+    "us_brokers": 0.0
+   },
+   "currency_effect": 0.0,
+   "method": "exact",
+   "month": "2026-07",
+   "partial": false,
+   "rate_diff_flag": false,
+   "rate_diff_pct": null,
+   "usd_rate_end": {
+    "date": "2026-07-31",
+    "pair": "USDCNY",
+    "rate": 6.72976,
+    "source": "FRED:DEXCHUS"
+   },
+   "usd_rate_start": {
+    "date": "2026-06-30",
+    "pair": "USDCNY",
+    "rate": 6.76045,
+    "source": "FRED:DEXCHUS"
+   },
+   "workbook_usd_rate": null
+  },
+  {
+   "by_group": {
+    "us_brokers": 0.0
+   },
+   "currency_effect": 0.0,
+   "method": "exact",
+   "month": "2026-08",
+   "partial": false,
+   "rate_diff_flag": false,
+   "rate_diff_pct": null,
+   "usd_rate_end": {
+    "date": "2026-08-31",
+    "pair": "USDCNY",
+    "rate": 6.69907,
+    "source": "FRED:DEXCHUS"
+   },
+   "usd_rate_start": {
+    "date": "2026-07-31",
+    "pair": "USDCNY",
+    "rate": 6.72976,
+    "source": "FRED:DEXCHUS"
+   },
+   "workbook_usd_rate": null
+  },
+  {
+   "by_group": {
+    "us_brokers": 0.0
+   },
+   "currency_effect": 0.0,
+   "method": "exact",
+   "month": "2026-09",
+   "partial": false,
+   "rate_diff_flag": false,
+   "rate_diff_pct": null,
+   "usd_rate_end": {
+    "date": "2026-09-30",
+    "pair": "USDCNY",
+    "rate": 6.66937,
+    "source": "FRED:DEXCHUS"
+   },
+   "usd_rate_start": {
+    "date": "2026-08-31",
+    "pair": "USDCNY",
+    "rate": 6.69907,
+    "source": "FRED:DEXCHUS"
+   },
+   "workbook_usd_rate": null
+  },
+  {
+   "by_group": {
+    "us_brokers": 0.0
+   },
+   "currency_effect": 0.0,
+   "method": "exact",
+   "month": "2026-10",
+   "partial": false,
+   "rate_diff_flag": false,
+   "rate_diff_pct": null,
+   "usd_rate_end": {
+    "date": "2026-10-31",
+    "pair": "USDCNY",
+    "rate": 6.63868,
+    "source": "FRED:DEXCHUS"
+   },
+   "usd_rate_start": {
+    "date": "2026-09-30",
+    "pair": "USDCNY",
+    "rate": 6.66937,
+    "source": "FRED:DEXCHUS"
+   },
+   "workbook_usd_rate": null
+  },
+  {
+   "by_group": {
+    "us_brokers": 0.0
+   },
+   "currency_effect": 0.0,
+   "method": "exact",
+   "month": "2026-11",
+   "partial": true,
+   "rate_diff_flag": false,
+   "rate_diff_pct": null,
+   "usd_rate_end": {
+    "date": "2026-11-20",
+    "pair": "USDCNY",
+    "rate": 6.6,
+    "source": "live:yfinance"
+   },
+   "usd_rate_start": {
+    "date": "2026-10-31",
+    "pair": "USDCNY",
+    "rate": 6.63868,
+    "source": "FRED:DEXCHUS"
+   },
+   "workbook_usd_rate": null
+  }
+ ],
+ "months": 12,
+ "problems": [],
+ "reporting_currency": "CNY"
+}

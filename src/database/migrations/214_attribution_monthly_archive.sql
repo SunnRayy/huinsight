@@ -1,0 +1,13 @@
+-- V214: archive of the Monthly Attribution rows as computed before the currency split
+-- (Program DCY WS-3c, docs/api-specs/fx-effect.md A7). Runs before V215 and before the
+-- one-time recompute (sync_state flag dcy_attribution_recomputed_v1), which rewrites
+-- every month from 2026-01; this table keeps the rows that recompute replaces.
+-- Created once: IF NOT EXISTS never overwrites an existing archive. The connector
+-- records V214 only when the archive holds as many rows as attribution_monthly
+-- (post-condition in src/database/connector.py), so a pre-existing or partial
+-- archive is reported instead of burning the version.
+-- Not mirrored in schema.sql on purpose: schema.sql runs before the migrations on every
+-- start, and an empty archive created there would turn this copy into a no-op.
+-- Retention (AGENTS.md Rule 25): one fixed snapshot, no growth; kept until release 0.5.0,
+-- then dropped by a migration with the owner's OK (fx-effect.md A7).
+CREATE TABLE IF NOT EXISTS attribution_monthly_archive_v1 AS SELECT * FROM attribution_monthly;

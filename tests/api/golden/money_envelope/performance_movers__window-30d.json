@@ -1,0 +1,30 @@
+{
+ "excluded_unpriced_count": 3,
+ "level": "asset",
+ "movers": [
+  {
+   "asset_count": 1,
+   "key": "CN_FUND_1",
+   "market_value": 12500.0,
+   "name": "CN_FUND_1",
+   "pct_change": 1.527,
+   "pl_impact": 188.0,
+   "sub_class": "CN Equity (A股)",
+   "top_class": "Equity (股票)",
+   "window_covered": true
+  },
+  {
+   "asset_count": 1,
+   "key": "US_STK_VTI",
+   "market_value": 72600.0,
+   "name": "US_STK_VTI",
+   "pct_change": 1.7341,
+   "pl_impact": 1237.5,
+   "sub_class": "US Equity (美股)",
+   "top_class": "Equity (股票)",
+   "window_covered": true
+  }
+ ],
+ "window": "30d",
+ "window_start": "2026-10-21"
+}

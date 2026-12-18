@@ -1,0 +1,10 @@
+{
+ "beta": 1.04,
+ "div_score": 6,
+ "sharpe": -0.49,
+ "sharpe_status": "POOR",
+ "var_95": 3.99,
+ "var_95_status": "HIGH",
+ "volatility": 38.43,
+ "volatility_status": "HIGH"
+}

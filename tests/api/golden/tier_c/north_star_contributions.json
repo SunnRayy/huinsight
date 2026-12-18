@@ -1,0 +1,285 @@
+{
+ "by_classification": {
+  "external_contribution": 84210.39,
+  "income_reinvested": 0.0,
+  "internal_transfer": 7080.67
+ },
+ "investment": {
+  "by_destination_ttm": {
+   "bank_wealth": 0.0,
+   "cn_fund": 21000.0,
+   "gold": 0.0,
+   "us_ibkr": 0.0,
+   "us_schwab": 34167.57
+  },
+  "expense_basis_ttm": 171200.0,
+  "gross_invested_ttm": 55167.57,
+  "income_basis_ttm": 510000.0,
+  "income_ttm": 514100.0,
+  "internal_realloc_ttm": 2000.0,
+  "investment_numerator_ttm": 72637.57,
+  "investment_rate_ttm": 0.14242660784313727,
+  "months_with_contribution": 9,
+  "months_with_contribution_window": 12,
+  "net_external_ttm": 53167.57,
+  "pass_through_in_ttm": 2100.0,
+  "pass_through_out_ttm": 900.0,
+  "redemptions_ttm": 2000.0,
+  "rsu_retained_ttm": 19470.0,
+  "savings_rate_ttm": 0.6643137254901961,
+  "series": [
+   {
+    "by_destination": {
+     "bank_wealth": 0.0,
+     "cn_fund": 0.0,
+     "gold": 0.0,
+     "us_ibkr": 0.0,
+     "us_schwab": 0.0
+    },
+    "expense_basis": 14200.0,
+    "gross_invested": 0.0,
+    "income": 43000.0,
+    "income_basis": 43000.0,
+    "month": "2026-07",
+    "pass_through_in": 0.0,
+    "pass_through_out": 0.0,
+    "redemptions": 0.0
+   },
+   {
+    "by_destination": {
+     "bank_wealth": 0.0,
+     "cn_fund": 0.0,
+     "gold": 0.0,
+     "us_ibkr": 0.0,
+     "us_schwab": 0.0
+    },
+    "expense_basis": 14400.0,
+    "gross_invested": 0.0,
+    "income": 42900.0,
+    "income_basis": 42000.0,
+    "month": "2026-03",
+    "pass_through_in": 900.0,
+    "pass_through_out": 0.0,
+    "redemptions": 0.0
+   },
+   {
+    "by_destination": {
+     "bank_wealth": 0.0,
+     "cn_fund": 0.0,
+     "gold": 0.0,
+     "us_ibkr": 0.0,
+     "us_schwab": 0.0
+    },
+    "expense_basis": 14600.0,
+    "gross_invested": 0.0,
+    "income": 43000.0,
+    "income_basis": 43000.0,
+    "month": "2026-05",
+    "pass_through_in": 0.0,
+    "pass_through_out": 0.0,
+    "redemptions": 0.0
+   },
+   {
+    "by_destination": {
+     "bank_wealth": 0.0,
+     "cn_fund": 0.0,
+     "gold": 0.0,
+     "us_ibkr": 0.0,
+     "us_schwab": 13857.9
+    },
+    "expense_basis": 14100.0,
+    "gross_invested": 13857.9,
+    "income": 41000.0,
+    "income_basis": 41000.0,
+    "month": "2026-01",
+    "pass_through_in": 0.0,
+    "pass_through_out": 0.0,
+    "redemptions": 0.0
+   },
+   {
+    "by_destination": {
+     "bank_wealth": 0.0,
+     "cn_fund": 0.0,
+     "gold": 0.0,
+     "us_ibkr": 0.0,
+     "us_schwab": 6719.07
+    },
+    "expense_basis": 14100.0,
+    "gross_invested": 6719.07,
+    "income": 46000.0,
+    "income_basis": 44000.0,
+    "month": "2026-08",
+    "pass_through_in": 0.0,
+    "pass_through_out": 0.0,
+    "redemptions": 2000.0
+   },
+   {
+    "by_destination": {
+     "bank_wealth": 0.0,
+     "cn_fund": 0.0,
+     "gold": 0.0,
+     "us_ibkr": 0.0,
+     "us_schwab": 7020.03
+    },
+    "expense_basis": 14200.0,
+    "gross_invested": 7020.03,
+    "income": 40000.0,
+    "income_basis": 40000.0,
+    "month": "2025-10",
+    "pass_through_in": 0.0,
+    "pass_through_out": 1200.0,
+    "redemptions": 0.0
+   },
+   {
+    "by_destination": {
+     "bank_wealth": 0.0,
+     "cn_fund": 1000.0,
+     "gold": 0.0,
+     "us_ibkr": 0.0,
+     "us_schwab": 3329.34
+    },
+    "expense_basis": 14500.0,
+    "gross_invested": 4329.34,
+    "income": 44000.0,
+    "income_basis": 44000.0,
+    "month": "2026-10",
+    "pass_through_in": 0.0,
+    "pass_through_out": 0.0,
+    "redemptions": 0.0
+   },
+   {
+    "by_destination": {
+     "bank_wealth": 0.0,
+     "cn_fund": 2000.0,
+     "gold": 0.0,
+     "us_ibkr": 0.0,
+     "us_schwab": 0.0
+    },
+    "expense_basis": 15000.0,
+    "gross_invested": 2000.0,
+    "income": 41000.0,
+    "income_basis": 41000.0,
+    "month": "2025-12",
+    "pass_through_in": 0.0,
+    "pass_through_out": 0.0,
+    "redemptions": 0.0
+   },
+   {
+    "by_destination": {
+     "bank_wealth": 0.0,
+     "cn_fund": 2500.0,
+     "gold": 0.0,
+     "us_ibkr": 0.0,
+     "us_schwab": 0.0
+    },
+    "expense_basis": 14000.0,
+    "gross_invested": 2500.0,
+    "income": 43000.0,
+    "income_basis": 43000.0,
+    "month": "2026-06",
+    "pass_through_in": 0.0,
+    "pass_through_out": 0.0,
+    "redemptions": 0.0
+   },
+   {
+    "by_destination": {
+     "bank_wealth": 0.0,
+     "cn_fund": 3000.0,
+     "gold": 0.0,
+     "us_ibkr": 0.0,
+     "us_schwab": 0.0
+    },
+    "expense_basis": 14000.0,
+    "gross_invested": 3000.0,
+    "income": 40000.0,
+    "income_basis": 40000.0,
+    "month": "2025-09",
+    "pass_through_in": 0.0,
+    "pass_through_out": 0.0,
+    "redemptions": 0.0
+   },
+   {
+    "by_destination": {
+     "bank_wealth": 0.0,
+     "cn_fund": 3000.0,
+     "gold": 0.0,
+     "us_ibkr": 0.0,
+     "us_schwab": 10261.26
+    },
+    "expense_basis": 13900.0,
+    "gross_invested": 13261.26,
+    "income": 42000.0,
+    "income_basis": 42000.0,
+    "month": "2026-04",
+    "pass_through_in": 0.0,
+    "pass_through_out": 0.0,
+    "redemptions": 0.0
+   },
+   {
+    "by_destination": {
+     "bank_wealth": 0.0,
+     "cn_fund": 3500.0,
+     "gold": 0.0,
+     "us_ibkr": 0.0,
+     "us_schwab": 0.0
+    },
+    "expense_basis": 14300.0,
+    "gross_invested": 3500.0,
+    "income": 44000.0,
+    "income_basis": 44000.0,
+    "month": "2026-09",
+    "pass_through_in": 0.0,
+    "pass_through_out": 0.0,
+    "redemptions": 0.0
+   },
+   {
+    "by_destination": {
+     "bank_wealth": 0.0,
+     "cn_fund": 4000.0,
+     "gold": 0.0,
+     "us_ibkr": 0.0,
+     "us_schwab": 0.0
+    },
+    "expense_basis": 14300.0,
+    "gross_invested": 4000.0,
+    "income": 42000.0,
+    "income_basis": 42000.0,
+    "month": "2026-02",
+    "pass_through_in": 0.0,
+    "pass_through_out": 900.0,
+    "redemptions": 0.0
+   },
+   {
+    "by_destination": {
+     "bank_wealth": 0.0,
+     "cn_fund": 5000.0,
+     "gold": 0.0,
+     "us_ibkr": 0.0,
+     "us_schwab": 0.0
+    },
+    "expense_basis": 13800.0,
+    "gross_invested": 5000.0,
+    "income": 42200.0,
+    "income_basis": 41000.0,
+    "month": "2025-11",
+    "pass_through_in": 1200.0,
+    "pass_through_out": 0.0,
+    "redemptions": 0.0
+   }
+  ],
+  "undeployed_cash_ttm": 266162.43,
+  "window_end_month": "2026-10",
+  "window_start_month": "2025-11"
+ },
+ "rsu": {
+  "oversold_shares": 0,
+  "retained_shares": 19.0,
+  "retained_ttm": 19470.0,
+  "vest_gross_ttm": 20460.0,
+  "window_end_month": "2026-10",
+  "window_start_month": "2025-11"
+ },
+ "trailing_12m_sum": 84210.39,
+ "unclassified_count": 6,
+ "ytd_sum": 84210.39
+}

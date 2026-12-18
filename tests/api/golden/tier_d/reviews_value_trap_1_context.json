@@ -1,0 +1,65 @@
+{
+ "asset_id": "US_STK_VTI",
+ "case_file": {
+  "asset_id": "US_STK_VTI"
+ },
+ "decision_history": [
+  {
+   "action": "BUY",
+   "log_date": "2026-11-12",
+   "price": 205.0,
+   "quantity": 3.0,
+   "rule_bucket": null,
+   "verification_status": "pending"
+  },
+  {
+   "action": "SELL",
+   "log_date": "2026-11-10",
+   "price": 215.0,
+   "quantity": 5.0,
+   "rule_bucket": null,
+   "verification_status": "pending"
+  }
+ ],
+ "decision_history_total": 2,
+ "loss": {
+  "days_open": 10,
+  "trigger_threshold_pct": -25.0,
+  "unrealized_return_pct": -30.0
+ },
+ "lot_detail": {
+  "avg_cost": 200.0,
+  "lots": [
+   {
+    "date": "2025-03-03",
+    "price_unit": 200.0,
+    "quantity": 50.0
+   }
+  ],
+  "open_lot_count": 1,
+  "open_qty": 50.0,
+  "truncated": false
+ },
+ "memo_linkage": {
+  "display_text": "Memo linkage not backfilled — verify manually before ruling",
+  "memos": [],
+  "state": "unresolved"
+ },
+ "position": {
+  "cost_price_unit": 200.0,
+  "currency": "USD",
+  "freshness": {
+   "fresh": true,
+   "freshness_class": "fast",
+   "price": 220.0,
+   "price_date": "2026-11-20"
+  },
+  "market_price_unit": 220.0,
+  "market_value": 72600.0,
+  "price": 220.0,
+  "price_date": "2026-11-20",
+  "qty": 50.0,
+  "snapshot_date": "2026-11-20"
+ },
+ "review_id": 1
+}

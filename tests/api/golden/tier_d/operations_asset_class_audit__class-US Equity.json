@@ -1,0 +1,59 @@
+{
+ "active_assets": 2,
+ "class_name": "US Equity",
+ "class_name_cn": "美股",
+ "groups": [
+  {
+   "asset_count": 1,
+   "assets": [
+    {
+     "asset_id": "CN_FUND_QDII",
+     "currency": "CNY",
+     "display_name": "CN_FUND_QDII",
+     "last_activity": "2026-11-20",
+     "legacy_influence": false,
+     "market_value": 5500.0,
+     "open_case_url": "/asset-case-file?asset_id=CN_FUND_QDII",
+     "open_run_url": "/import",
+     "open_tx_url": "/transactions?asset_id=CN_FUND_QDII",
+     "primary_signal": "no anomalies",
+     "quantity": 5000.0,
+     "status": "healthy",
+     "value_issue": false
+    }
+   ],
+   "flagged_asset_count": 0,
+   "group_type": "reader_sources",
+   "latest_activity": "2026-11-20",
+   "source_system": "CN_Fund_Excel",
+   "status": "healthy"
+  },
+  {
+   "asset_count": 1,
+   "assets": [
+    {
+     "asset_id": "US_STK_VTI",
+     "currency": "USD",
+     "display_name": "US_STK_VTI",
+     "last_activity": "2026-11-20",
+     "legacy_influence": false,
+     "market_value": 72600.0,
+     "open_case_url": "/asset-case-file?asset_id=US_STK_VTI",
+     "open_run_url": "/import",
+     "open_tx_url": "/transactions?asset_id=US_STK_VTI",
+     "primary_signal": "no anomalies",
+     "quantity": 50.0,
+     "status": "healthy",
+     "value_issue": false
+    }
+   ],
+   "flagged_asset_count": 0,
+   "group_type": "reader_sources",
+   "latest_activity": "2026-11-20",
+   "source_system": "Schwab_CSV",
+   "status": "healthy"
+  }
+ ],
+ "open_cases": 0,
+ "total_value": 78100.0
+}

@@ -1,0 +1,38 @@
+{
+ "latest_snapshot": "2026-10-01",
+ "rows": [
+  {
+   "HKD Rate": 0.850751,
+   "HKD存款_HSBC": 8507.51,
+   "HKD存款_HSBC_HKD": 10000.0,
+   "USD Rate": 6.65868,
+   "USD_Deposit_BankA": 13317.36,
+   "USD_Deposit_BankA_USD": 2000.0,
+   "USD_Deposit_BankB": 26634.72,
+   "USD_Deposit_BankB_USD": 4000,
+   "record_key": "2026-10-01",
+   "snapshot_date": "2026-10-01",
+   "合计净资产": 548144.85,
+   "合计总资产": 551474.19,
+   "房产_HOME": 300000.0,
+   "投资资产_公司RSU_Amazon Stock": 34625.14,
+   "投资资产_公司RSU_Amazon Stock_USD": 5200,
+   "投资资产_公司RSU_Google Stock": 0,
+   "投资资产_公司RSU_Google Stock_USD": 0,
+   "投资资产_股票基金_A股基金": 61000,
+   "投资资产_股票基金_美股基金_IBKR": 0,
+   "投资资产_股票基金_美股基金_IBKR_USD": 0,
+   "投资资产_股票基金_美股基金_Schwab": 85896.97,
+   "投资资产_股票基金_美股基金_Schwab_USD": 12900,
+   "投资资产_黄金_实物黄金(克)": 20.0,
+   "投资资产_黄金_纸黄金(元)": 0,
+   "现金_活期_BankA": 30000.0,
+   "短期负债_信用卡": 3329.34,
+   "短期负债_信用卡_USD": 500.0,
+   "资产负债率 %": 12.5,
+   "长期负债_房贷": 355000.0
+  }
+ ],
+ "snapshot_count": 14,
+ "total_rows": 14
+}

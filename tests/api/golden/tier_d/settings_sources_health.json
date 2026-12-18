@@ -1,0 +1,83 @@
+{
+ "all_healthy": false,
+ "last_sync_at": "2026-11-20T09:30:00",
+ "sources": [
+  {
+   "file_modified": null,
+   "file_path": "",
+   "file_size_bytes": null,
+   "file_stale": false,
+   "last_sync_at": "2026-11-20T09:30:00",
+   "net_value_cny": 12500.0,
+   "reader": "cn_fund",
+   "row_count": 1,
+   "status": "missing"
+  },
+  {
+   "file_modified": null,
+   "file_path": "",
+   "file_size_bytes": null,
+   "file_stale": false,
+   "last_sync_at": "2026-11-20T09:30:00",
+   "net_value_cny": 73000.0,
+   "reader": "schwab",
+   "row_count": 2,
+   "status": "missing"
+  },
+  {
+   "file_modified": null,
+   "file_path": "",
+   "file_size_bytes": null,
+   "file_stale": false,
+   "last_sync_at": "2026-11-20T09:30:00",
+   "net_value_cny": null,
+   "reader": "financial_summary",
+   "row_count": null,
+   "status": "missing"
+  },
+  {
+   "file_modified": null,
+   "file_path": "",
+   "file_size_bytes": null,
+   "file_stale": false,
+   "last_sync_at": "2026-11-20T09:30:00",
+   "net_value_cny": null,
+   "reader": "gold",
+   "row_count": null,
+   "status": "missing"
+  },
+  {
+   "file_modified": null,
+   "file_path": "",
+   "file_size_bytes": null,
+   "file_stale": false,
+   "last_sync_at": "2026-11-20T09:30:00",
+   "net_value_cny": null,
+   "reader": "ibkr",
+   "row_count": null,
+   "status": "missing"
+  },
+  {
+   "file_modified": null,
+   "file_path": "",
+   "file_size_bytes": null,
+   "file_stale": false,
+   "last_sync_at": "2026-11-20T09:30:00",
+   "net_value_cny": null,
+   "reader": "insurance",
+   "row_count": null,
+   "status": "missing"
+  },
+  {
+   "file_modified": null,
+   "file_path": "",
+   "file_size_bytes": null,
+   "file_stale": false,
+   "last_sync_at": "2026-11-20T09:30:00",
+   "net_value_cny": null,
+   "reader": "rsu",
+   "row_count": null,
+   "status": "missing"
+  }
+ ]
+}

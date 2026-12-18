@@ -1,0 +1,10 @@
+{
+ "expected_return": 0.05,
+ "goal_id": 2,
+ "month_count": 12,
+ "probability": 0.017,
+ "return_basis": "assumption",
+ "volatility": 0.12,
+ "window_end": "2026-10-31",
+ "window_start": "2025-10-31"
+}

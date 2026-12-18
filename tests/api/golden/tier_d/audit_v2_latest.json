@@ -1,0 +1,15 @@
+{
+ "alert": false,
+ "created_at": "2026-11-20 09:30:00",
+ "id": "td-sync-latest",
+ "info_messages": [
+  "latest info"
+ ],
+ "integrity_passed": 1,
+ "integrity_total": 2,
+ "is_no_change": false,
+ "net_worth_after": 1000000.0,
+ "net_worth_before": 950000.0,
+ "net_worth_change_pct": 5.26,
+ "report_type": "sync"
+}
