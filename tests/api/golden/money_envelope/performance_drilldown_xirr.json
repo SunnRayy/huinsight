@@ -1,0 +1,130 @@
+{
+ "by_account_xirr": {
+  "accounts": [
+   {
+    "asset_count": 1,
+    "covered_pct": 100.0,
+    "name": "CN mutual funds",
+    "xirr_pct": 14.11
+   },
+   {
+    "asset_count": 2,
+    "covered_pct": 100.0,
+    "name": "US brokerage (Schwab + IBKR)",
+    "xirr_pct": 6.56
+   }
+  ],
+  "assets": [
+   {
+    "asset_id": "CN_FUND_1",
+    "market_value": 12500.0,
+    "name": "CN_FUND_1",
+    "top_class": "Equity",
+    "top_class_cn": "股票",
+    "xirr_pct": 14.11
+   },
+   {
+    "asset_id": "US_STK_SOLD",
+    "market_value": 0.0,
+    "name": "US_STK_SOLD",
+    "top_class": "Equity",
+    "top_class_cn": "股票",
+    "xirr_pct": 24.21
+   },
+   {
+    "asset_id": "US_STK_VTI",
+    "market_value": 72600.0,
+    "name": "US_STK_VTI",
+    "top_class": "Equity",
+    "top_class_cn": "股票",
+    "xirr_pct": 5.71
+   }
+  ],
+  "basis": "transaction_constant_fx",
+  "classes": [
+   {
+    "asset_count": 3,
+    "covered_pct": 100.0,
+    "name": "Equity",
+    "xirr_pct": 7.66
+   }
+  ],
+  "covered_pct": 100.0,
+  "portfolio_xirr_pct": 7.66
+ },
+ "by_account_xirr_unavailable_reason": null,
+ "currency_meta": {
+  "fx_basis": "stored",
+  "fx_pair": "USDCNY",
+  "fx_source": "live:yfinance",
+  "reason": null,
+  "requested": "CNY",
+  "requested_from": "default"
+ },
+ "end_date": null,
+ "fixed_asset_adjustment": null,
+ "flows_by_source": [],
+ "fx_as_of": "2026-11-20",
+ "fx_rate": 6.6,
+ "headline": {
+  "accounts_only_xirr_pct": null,
+  "closing_value": null,
+  "flow_count": 0,
+  "investment_gain": null,
+  "net_external_flow": null,
+  "opening_value": null,
+  "twr_pct": null,
+  "xirr_pct": null,
+  "xirr_reason": "coverage_or_endpoint_unavailable"
+ },
+ "metric": "xirr",
+ "period": "all_time",
+ "periods": [],
+ "periods_unavailable_reason": "no_monthly_inputs",
+ "reconciliation": {
+  "bridge_flow": null,
+  "bridge_gain": null,
+  "flow_difference": null,
+  "gain_difference": null,
+  "periods_flow_sum": null,
+  "periods_gain_sum": null,
+  "reconciled": false
+ },
+ "reporting_currency": "CNY",
+ "scope": {
+  "excluded_groups": [
+   "Bank Wealth",
+   "Fixed Income",
+   "Household Cash",
+   "Insurance",
+   "Pension",
+   "Real Estate"
+  ],
+  "include_non_rebalanceable": false,
+  "included_accounts": [
+   "IBKR",
+   "Paper Gold",
+   "RSU",
+   "Schwab",
+   "TTFund"
+  ],
+  "key": "investment_accounts",
+  "scope_reconciliation": {
+   "excluded_from_net_worth": 0.0,
+   "investment_accounts": 91700.0,
+   "net_worth": 141700.0,
+   "outside": [
+    {
+     "asset_class": "Cash Deposit",
+     "asset_class_cn": "定期存款",
+     "value": 50000.0
+    }
+   ],
+   "outside_total": 50000.0
+  },
+  "toggle_applies": false
+ },
+ "start_date": null,
+ "surface": "returns",
+ "top_flows": []
+}

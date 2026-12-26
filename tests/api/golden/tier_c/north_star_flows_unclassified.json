@@ -1,0 +1,50 @@
+[
+ {
+  "amount": 1000.0,
+  "asset_id": "CASH_Deposit_CNY",
+  "flow_date": "2026-11-20",
+  "source_row_key": "fscash:CASH_Deposit_CNY|2026-11",
+  "source_table": "fs_cash_delta",
+  "transaction_type": "cash_delta"
+ },
+ {
+  "amount": 10001.88,
+  "asset_id": "CASH_Deposit_BankB_USD",
+  "flow_date": "2026-08-01",
+  "source_row_key": "fscash:CASH_Deposit_BankB_USD|2026-08",
+  "source_table": "fs_cash_delta",
+  "transaction_type": "cash_delta"
+ },
+ {
+  "amount": 2000.0,
+  "asset_id": "CN_FUND_1",
+  "flow_date": "2026-08-20",
+  "source_row_key": "9",
+  "source_table": "transactions",
+  "transaction_type": "transfer_out"
+ },
+ {
+  "amount": 3696.0,
+  "asset_id": "RSU_ACME",
+  "flow_date": "2025-08-15",
+  "source_row_key": "10",
+  "source_table": "transactions",
+  "transaction_type": "vest"
+ },
+ {
+  "amount": 5280.0,
+  "asset_id": "CASH_USD",
+  "flow_date": "2026-10-05",
+  "source_row_key": "7",
+  "source_table": "transactions",
+  "transaction_type": "transfer_in"
+ },
+ {
+  "amount": 6928.95,
+  "asset_id": "CASH_Deposit_BankB_USD",
+  "flow_date": "2026-01-01",
+  "source_row_key": "fscash:CASH_Deposit_BankB_USD|2026-01",
+  "source_table": "fs_cash_delta",
+  "transaction_type": "cash_delta"
+ }
+]

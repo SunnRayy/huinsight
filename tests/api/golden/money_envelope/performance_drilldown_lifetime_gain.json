@@ -1,0 +1,205 @@
+{
+ "assets": [
+  {
+   "asset_id": "CASH_Deposit_CNY",
+   "cost_basis": 50000.0,
+   "first_acquired": null,
+   "has_manual_data": false,
+   "lifetime": 0.0,
+   "market_value": 50000.0,
+   "name": "CASH_Deposit_CNY",
+   "native_currency": "CNY",
+   "realized": 0.0,
+   "realized_currency": "CNY",
+   "realized_native": 0.0,
+   "share_of_lifetime_pct": 0.0,
+   "status": "ACTIVE",
+   "sub_class": "Cash Deposit (定期)",
+   "top_class": "Cash (现金)",
+   "top_class_cn": null,
+   "treatment": "cash",
+   "unrealized": 0.0,
+   "unrealized_native": 0.0
+  },
+  {
+   "asset_id": "CASH_USD",
+   "cost_basis": 6600.0,
+   "first_acquired": null,
+   "has_manual_data": false,
+   "lifetime": 0.0,
+   "market_value": 6600.0,
+   "name": "CASH_USD",
+   "native_currency": "USD",
+   "realized": 0.0,
+   "realized_currency": "CNY",
+   "realized_native": 0.0,
+   "share_of_lifetime_pct": 0.0,
+   "status": "ACTIVE",
+   "sub_class": "Cash Checking (活期)",
+   "top_class": "Cash (现金)",
+   "top_class_cn": null,
+   "treatment": "cash",
+   "unrealized": 0.0,
+   "unrealized_native": 0.0
+  },
+  {
+   "asset_id": "CN_FUND_1",
+   "cost_basis": 10000.0,
+   "first_acquired": "2025-03-03",
+   "has_manual_data": false,
+   "lifetime": 2900.0,
+   "market_value": 12500.0,
+   "name": "CN_FUND_1",
+   "native_currency": "CNY",
+   "realized": 400.0,
+   "realized_currency": "CNY",
+   "realized_native": 400.0,
+   "share_of_lifetime_pct": 26.8,
+   "status": "ACTIVE",
+   "sub_class": "CN Equity (A股)",
+   "top_class": "Equity (股票)",
+   "top_class_cn": null,
+   "treatment": "traded",
+   "unrealized": 2500.0,
+   "unrealized_native": 2500.0
+  },
+  {
+   "asset_id": "US_STK_SOLD",
+   "cost_basis": 0.0,
+   "first_acquired": "2025-04-01",
+   "has_manual_data": false,
+   "lifetime": 1320.0,
+   "market_value": 0.0,
+   "name": "US_STK_SOLD",
+   "native_currency": "USD",
+   "realized": 1320.0,
+   "realized_currency": "USD",
+   "realized_native": 200.0,
+   "share_of_lifetime_pct": 12.2,
+   "status": "CLOSED",
+   "sub_class": "US Equity (美股)",
+   "top_class": "Equity (股票)",
+   "top_class_cn": null,
+   "treatment": "traded",
+   "unrealized": 0.0,
+   "unrealized_native": null
+  },
+  {
+   "asset_id": "US_STK_VTI",
+   "cost_basis": 66000.0,
+   "first_acquired": "2025-03-03",
+   "has_manual_data": false,
+   "lifetime": 6600.0,
+   "market_value": 72600.0,
+   "name": "US_STK_VTI",
+   "native_currency": "USD",
+   "realized": 0.0,
+   "realized_currency": "USD",
+   "realized_native": 0.0,
+   "share_of_lifetime_pct": 61.0,
+   "status": "ACTIVE",
+   "sub_class": "US Equity (美股)",
+   "top_class": "Equity (股票)",
+   "top_class_cn": null,
+   "treatment": "traded",
+   "unrealized": 6600.0,
+   "unrealized_native": 1000.0
+  }
+ ],
+ "by_status": {
+  "active_costed": {
+   "count": 2,
+   "lifetime": 9500.0,
+   "realized": 400.0,
+   "unrealized": 9100.0
+  },
+  "cash_flat": {
+   "count": 2,
+   "market_value": 56600.0,
+   "realized": 0.0
+  },
+  "closed": {
+   "count": 1,
+   "lifetime": 1320.0,
+   "realized": 1320.0
+  },
+  "excluded_by_toggle": {
+   "count": 1,
+   "market_value": 300000.0,
+   "realized": 0.0
+  },
+  "uncosted": {
+   "count": 0,
+   "market_value": 0.0,
+   "realized": 0.0
+  }
+ },
+ "currency_meta": {
+  "fx_basis": "stored",
+  "fx_pair": "USDCNY",
+  "fx_source": "live:yfinance",
+  "reason": null,
+  "requested": "CNY",
+  "requested_from": "default"
+ },
+ "excluded_assets": [
+  {
+   "asset_id": "Property_HOME",
+   "market_value": 300000.0,
+   "name": "Property_HOME",
+   "realized": 0.0,
+   "reason": "non_rebalanceable",
+   "top_class": "Real Estate (房地产)",
+   "top_class_cn": null
+  }
+ ],
+ "fx_as_of": "2026-11-20",
+ "fx_rate": 6.6,
+ "headline": {
+  "cost_basis": 132600.0,
+  "cost_basis_reason": null,
+  "lifetime_pl": 10820.0,
+  "lifetime_pl_reason": null,
+  "net_worth": 141700.0,
+  "net_worth_reason": null,
+  "realized_pl": 1720.0,
+  "realized_pl_reason": null,
+  "unrealized_pl": 9100.0,
+  "unrealized_pl_reason": null
+ },
+ "metric": "lifetime_gain",
+ "period": "all_time",
+ "periods": {
+  "basis": "investment_accounts_monthly",
+  "bridge_to_headline": null,
+  "bridge_unavailable_reason": "Returns inputs unavailable",
+  "unavailable_reason": "no_monthly_inputs",
+  "years": []
+ },
+ "reconciliation": {
+  "assets_sum": 10820.0,
+  "difference": 0.0,
+  "headline_amount": 10820.0,
+  "reconciled": true
+ },
+ "reporting_currency": "CNY",
+ "scope": {
+  "excluded_groups": [
+   "fx_translation",
+   "non_rebalanceable",
+   "uncosted_balance_only"
+  ],
+  "fx_basis": "constant_fx_price_only",
+  "include_non_rebalanceable": false,
+  "included_groups": [
+   "active_costed",
+   "cash_flat",
+   "closed_realized"
+  ],
+  "key": "rebalanceable_portfolio",
+  "period_note": "all_time_cumulative"
+ },
+ "snapshot_date": "2026-11-20",
+ "start_date": null,
+ "uncosted_assets": []
+}

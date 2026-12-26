@@ -1,0 +1,127 @@
+{
+ "as_of_date": "2026-11-20",
+ "currency_meta": {
+  "fx_basis": "stored",
+  "fx_pair": "USDCNY",
+  "fx_source": "live:yfinance",
+  "reason": null,
+  "requested": "CNY",
+  "requested_from": "default"
+ },
+ "denominator": {
+  "basis": "net_of_emergency_fund",
+  "effective_denominator": 100000.0,
+  "effective_denominator_reason": null,
+  "emergency_fund_amount": 41700.0,
+  "emergency_fund_fixed_amount": 41700.0,
+  "emergency_fund_fixed_currency": "CNY",
+  "emergency_fund_linked_asset_ids": [],
+  "emergency_fund_notes": null,
+  "emergency_fund_reason": null,
+  "emergency_fund_status": "configured",
+  "emergency_fund_unmatched_asset_ids": [],
+  "investable_net_worth": 141700.0,
+  "investable_net_worth_reason": null,
+  "mode": "fixed_amount",
+  "total_net_worth": 441700.0,
+  "total_net_worth_reason": null
+ },
+ "excludes_pending_trades": true,
+ "fx_as_of": "2026-11-20",
+ "fx_rate": 6.6,
+ "groups": [
+  {
+   "action_amount": 8500.0,
+   "action_direction": "reduce",
+   "action_reason": null,
+   "action_target_pct": 4.0,
+   "buy_below_pct": 2.0,
+   "current_pct": 12.5,
+   "current_pct_reason": null,
+   "drift_from_target_pct": 9.5,
+   "exception_high_pct": 6.5,
+   "exception_low_pct": 1.0,
+   "excluded_emergency_fund_asset_ids": [],
+   "excluded_non_rebalanceable_asset_ids": [],
+   "funding_source_note": null,
+   "group_key": "alt_sleeve",
+   "group_value": 12500.0,
+   "group_value_reason": null,
+   "invalid_match_references": [],
+   "match_asset_ids": [],
+   "match_classes": [
+    "CN Equity"
+   ],
+   "matched_assets": [
+    {
+     "asset_class": "CN Equity",
+     "asset_id": "CN_FUND_1",
+     "asset_name": "CN_FUND_1",
+     "market_value": 12500.0,
+     "market_value_reason": null,
+     "share_pct": 12.5,
+     "snapshot_date": "2026-11-20"
+    }
+   ],
+   "name": "Alt Sleeve",
+   "name_cn": null,
+   "notes": null,
+   "oldest_snapshot_date": "2026-11-20",
+   "raw_action_amount": 8500.0,
+   "requires_exception_review": true,
+   "rounding_step": 100.0,
+   "sell_above_pct": 4.0,
+   "status": "exception_high",
+   "status_reason": null,
+   "target_pct": 3.0
+  },
+  {
+   "action_amount": null,
+   "action_direction": "none",
+   "action_reason": null,
+   "action_target_pct": null,
+   "buy_below_pct": 6.0,
+   "current_pct": 6.6,
+   "current_pct_reason": null,
+   "drift_from_target_pct": -0.4,
+   "exception_high_pct": 11.0,
+   "exception_low_pct": 4.0,
+   "excluded_emergency_fund_asset_ids": [],
+   "excluded_non_rebalanceable_asset_ids": [],
+   "funding_source_note": null,
+   "group_key": "metal_basket",
+   "group_value": 6600.0,
+   "group_value_reason": null,
+   "invalid_match_references": [],
+   "match_asset_ids": [
+    "CASH_USD"
+   ],
+   "match_classes": [],
+   "matched_assets": [
+    {
+     "asset_class": "Cash Checking",
+     "asset_id": "CASH_USD",
+     "asset_name": "CASH_USD",
+     "market_value": 6600.0,
+     "market_value_reason": null,
+     "share_pct": 6.6,
+     "snapshot_date": "2026-11-20"
+    }
+   ],
+   "name": "Metal Basket",
+   "name_cn": null,
+   "notes": null,
+   "oldest_snapshot_date": "2026-11-20",
+   "raw_action_amount": null,
+   "requires_exception_review": false,
+   "rounding_step": 100.0,
+   "sell_above_pct": 8.0,
+   "status": "hold",
+   "status_reason": null,
+   "target_pct": 7.0
+  }
+ ],
+ "oldest_snapshot_date": "2026-11-20",
+ "overlap_warnings": [],
+ "reporting_currency": "CNY"
+}

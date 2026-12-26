@@ -1,0 +1,412 @@
+{
+ "snapshots": [
+  {
+   "items": [
+    {
+     "HKD Rate": 0.850751,
+     "HKD存款_HSBC": 8507.51,
+     "HKD存款_HSBC_HKD": 10000.0,
+     "USD Rate": 6.65868,
+     "USD_Deposit_BankA": 13317.36,
+     "USD_Deposit_BankA_USD": 2000.0,
+     "USD_Deposit_BankB": 26634.72,
+     "USD_Deposit_BankB_USD": 4000,
+     "record_key": "2026-10-01",
+     "合计净资产": 548144.85,
+     "合计总资产": 551474.19,
+     "房产_HOME": 300000.0,
+     "投资资产_公司RSU_Amazon Stock": 34625.14,
+     "投资资产_公司RSU_Amazon Stock_USD": 5200,
+     "投资资产_公司RSU_Google Stock": 0,
+     "投资资产_公司RSU_Google Stock_USD": 0,
+     "投资资产_股票基金_A股基金": 61000,
+     "投资资产_股票基金_美股基金_IBKR": 0,
+     "投资资产_股票基金_美股基金_IBKR_USD": 0,
+     "投资资产_股票基金_美股基金_Schwab": 85896.97,
+     "投资资产_股票基金_美股基金_Schwab_USD": 12900,
+     "投资资产_黄金_实物黄金(克)": 20.0,
+     "投资资产_黄金_纸黄金(元)": 0,
+     "现金_活期_BankA": 30000.0,
+     "短期负债_信用卡": 3329.34,
+     "短期负债_信用卡_USD": 500.0,
+     "资产负债率 %": 12.5,
+     "长期负债_房贷": 355000.0
+    }
+   ],
+   "snapshot_date": "2026-10-01"
+  },
+  {
+   "items": [
+    {
+     "HKD Rate": 0.854679,
+     "HKD存款_HSBC": 8546.79,
+     "HKD存款_HSBC_HKD": 10000.0,
+     "USD Rate": 6.68937,
+     "USD_Deposit_BankA": 13378.74,
+     "USD_Deposit_BankA_USD": 2000.0,
+     "USD_Deposit_BankB": 26757.48,
+     "USD_Deposit_BankB_USD": 4000,
+     "record_key": "2026-09-01",
+     "合计净资产": 541952.11,
+     "合计总资产": 545296.79,
+     "房产_HOME": 300000.0,
+     "投资资产_公司RSU_Amazon Stock": 33112.38,
+     "投资资产_公司RSU_Amazon Stock_USD": 4950,
+     "投资资产_公司RSU_Google Stock": 0,
+     "投资资产_公司RSU_Google Stock_USD": 0,
+     "投资资产_股票基金_A股基金": 59100,
+     "投资资产_股票基金_美股基金_IBKR": 0,
+     "投资资产_股票基金_美股基金_IBKR_USD": 0,
+     "投资资产_股票基金_美股基金_Schwab": 82948.19,
+     "投资资产_股票基金_美股基金_Schwab_USD": 12400,
+     "投资资产_黄金_实物黄金(克)": 20.0,
+     "投资资产_黄金_纸黄金(元)": 0,
+     "现金_活期_BankA": 30000.0,
+     "短期负债_信用卡": 3344.68,
+     "短期负债_信用卡_USD": 500.0,
+     "资产负债率 %": 12.5,
+     "长期负债_房贷": 355000.0
+    }
+   ],
+   "snapshot_date": "2026-09-01"
+  },
+  {
+   "items": [
+    {
+     "HKD Rate": 0.858481,
+     "HKD存款_HSBC": 8584.81,
+     "HKD存款_HSBC_HKD": 10000.0,
+     "USD Rate": 6.71907,
+     "USD_Deposit_BankA": 13438.14,
+     "USD_Deposit_BankA_USD": 2000.0,
+     "USD_Deposit_BankB": 26876.28,
+     "USD_Deposit_BankB_USD": 4000,
+     "record_key": "2026-08-01",
+     "合计净资产": 545682.42,
+     "合计总资产": 549041.96,
+     "房产_HOME": 300000.0,
+     "投资资产_公司RSU_Amazon Stock": 34267.26,
+     "投资资产_公司RSU_Amazon Stock_USD": 5100,
+     "投资资产_公司RSU_Google Stock": 0,
+     "投资资产_公司RSU_Google Stock_USD": 0,
+     "投资资产_股票基金_A股基金": 59800,
+     "投资资产_股票基金_美股基金_IBKR": 0,
+     "投资资产_股票基金_美股基金_IBKR_USD": 0,
+     "投资资产_股票基金_美股基金_Schwab": 84660.28,
+     "投资资产_股票基金_美股基金_Schwab_USD": 12600,
+     "投资资产_黄金_实物黄金(克)": 20.0,
+     "投资资产_黄金_纸黄金(元)": 0,
+     "现金_活期_BankA": 30000.0,
+     "短期负债_信用卡": 3359.54,
+     "短期负债_信用卡_USD": 500.0,
+     "资产负债率 %": 12.5,
+     "长期负债_房贷": 355000.0
+    }
+   ],
+   "snapshot_date": "2026-08-01"
+  },
+  {
+   "items": [
+    {
+     "USD Rate": 6.74976,
+     "USD_Deposit_BankA": 13499.52,
+     "USD_Deposit_BankA_USD": 2000.0,
+     "USD_Deposit_BankB": 16874.4,
+     "USD_Deposit_BankB_USD": 2500,
+     "record_key": "2026-07-01",
+     "合计净资产": 534037.39,
+     "合计总资产": 537412.27,
+     "房产_HOME": 300000.0,
+     "投资资产_公司RSU_Amazon Stock": 33816.3,
+     "投资资产_公司RSU_Amazon Stock_USD": 5010,
+     "投资资产_公司RSU_Google Stock": 0,
+     "投资资产_公司RSU_Google Stock_USD": 0,
+     "投资资产_股票基金_A股基金": 60200,
+     "投资资产_股票基金_美股基金_IBKR": 0,
+     "投资资产_股票基金_美股基金_IBKR_USD": 0,
+     "投资资产_股票基金_美股基金_Schwab": 83022.05,
+     "投资资产_股票基金_美股基金_Schwab_USD": 12300,
+     "投资资产_黄金_纸黄金(元)": 0,
+     "现金_活期_BankA": 30000.0,
+     "短期负债_信用卡": 3374.88,
+     "短期负债_信用卡_USD": 500.0
+    }
+   ],
+   "snapshot_date": "2026-07-01"
+  },
+  {
+   "items": [
+    {
+     "USD Rate": 6.78045,
+     "USD_Deposit_BankA": 13560.9,
+     "USD_Deposit_BankA_USD": 2000.0,
+     "USD_Deposit_BankB": 16951.12,
+     "USD_Deposit_BankB_USD": 2500,
+     "record_key": "2026-06-01",
+     "合计净资产": 528455.31,
+     "合计总资产": 531845.53,
+     "房产_HOME": 300000.0,
+     "投资资产_公司RSU_Amazon Stock": 32546.16,
+     "投资资产_公司RSU_Amazon Stock_USD": 4800,
+     "投资资产_公司RSU_Google Stock": 0,
+     "投资资产_公司RSU_Google Stock_USD": 0,
+     "投资资产_股票基金_A股基金": 58100,
+     "投资资产_股票基金_美股基金_IBKR": 0,
+     "投资资产_股票基金_美股基金_IBKR_USD": 0,
+     "投资资产_股票基金_美股基金_Schwab": 80687.35,
+     "投资资产_股票基金_美股基金_Schwab_USD": 11900,
+     "投资资产_黄金_纸黄金(元)": 0,
+     "现金_活期_BankA": 30000.0,
+     "短期负债_信用卡": 3390.22,
+     "短期负债_信用卡_USD": 500.0
+    }
+   ],
+   "snapshot_date": "2026-06-01"
+  },
+  {
+   "items": [
+    {
+     "USD Rate": 6.81015,
+     "USD_Deposit_BankA": 13620.3,
+     "USD_Deposit_BankA_USD": 2000.0,
+     "USD_Deposit_BankB": 20430.45,
+     "USD_Deposit_BankB_USD": 3000,
+     "record_key": "2026-05-01",
+     "合计净资产": 535718.23,
+     "合计总资产": 539123.31,
+     "房产_HOME": 300000.0,
+     "投资资产_公司RSU_Amazon Stock": 33369.74,
+     "投资资产_公司RSU_Amazon Stock_USD": 4900,
+     "投资资产_公司RSU_Google Stock": 0,
+     "投资资产_公司RSU_Google Stock_USD": 0,
+     "投资资产_股票基金_A股基金": 59300,
+     "投资资产_股票基金_美股基金_IBKR": 0,
+     "投资资产_股票基金_美股基金_IBKR_USD": 0,
+     "投资资产_股票基金_美股基金_Schwab": 82402.82,
+     "投资资产_股票基金_美股基金_Schwab_USD": 12100,
+     "投资资产_黄金_纸黄金(元)": 0,
+     "现金_活期_BankA": 30000.0,
+     "短期负债_信用卡": 3405.08,
+     "短期负债_信用卡_USD": 500.0
+    }
+   ],
+   "snapshot_date": "2026-05-01"
+  },
+  {
+   "items": [
+    {
+     "USD Rate": 6.84084,
+     "USD_Deposit_BankA": 13681.68,
+     "USD_Deposit_BankA_USD": 2000.0,
+     "USD_Deposit_BankB": 20522.52,
+     "USD_Deposit_BankB_USD": 3000,
+     "record_key": "2026-04-01",
+     "合计净资产": 519396.38,
+     "合计总资产": 522816.8,
+     "房产_HOME": 300000.0,
+     "投资资产_公司RSU_Amazon Stock": 22574.77,
+     "投资资产_公司RSU_Amazon Stock_USD": 3300,
+     "投资资产_公司RSU_Google Stock": 0,
+     "投资资产_公司RSU_Google Stock_USD": 0,
+     "投资资产_股票基金_A股基金": 56000,
+     "投资资产_股票基金_美股基金_IBKR": 0,
+     "投资资产_股票基金_美股基金_IBKR_USD": 0,
+     "投资资产_股票基金_美股基金_Schwab": 80037.83,
+     "投资资产_股票基金_美股基金_Schwab_USD": 11700,
+     "投资资产_黄金_纸黄金(元)": 0,
+     "现金_活期_BankA": 30000.0,
+     "短期负债_信用卡": 3420.42,
+     "短期负债_信用卡_USD": 500.0
+    }
+   ],
+   "snapshot_date": "2026-04-01"
+  },
+  {
+   "items": [
+    {
+     "USD Rate": 6.87054,
+     "USD_Deposit_BankA": 13741.08,
+     "USD_Deposit_BankA_USD": 2000.0,
+     "USD_Deposit_BankB": 20611.62,
+     "USD_Deposit_BankB_USD": 3000,
+     "record_key": "2026-03-01",
+     "合计净资产": 520032.0,
+     "合计总资产": 523467.27,
+     "房产_HOME": 300000.0,
+     "投资资产_公司RSU_Amazon Stock": 21642.2,
+     "投资资产_公司RSU_Amazon Stock_USD": 3150,
+     "投资资产_公司RSU_Google Stock": 0,
+     "投资资产_公司RSU_Google Stock_USD": 0,
+     "投资资产_股票基金_A股基金": 56400,
+     "投资资产_股票基金_美股基金_IBKR": 0,
+     "投资资产_股票基金_美股基金_IBKR_USD": 0,
+     "投资资产_股票基金_美股基金_Schwab": 81072.37,
+     "投资资产_股票基金_美股基金_Schwab_USD": 11800,
+     "投资资产_黄金_纸黄金(元)": 0,
+     "现金_活期_BankA": 30000.0,
+     "短期负债_信用卡": 3435.27,
+     "短期负债_信用卡_USD": 500.0
+    }
+   ],
+   "snapshot_date": "2026-03-01"
+  },
+  {
+   "items": [
+    {
+     "USD Rate": 6.90123,
+     "USD_Deposit_BankA": 13802.46,
+     "USD_Deposit_BankA_USD": 2000.0,
+     "USD_Deposit_BankB": 6901.23,
+     "USD_Deposit_BankB_USD": 1000,
+     "record_key": "2026-02-01",
+     "合计净资产": 499590.06,
+     "合计总资产": 503040.67,
+     "房产_HOME": 300000.0,
+     "投资资产_公司RSU_Amazon Stock": 22083.94,
+     "投资资产_公司RSU_Amazon Stock_USD": 3200,
+     "投资资产_公司RSU_Google Stock": 0,
+     "投资资产_公司RSU_Google Stock_USD": 0,
+     "投资资产_股票基金_A股基金": 57100,
+     "投资资产_股票基金_美股基金_IBKR": 0,
+     "投资资产_股票基金_美股基金_IBKR_USD": 0,
+     "投资资产_股票基金_美股基金_Schwab": 73153.04,
+     "投资资产_股票基金_美股基金_Schwab_USD": 10600,
+     "投资资产_黄金_纸黄金(元)": 0,
+     "现金_活期_BankA": 30000.0,
+     "短期负债_信用卡": 3450.61,
+     "短期负债_信用卡_USD": 500.0
+    }
+   ],
+   "snapshot_date": "2026-02-01"
+  },
+  {
+   "items": [
+    {
+     "USD Rate": 6.92895,
+     "USD_Deposit_BankA": 13857.9,
+     "USD_Deposit_BankA_USD": 2000.0,
+     "USD_Deposit_BankB": 6928.95,
+     "USD_Deposit_BankB_USD": 1000,
+     "record_key": "2026-01-01",
+     "合计净资产": 491716.75,
+     "合计总资产": 495181.23,
+     "房产_HOME": 300000.0,
+     "投资资产_公司RSU_Amazon Stock": 21133.3,
+     "投资资产_公司RSU_Amazon Stock_USD": 3050,
+     "投资资产_公司RSU_Google Stock": 0,
+     "投资资产_公司RSU_Google Stock_USD": 0,
+     "投资资产_股票基金_A股基金": 51200,
+     "投资资产_股票基金_美股基金_IBKR": 0,
+     "投资资产_股票基金_美股基金_IBKR_USD": 0,
+     "投资资产_股票基金_美股基金_Schwab": 72061.08,
+     "投资资产_股票基金_美股基金_Schwab_USD": 10400,
+     "投资资产_黄金_纸黄金(元)": 0,
+     "现金_活期_BankA": 30000.0,
+     "短期负债_信用卡": 3464.48,
+     "短期负债_信用卡_USD": 500.0
+    }
+   ],
+   "snapshot_date": "2026-01-01"
+  },
+  {
+   "items": [
+    {
+     "USD Rate": 6.95964,
+     "USD_Deposit_BankA": 13919.28,
+     "USD_Deposit_BankA_USD": 2000.0,
+     "USD_Deposit_BankB": 0.0,
+     "USD_Deposit_BankB_USD": 0,
+     "record_key": "2025-12-01",
+     "合计净资产": 479770.84,
+     "合计总资产": 483250.66,
+     "房产_HOME": 300000.0,
+     "投资资产_公司RSU_Amazon Stock": 20530.94,
+     "投资资产_公司RSU_Amazon Stock_USD": 2950,
+     "投资资产_公司RSU_Google Stock": 0,
+     "投资资产_公司RSU_Google Stock_USD": 0,
+     "投资资产_股票基金_A股基金": 49900,
+     "投资资产_股票基金_美股基金_IBKR": 0,
+     "投资资产_股票基金_美股基金_IBKR_USD": 0,
+     "投资资产_股票基金_美股基金_Schwab": 68900.44,
+     "投资资产_股票基金_美股基金_Schwab_USD": 9900,
+     "投资资产_黄金_纸黄金(元)": 0,
+     "现金_活期_BankA": 30000.0,
+     "短期负债_信用卡": 3479.82,
+     "短期负债_信用卡_USD": 500.0
+    }
+   ],
+   "snapshot_date": "2025-12-01"
+  },
+  {
+   "items": [
+    {
+     "USD Rate": 6.99033,
+     "USD_Deposit_BankA": 13980.66,
+     "USD_Deposit_BankA_USD": 2000.0,
+     "USD_Deposit_BankB": 0.0,
+     "USD_Deposit_BankB_USD": 0,
+     "record_key": "2025-11-01",
+     "合计净资产": 484256.89,
+     "合计总资产": 487752.05,
+     "房产_HOME": 300000.0,
+     "投资资产_公司RSU_Amazon Stock": 21670.02,
+     "投资资产_公司RSU_Amazon Stock_USD": 3100,
+     "投资资产_公司RSU_Google Stock": 0,
+     "投资资产_公司RSU_Google Stock_USD": 0,
+     "投资资产_股票基金_A股基金": 50800,
+     "投资资产_股票基金_美股基金_IBKR": 0,
+     "投资资产_股票基金_美股基金_IBKR_USD": 0,
+     "投资资产_股票基金_美股基金_Schwab": 71301.37,
+     "投资资产_股票基金_美股基金_Schwab_USD": 10200,
+     "投资资产_黄金_纸黄金(元)": 0,
+     "现金_活期_BankA": 30000.0,
+     "短期负债_信用卡": 3495.16,
+     "短期负债_信用卡_USD": 500.0
+    }
+   ],
+   "snapshot_date": "2025-11-01"
+  },
+  {
+   "items": [
+    {
+     "USD Rate": 7.02003,
+     "USD_Deposit_BankA": 14040.06,
+     "USD_Deposit_BankA_USD": 2000.0,
+     "USD_Deposit_BankB": 0.0,
+     "USD_Deposit_BankB_USD": 0,
+     "record_key": "2025-10-01",
+     "合计净资产": 481790.43,
+     "合计总资产": 485300.45,
+     "房产_HOME": 300000.0,
+     "投资资产_公司RSU_Amazon Stock": 21060.09,
+     "投资资产_公司RSU_Amazon Stock_USD": 3000,
+     "投资资产_公司RSU_Google Stock": 0,
+     "投资资产_公司RSU_Google Stock_USD": 0,
+     "投资资产_股票基金_A股基金": 50000,
+     "投资资产_股票基金_美股基金_IBKR": 0,
+     "投资资产_股票基金_美股基金_IBKR_USD": 0,
+     "投资资产_股票基金_美股基金_Schwab": 70200.3,
+     "投资资产_股票基金_美股基金_Schwab_USD": 10000,
+     "投资资产_黄金_纸黄金(元)": 0,
+     "现金_活期_BankA": 30000.0,
+     "短期负债_信用卡": 3510.02,
+     "短期负债_信用卡_USD": 500.0
+    }
+   ],
+   "snapshot_date": "2025-10-01"
+  },
+  {
+   "items": [
+    {
+     "USD Rate": 7.05,
+     "record_key": "2019-11-01",
+     "合计总资产": 71000.0,
+     "现金_活期_BankA": 71000.0,
+     "短期负债_信用卡": 730.0,
+     "短期负债_信用卡_USD": 0
+    }
+   ],
+   "snapshot_date": "2019-11-01"
+  }
+ ]
+}

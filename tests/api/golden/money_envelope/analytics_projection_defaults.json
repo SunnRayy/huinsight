@@ -1,0 +1,13 @@
+{
+ "avg_monthly_investment_12m": 0.0,
+ "avg_monthly_investment_36m": 0.0,
+ "expected_return": 0.05,
+ "month_count": 0,
+ "return_basis": "assumption",
+ "suggested_contribution_run_rate": null,
+ "suggested_return": 0.05,
+ "suggested_volatility": 0.12,
+ "volatility": 0.12,
+ "window_end": null,
+ "window_start": null
+}

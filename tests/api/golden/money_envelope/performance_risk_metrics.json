@@ -1,0 +1,22 @@
+{
+ "calmar_ratio": null,
+ "currency": "CNY",
+ "data_points": 0,
+ "drawdown_basis": "month_end_observed",
+ "max_drawdown": null,
+ "min_annual_return_points": 12,
+ "periods_per_year": 12,
+ "quality": "unavailable",
+ "reason": "account_window_unavailable",
+ "risk_free": {
+  "annual_rate_decimal": 0.03,
+  "as_of": null,
+  "source": "fixed_assumption"
+ },
+ "sampling": "monthly",
+ "scope": "investment_accounts",
+ "sharpe_ratio": null,
+ "sortino_ratio": null,
+ "total_return": null,
+ "volatility_annual": null
+}

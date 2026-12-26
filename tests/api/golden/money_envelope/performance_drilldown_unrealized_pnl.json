@@ -1,0 +1,196 @@
+{
+ "buckets": {
+  "flat_cash": {
+   "assets": [
+    {
+     "asset_id": "CASH_Deposit_CNY",
+     "cost_basis": 50000.0,
+     "first_acquired": null,
+     "market_value": 50000.0,
+     "name": "CASH_Deposit_CNY",
+     "native_currency": "CNY",
+     "sub_class": "Cash Deposit (定期)",
+     "top_class": "Cash (现金)",
+     "top_class_cn": null,
+     "treatment": "cash",
+     "unrealized": 0.0,
+     "unrealized_native": 0.0,
+     "unrealized_pct": 0.0
+    },
+    {
+     "asset_id": "CASH_USD",
+     "cost_basis": 6600.0,
+     "first_acquired": null,
+     "market_value": 6600.0,
+     "name": "CASH_USD",
+     "native_currency": "USD",
+     "sub_class": "Cash Checking (活期)",
+     "top_class": "Cash (现金)",
+     "top_class_cn": null,
+     "treatment": "cash",
+     "unrealized": 0.0,
+     "unrealized_native": 0.0,
+     "unrealized_pct": 0.0
+    }
+   ],
+   "cost_basis": 56600.0,
+   "count": 2,
+   "market_value": 56600.0,
+   "total_unrealized": 0.0
+  },
+  "gains": {
+   "assets": [
+    {
+     "asset_id": "CN_FUND_1",
+     "cost_basis": 10000.0,
+     "first_acquired": "2025-03-03",
+     "market_value": 12500.0,
+     "name": "CN_FUND_1",
+     "native_currency": "CNY",
+     "sub_class": "CN Equity (A股)",
+     "top_class": "Equity (股票)",
+     "top_class_cn": null,
+     "treatment": "traded",
+     "unrealized": 2500.0,
+     "unrealized_native": 2500.0,
+     "unrealized_pct": 25.0
+    },
+    {
+     "asset_id": "US_STK_VTI",
+     "cost_basis": 66000.0,
+     "first_acquired": "2025-03-03",
+     "market_value": 72600.0,
+     "name": "US_STK_VTI",
+     "native_currency": "USD",
+     "sub_class": "US Equity (美股)",
+     "top_class": "Equity (股票)",
+     "top_class_cn": null,
+     "treatment": "traded",
+     "unrealized": 6600.0,
+     "unrealized_native": 1000.0,
+     "unrealized_pct": 10.0
+    }
+   ],
+   "cost_basis": 76000.0,
+   "count": 2,
+   "market_value": 85100.0,
+   "total_unrealized": 9100.0
+  },
+  "losses": {
+   "assets": [],
+   "cost_basis": 0.0,
+   "count": 0,
+   "market_value": 0.0,
+   "total_unrealized": 0.0
+  },
+  "unknown": {
+   "assets": [],
+   "cost_basis": 0.0,
+   "count": 0,
+   "market_value": 0.0,
+   "total_unrealized": 0.0
+  }
+ },
+ "by_class": [
+  {
+   "cost_basis": 56600.0,
+   "gain_count": 0,
+   "loss_count": 0,
+   "market_value": 56600.0,
+   "top_class": "Cash (现金)",
+   "top_class_cn": null,
+   "unrealized": 0.0,
+   "unrealized_pct": 0.0
+  },
+  {
+   "cost_basis": 76000.0,
+   "gain_count": 2,
+   "loss_count": 0,
+   "market_value": 85100.0,
+   "top_class": "Equity (股票)",
+   "top_class_cn": null,
+   "unrealized": 9100.0,
+   "unrealized_pct": 11.97
+  }
+ ],
+ "by_vintage": [
+  {
+   "cost_basis": 56600.0,
+   "count": 2,
+   "market_value": 56600.0,
+   "unrealized": 0.0,
+   "unrealized_pct": 0.0,
+   "year": "unknown"
+  },
+  {
+   "cost_basis": 76000.0,
+   "count": 2,
+   "market_value": 85100.0,
+   "unrealized": 9100.0,
+   "unrealized_pct": 11.97,
+   "year": "2025"
+  }
+ ],
+ "currency_meta": {
+  "fx_basis": "stored",
+  "fx_pair": "USDCNY",
+  "fx_source": "live:yfinance",
+  "reason": null,
+  "requested": "CNY",
+  "requested_from": "default"
+ },
+ "excluded_assets": [
+  {
+   "asset_id": "Property_HOME",
+   "market_value": 300000.0,
+   "name": "Property_HOME",
+   "realized": 0.0,
+   "reason": "non_rebalanceable",
+   "top_class": "Real Estate (房地产)",
+   "top_class_cn": null
+  }
+ ],
+ "fx_as_of": "2026-11-20",
+ "fx_rate": 6.6,
+ "headline": {
+  "cost_basis": 132600.0,
+  "cost_basis_reason": null,
+  "measurable_value": 141700.0,
+  "measurable_value_reason": null,
+  "net_worth": 141700.0,
+  "net_worth_reason": null,
+  "non_cash_cost_basis": 76000.0,
+  "non_cash_cost_basis_reason": null,
+  "non_cash_unrealized_pct": 11.97,
+  "unrealized_pct": 6.86,
+  "unrealized_pl": 9100.0,
+  "unrealized_pl_reason": null
+ },
+ "metric": "unrealized_pnl",
+ "period": "all_time",
+ "reconciliation": {
+  "difference": 0.0,
+  "gains_plus_losses": 9100.0,
+  "headline_amount": 9100.0,
+  "reconciled": true
+ },
+ "reporting_currency": "CNY",
+ "scope": {
+  "denominator_includes_cash": true,
+  "excluded_groups": [
+   "closed_realized",
+   "fx_translation",
+   "non_rebalanceable",
+   "uncosted_balance_only"
+  ],
+  "fx_basis": "constant_fx_price_only",
+  "include_non_rebalanceable": false,
+  "included_groups": [
+   "active_costed",
+   "cash_flat"
+  ],
+  "key": "rebalanceable_portfolio"
+ },
+ "snapshot_date": "2026-11-20",
+ "uncosted_assets": []
+}

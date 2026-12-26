@@ -1,0 +1,67 @@
+[
+ {
+  "amount": 13710.39,
+  "asset_id": "CASH_Deposit_BankB_USD",
+  "classification": "external_contribution",
+  "flow_date": "2026-03-01",
+  "note": null,
+  "orphaned": false,
+  "rule_id": null,
+  "source_row_key": "fscash:CASH_Deposit_BankB_USD|2026-03",
+  "source_table": "fs_cash_delta",
+  "tagged_by": "manual",
+  "transaction_type": "cash_delta"
+ },
+ {
+  "amount": 49000.0,
+  "asset_id": "CASH_Deposit_CNY",
+  "classification": "external_contribution",
+  "flow_date": "2026-10-31",
+  "note": null,
+  "orphaned": false,
+  "rule_id": null,
+  "source_row_key": "fscash:CASH_Deposit_CNY|2026-10",
+  "source_table": "fs_cash_delta",
+  "tagged_by": "manual",
+  "transaction_type": "cash_delta"
+ },
+ {
+  "amount": 5000.0,
+  "asset_id": "CN_FUND_1",
+  "classification": "external_contribution",
+  "flow_date": "2026-01-15",
+  "note": null,
+  "orphaned": false,
+  "rule_id": null,
+  "source_row_key": "nk:CN_Fund_Excel|2026-01-15|CN_FUND_1|transfer_in|5000.00",
+  "source_table": "transactions",
+  "tagged_by": "manual",
+  "transaction_type": "transfer_in"
+ },
+ {
+  "amount": 6600.0,
+  "asset_id": "CASH_USD",
+  "classification": "external_contribution",
+  "flow_date": "2026-03-16",
+  "note": null,
+  "orphaned": false,
+  "rule_id": null,
+  "source_row_key": "nk:Schwab_CSV|2026-03-16|CASH_USD|transfer_in|1000.00",
+  "source_table": "transactions",
+  "tagged_by": "manual",
+  "transaction_type": "transfer_in"
+ },
+ {
+  "amount": 9900.0,
+  "asset_id": "RSU_ACME",
+  "classification": "external_contribution",
+  "flow_date": "2026-02-15",
+  "note": null,
+  "orphaned": false,
+  "rule_id": null,
+  "source_row_key": "nk:RSU_Excel|2026-02-15|RSU_ACME|vest|1500.00",
+  "source_table": "transactions",
+  "tagged_by": "manual",
+  "transaction_type": "vest"
+ }
+]

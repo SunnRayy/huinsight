@@ -1,0 +1,873 @@
+{
+ "analyze": [
+  200,
+  {
+   "asset_code": "US_STK_VTI",
+   "asset_name": "US_STK_VTI",
+   "data_source": "fake",
+   "id": 1,
+   "llm_analysis": {
+    "confidence": 0.6,
+    "falsification_conditions": [
+     "a"
+    ],
+    "operation_signal": "hold",
+    "portfolio_alignment": "x",
+    "risk_factors": [
+     "b"
+    ],
+    "rule_bucket": "x",
+    "sizing_suggestion": "x",
+    "summary": "x",
+    "validity_period": "x",
+    "valuation_judgment": "x"
+   },
+   "llm_analysis_markdown": "# US_STK_VTI (US_STK_VTI) 价值投资分析\n\n## 执行摘要\nx\n\n## 操作信号\n**HOLD** · x · 置信度 60%\n**有效期**: x\n\n## 估值判断\nx\n\n## 证伪条件\n- a\n\n## 仓位建议\nx\n\n## 风险因素\n- b\n\n## 组合一致性\nx\n\n## 技术指标 (参考)\n**信号评分**: 75/100 · MA5/10/20: 106.2/105.95/105.45 · RSI: 100.0",
+   "model_used": "fake/model",
+   "portfolio_context": {
+    "allocation": {
+     "current_pct": 15.11,
+     "drift_pct": null,
+     "target_pct": null
+    },
+    "asset_code": "US_STK_VTI",
+    "asset_name": "US_STK_VTI",
+    "philosophy_excerpt": "",
+    "position": {
+     "cost_price_unit": 200.0,
+     "currency": "USD",
+     "market_price_unit": 220.0,
+     "market_value_cny": 72600.0,
+     "market_value_note": "market_value is normalized to CNY",
+     "quantity": 50.0
+    },
+    "recent_trades": [
+     {
+      "action": "BUY",
+      "amount": 615.0,
+      "currency": null,
+      "date": "2026-11-12",
+      "price": 205.0,
+      "quantity": 3.0
+     },
+     {
+      "action": "SELL",
+      "amount": 1075.0,
+      "currency": "USD",
+      "date": "2026-11-10",
+      "price": 215.0,
+      "quantity": 5.0
+     }
+    ],
+    "related_memos": []
+   },
+   "technical_signals": {
+    "ma10": 105.95,
+    "ma20": 105.45,
+    "ma5": 106.2,
+    "ma_alignment_score": 2,
+    "macd_hist": 0.0062,
+    "macd_line": 0.6867,
+    "macd_signal": 0.6805,
+    "macd_status": "BULLISH",
+    "resistance_levels": [
+     106.4,
+     104.8,
+     103.2
+    ],
+    "rsi_status": "OVERBOUGHT",
+    "rsi_value": 100.0,
+    "signal_score": 75,
+    "support_levels": [
+     100.5,
+     102.1,
+     103.7
+    ],
+    "trend_direction_score": 60,
+    "trend_status": "STRONG_BULL",
+    "volume_ratio": 1.01,
+    "volume_status": "NORMAL"
+   },
+   "triggered_by": "user",
+   "usage": {}
+  }
+ ],
+ "analyze_by_id": [
+  200,
+  {
+   "asset_code": "US_STK_VTI",
+   "asset_name": "US_STK_VTI",
+   "data_source": "fake",
+   "id": 1,
+   "llm_analysis": {
+    "confidence": 0.6,
+    "falsification_conditions": [
+     "a"
+    ],
+    "operation_signal": "hold",
+    "portfolio_alignment": "x",
+    "risk_factors": [
+     "b"
+    ],
+    "rule_bucket": "x",
+    "sizing_suggestion": "x",
+    "summary": "x",
+    "validity_period": "x",
+    "valuation_judgment": "x"
+   },
+   "llm_analysis_markdown": "# US_STK_VTI (US_STK_VTI) 价值投资分析\n\n## 执行摘要\nx\n\n## 操作信号\n**HOLD** · x · 置信度 60%\n**有效期**: x\n\n## 估值判断\nx\n\n## 证伪条件\n- a\n\n## 仓位建议\nx\n\n## 风险因素\n- b\n\n## 组合一致性\nx\n\n## 技术指标 (参考)\n**信号评分**: 75/100 · MA5/10/20: 106.2/105.95/105.45 · RSI: 100.0",
+   "model_used": "fake/model",
+   "portfolio_context": {
+    "allocation": {
+     "current_pct": 15.11,
+     "drift_pct": null,
+     "target_pct": null
+    },
+    "asset_code": "US_STK_VTI",
+    "asset_name": "US_STK_VTI",
+    "philosophy_excerpt": "",
+    "position": {
+     "cost_price_unit": 200.0,
+     "currency": "USD",
+     "market_price_unit": 220.0,
+     "market_value_cny": 72600.0,
+     "market_value_note": "market_value is normalized to CNY",
+     "quantity": 50.0
+    },
+    "recent_trades": [
+     {
+      "action": "BUY",
+      "amount": 615.0,
+      "currency": null,
+      "date": "2026-11-12",
+      "price": 205.0,
+      "quantity": 3.0
+     },
+     {
+      "action": "SELL",
+      "amount": 1075.0,
+      "currency": "USD",
+      "date": "2026-11-10",
+      "price": 215.0,
+      "quantity": 5.0
+     }
+    ],
+    "related_memos": []
+   },
+   "technical_signals": {
+    "ma10": 105.95,
+    "ma20": 105.45,
+    "ma5": 106.2,
+    "ma_alignment_score": 2,
+    "macd_hist": 0.0062,
+    "macd_line": 0.6867,
+    "macd_signal": 0.6805,
+    "macd_status": "BULLISH",
+    "resistance_levels": [
+     106.4,
+     104.8,
+     103.2
+    ],
+    "rsi_status": "OVERBOUGHT",
+    "rsi_value": 100.0,
+    "signal_score": 75,
+    "support_levels": [
+     100.5,
+     102.1,
+     103.7
+    ],
+    "trend_direction_score": 60,
+    "trend_status": "STRONG_BULL",
+    "volume_ratio": 1.01,
+    "volume_status": "NORMAL"
+   },
+   "triggered_by": "user"
+  }
+ ],
+ "analyze_history": [
+  200,
+  [
+   {
+    "asset_code": "US_STK_VTI",
+    "asset_name": "US_STK_VTI",
+    "confidence": 0.6,
+    "data_source": "fake",
+    "id": 1,
+    "model_used": "fake/model",
+    "timing_signal": "hold"
+   }
+  ]
+ ],
+ "brief_by_id": [
+  200,
+  {
+   "content_json": {
+    "action_items": "Stay the course.",
+    "holdings_risk": "Stay the course.",
+    "macro_outlook": "Stay the course.",
+    "risk_alerts": "Stay the course.",
+    "watchlist": "Stay the course."
+   },
+   "content_markdown": "## Macro outlook\nStay the course.\n\n## Holdings analysis & risk alerts\nStay the course.\n\n## Risk alert summary\nStay the course.\n\n## Recommended actions\nStay the course.\n\n## Tomorrow's watchlist\nStay the course.",
+   "context_config": {
+    "include_realtime": false,
+    "include_technical_context": false,
+    "include_valuation_context": false,
+    "language": "en",
+    "tiers": {
+     "identity": {
+      "detail": "summary",
+      "enabled": true
+     },
+     "market": {
+      "detail": "summary",
+      "enabled": false
+     },
+     "portfolio": {
+      "detail": "detailed",
+      "enabled": true
+     },
+     "strategy": {
+      "detail": "summary",
+      "enabled": false
+     },
+     "transactions": {
+      "detail": "summary",
+      "enabled": false,
+      "timeframe": "14d"
+     }
+    }
+   },
+   "id": 1,
+   "model_used": "fake/model",
+   "prompt_text": "Amounts in CNY; USD/CNY 6.6000 (2026-11-20, stored). Trade prices and trade amounts are in each asset's own currency.\n\n## Investor Profile\n- Risk Profile: Balanced\n- Target Allocation: Equity 55%, Fixed Income 20%, Cash 10%, Commodity 10%, Alternative 5%\n\n## Current Asset Allocation\n- Equity: 50.2% (¥90,600)\n- Cash: 46.1% (¥83,235)\n- Intl Equity: 3.7% (¥6,600)\n- Excluded from allocation: Real Estate ¥300,000\n\n### Largest Allocation Drift\n- Cash: current 46.1% vs target 10.0% (drift 36.1%)\n- Equity: current 50.2% vs target 55.0% (drift 4.8%)\n\n## Performance & Risk Metrics\n- Net Worth: ¥480,435\n- Cost Basis: ¥170,175\n- Unrealized P&L: ¥10,260 (6.03%)\n- Realized P&L: ¥4,644\n- Lifetime P&L: ¥14,904\nInvestment-account returns — fixed investment_accounts scope; CNY.\nIncludes Schwab, IBKR, TTFund, vested RSU, paper gold and their cash/receivables; excludes household cash, bank investments, pension, insurance and property.\nMonthly values and some flow dates are approximate.\n- TWR (Cumulative): 12.86% (estimated inputs; 2025-10-31 to 2026-10-31; candidate; method=monthly_modified_dietz).\n- TWR (Annualized): 12.86% (estimated inputs; 2025-10-31 to 2026-10-31; candidate; method=monthly_modified_dietz).\n- MWR (XIRR): 13.13% (estimated inputs; 2025-10-31 to 2026-10-31; candidate; method=dated_external_flow_xirr).\n- XIRR solver: solved.\n- Account Risk: estimated (scope: investment_accounts; sampling: monthly; 2025-10-31 to 2026-10-31)\n- Total Return (Historical): 12.86%\n- Volatility (Annualized): 9.42%\n- Max Drawdown: -3.09%\n- Sharpe Ratio: 1.02\n- Sortino Ratio: 2.04\n- Calmar Ratio: 4.17\n- Data Points: 12 monthly returns\nCurrency (USD/CNY 6.6000, 2026-11-20, live):\n  rate change: 1M −0.7%, YTD −4.9%, 1Y −5.4%\n  foreign exposure: USD unknown (missing_native), HKD 2% of net worth; not included (QDII funds): 0%\n  currency effect: this month unknown (missing_native); YTD unknown (missing_native); all time unknown (missing_native)\n  asset P&L figures are in local-currency price terms; the currency effect is reported separately.\n\n### Holdings Detail\n| Asset | Market Value (CNY) | Lifetime P&L | Unrealized % (on cost) | Lifetime % (on invested) | Weight % |\n|------|-----------|--------------|----------|----------|-------|\n| HOME | ¥300,000 | — | — | — | 62.4% |\n| VTI | ¥72,600 | ¥6,600 | 10.0% | 10.0% | 15.1% |\n| Deposit_CNY | ¥50,000 | ¥0 | — | — | 10.4% |\n| Deposit_BankB_USD | ¥26,635 | ¥0 | — | — | 5.5% |\n| 1 | ¥12,500 | ¥4,900 | 25.0% | 28.8% | 2.6% |\n| NONAT | ¥6,600 | ¥660 | 11.1% | — | 1.4% |\n| USD | ¥6,600 | ¥0 | — | — | 1.4% |\n| QDII | ¥5,500 | ¥500 | 10.0% | — | 1.1% |",
+   "raw_response_text": "{\"macro_outlook\": \"Stay the course.\", \"holdings_risk\": \"Stay the course.\", \"risk_alerts\": \"Stay the course.\", \"action_items\": \"Stay the course.\", \"watchlist\": \"Stay the course.\"}",
+   "report_type": "brief",
+   "title": null
+  }
+ ],
+ "brief_generate": [
+  200,
+  {
+   "content_json": {
+    "action_items": "Stay the course.",
+    "holdings_risk": "Stay the course.",
+    "macro_outlook": "Stay the course.",
+    "risk_alerts": "Stay the course.",
+    "watchlist": "Stay the course."
+   },
+   "content_markdown": "## Macro outlook\nStay the course.\n\n## Holdings analysis & risk alerts\nStay the course.\n\n## Risk alert summary\nStay the course.\n\n## Recommended actions\nStay the course.\n\n## Tomorrow's watchlist\nStay the course.",
+   "context_config": {
+    "include_realtime": false,
+    "include_technical_context": false,
+    "include_valuation_context": false,
+    "language": "en",
+    "tiers": {
+     "identity": {
+      "detail": "summary",
+      "enabled": true
+     },
+     "market": {
+      "detail": "summary",
+      "enabled": false
+     },
+     "portfolio": {
+      "detail": "detailed",
+      "enabled": true
+     },
+     "strategy": {
+      "detail": "summary",
+      "enabled": false
+     },
+     "transactions": {
+      "detail": "summary",
+      "enabled": false,
+      "timeframe": "14d"
+     }
+    }
+   },
+   "id": 1,
+   "model_used": "fake/model",
+   "prompt_text": "Amounts in CNY; USD/CNY 6.6000 (2026-11-20, stored). Trade prices and trade amounts are in each asset's own currency.\n\n## Investor Profile\n- Risk Profile: Balanced\n- Target Allocation: Equity 55%, Fixed Income 20%, Cash 10%, Commodity 10%, Alternative 5%\n\n## Current Asset Allocation\n- Equity: 50.2% (¥90,600)\n- Cash: 46.1% (¥83,235)\n- Intl Equity: 3.7% (¥6,600)\n- Excluded from allocation: Real Estate ¥300,000\n\n### Largest Allocation Drift\n- Cash: current 46.1% vs target 10.0% (drift 36.1%)\n- Equity: current 50.2% vs target 55.0% (drift 4.8%)\n\n## Performance & Risk Metrics\n- Net Worth: ¥480,435\n- Cost Basis: ¥170,175\n- Unrealized P&L: ¥10,260 (6.03%)\n- Realized P&L: ¥4,644\n- Lifetime P&L: ¥14,904\nInvestment-account returns — fixed investment_accounts scope; CNY.\nIncludes Schwab, IBKR, TTFund, vested RSU, paper gold and their cash/receivables; excludes household cash, bank investments, pension, insurance and property.\nMonthly values and some flow dates are approximate.\n- TWR (Cumulative): 12.86% (estimated inputs; 2025-10-31 to 2026-10-31; candidate; method=monthly_modified_dietz).\n- TWR (Annualized): 12.86% (estimated inputs; 2025-10-31 to 2026-10-31; candidate; method=monthly_modified_dietz).\n- MWR (XIRR): 13.13% (estimated inputs; 2025-10-31 to 2026-10-31; candidate; method=dated_external_flow_xirr).\n- XIRR solver: solved.\n- Account Risk: estimated (scope: investment_accounts; sampling: monthly; 2025-10-31 to 2026-10-31)\n- Total Return (Historical): 12.86%\n- Volatility (Annualized): 9.42%\n- Max Drawdown: -3.09%\n- Sharpe Ratio: 1.02\n- Sortino Ratio: 2.04\n- Calmar Ratio: 4.17\n- Data Points: 12 monthly returns\nCurrency (USD/CNY 6.6000, 2026-11-20, live):\n  rate change: 1M −0.7%, YTD −4.9%, 1Y −5.4%\n  foreign exposure: USD unknown (missing_native), HKD 2% of net worth; not included (QDII funds): 0%\n  currency effect: this month unknown (missing_native); YTD unknown (missing_native); all time unknown (missing_native)\n  asset P&L figures are in local-currency price terms; the currency effect is reported separately.\n\n### Holdings Detail\n| Asset | Market Value (CNY) | Lifetime P&L | Unrealized % (on cost) | Lifetime % (on invested) | Weight % |\n|------|-----------|--------------|----------|----------|-------|\n| HOME | ¥300,000 | — | — | — | 62.4% |\n| VTI | ¥72,600 | ¥6,600 | 10.0% | 10.0% | 15.1% |\n| Deposit_CNY | ¥50,000 | ¥0 | — | — | 10.4% |\n| Deposit_BankB_USD | ¥26,635 | ¥0 | — | — | 5.5% |\n| 1 | ¥12,500 | ¥4,900 | 25.0% | 28.8% | 2.6% |\n| NONAT | ¥6,600 | ¥660 | 11.1% | — | 1.4% |\n| USD | ¥6,600 | ¥0 | — | — | 1.4% |\n| QDII | ¥5,500 | ¥500 | 10.0% | — | 1.1% |",
+   "raw_response_text": "{\"macro_outlook\": \"Stay the course.\", \"holdings_risk\": \"Stay the course.\", \"risk_alerts\": \"Stay the course.\", \"action_items\": \"Stay the course.\", \"watchlist\": \"Stay the course.\"}",
+   "report_type": "brief",
+   "usage": {}
+  }
+ ],
+ "brief_history": [
+  200,
+  [
+   {
+    "id": 1,
+    "model_used": "fake/model",
+    "title": null
+   }
+  ]
+ ],
+ "brief_latest": [
+  200,
+  {
+   "content_json": {
+    "action_items": "Stay the course.",
+    "holdings_risk": "Stay the course.",
+    "macro_outlook": "Stay the course.",
+    "risk_alerts": "Stay the course.",
+    "watchlist": "Stay the course."
+   },
+   "content_markdown": "## Macro outlook\nStay the course.\n\n## Holdings analysis & risk alerts\nStay the course.\n\n## Risk alert summary\nStay the course.\n\n## Recommended actions\nStay the course.\n\n## Tomorrow's watchlist\nStay the course.",
+   "context_config": {
+    "include_realtime": false,
+    "include_technical_context": false,
+    "include_valuation_context": false,
+    "language": "en",
+    "tiers": {
+     "identity": {
+      "detail": "summary",
+      "enabled": true
+     },
+     "market": {
+      "detail": "summary",
+      "enabled": false
+     },
+     "portfolio": {
+      "detail": "detailed",
+      "enabled": true
+     },
+     "strategy": {
+      "detail": "summary",
+      "enabled": false
+     },
+     "transactions": {
+      "detail": "summary",
+      "enabled": false,
+      "timeframe": "14d"
+     }
+    }
+   },
+   "id": 1,
+   "model_used": "fake/model",
+   "prompt_text": "Amounts in CNY; USD/CNY 6.6000 (2026-11-20, stored). Trade prices and trade amounts are in each asset's own currency.\n\n## Investor Profile\n- Risk Profile: Balanced\n- Target Allocation: Equity 55%, Fixed Income 20%, Cash 10%, Commodity 10%, Alternative 5%\n\n## Current Asset Allocation\n- Equity: 50.2% (¥90,600)\n- Cash: 46.1% (¥83,235)\n- Intl Equity: 3.7% (¥6,600)\n- Excluded from allocation: Real Estate ¥300,000\n\n### Largest Allocation Drift\n- Cash: current 46.1% vs target 10.0% (drift 36.1%)\n- Equity: current 50.2% vs target 55.0% (drift 4.8%)\n\n## Performance & Risk Metrics\n- Net Worth: ¥480,435\n- Cost Basis: ¥170,175\n- Unrealized P&L: ¥10,260 (6.03%)\n- Realized P&L: ¥4,644\n- Lifetime P&L: ¥14,904\nInvestment-account returns — fixed investment_accounts scope; CNY.\nIncludes Schwab, IBKR, TTFund, vested RSU, paper gold and their cash/receivables; excludes household cash, bank investments, pension, insurance and property.\nMonthly values and some flow dates are approximate.\n- TWR (Cumulative): 12.86% (estimated inputs; 2025-10-31 to 2026-10-31; candidate; method=monthly_modified_dietz).\n- TWR (Annualized): 12.86% (estimated inputs; 2025-10-31 to 2026-10-31; candidate; method=monthly_modified_dietz).\n- MWR (XIRR): 13.13% (estimated inputs; 2025-10-31 to 2026-10-31; candidate; method=dated_external_flow_xirr).\n- XIRR solver: solved.\n- Account Risk: estimated (scope: investment_accounts; sampling: monthly; 2025-10-31 to 2026-10-31)\n- Total Return (Historical): 12.86%\n- Volatility (Annualized): 9.42%\n- Max Drawdown: -3.09%\n- Sharpe Ratio: 1.02\n- Sortino Ratio: 2.04\n- Calmar Ratio: 4.17\n- Data Points: 12 monthly returns\nCurrency (USD/CNY 6.6000, 2026-11-20, live):\n  rate change: 1M −0.7%, YTD −4.9%, 1Y −5.4%\n  foreign exposure: USD unknown (missing_native), HKD 2% of net worth; not included (QDII funds): 0%\n  currency effect: this month unknown (missing_native); YTD unknown (missing_native); all time unknown (missing_native)\n  asset P&L figures are in local-currency price terms; the currency effect is reported separately.\n\n### Holdings Detail\n| Asset | Market Value (CNY) | Lifetime P&L | Unrealized % (on cost) | Lifetime % (on invested) | Weight % |\n|------|-----------|--------------|----------|----------|-------|\n| HOME | ¥300,000 | — | — | — | 62.4% |\n| VTI | ¥72,600 | ¥6,600 | 10.0% | 10.0% | 15.1% |\n| Deposit_CNY | ¥50,000 | ¥0 | — | — | 10.4% |\n| Deposit_BankB_USD | ¥26,635 | ¥0 | — | — | 5.5% |\n| 1 | ¥12,500 | ¥4,900 | 25.0% | 28.8% | 2.6% |\n| NONAT | ¥6,600 | ¥660 | 11.1% | — | 1.4% |\n| USD | ¥6,600 | ¥0 | — | — | 1.4% |\n| QDII | ¥5,500 | ¥500 | 10.0% | — | 1.1% |",
+   "raw_response_text": "{\"macro_outlook\": \"Stay the course.\", \"holdings_risk\": \"Stay the course.\", \"risk_alerts\": \"Stay the course.\", \"action_items\": \"Stay the course.\", \"watchlist\": \"Stay the course.\"}",
+   "report_type": "brief",
+   "title": null
+  }
+ ],
+ "prompts": [
+  200,
+  [
+   [
+    "brief",
+    "Amounts in CNY; USD/CNY 6.6000 (2026-11-20, stored). Trade prices and trade amounts are in each asset's own currency.\n\n## Investor Profile\n- Risk Profile: Balanced\n- Target Allocation: Equity 55%, Fixed Income 20%, Cash 10%, Commodity 10%, Alternative 5%\n\n## Current Asset Allocation\n- Equity: 50.2% (¥90,600)\n- Cash: 46.1% (¥83,235)\n- Intl Equity: 3.7% (¥6,600)\n- Excluded from allocation: Real Estate ¥300,000\n\n### Largest Allocation Drift\n- Cash: current 46.1% vs target 10.0% (drift 36.1%)\n- Equity: current 50.2% vs target 55.0% (drift 4.8%)\n\n## Performance & Risk Metrics\n- Net Worth: ¥480,435\n- Cost Basis: ¥170,175\n- Unrealized P&L: ¥10,260 (6.03%)\n- Realized P&L: ¥4,644\n- Lifetime P&L: ¥14,904\nInvestment-account returns — fixed investment_accounts scope; CNY.\nIncludes Schwab, IBKR, TTFund, vested RSU, paper gold and their cash/receivables; excludes household cash, bank investments, pension, insurance and property.\nMonthly values and some flow dates are approximate.\n- TWR (Cumulative): 12.86% (estimated inputs; 2025-10-31 to 2026-10-31; candidate; method=monthly_modified_dietz).\n- TWR (Annualized): 12.86% (estimated inputs; 2025-10-31 to 2026-10-31; candidate; method=monthly_modified_dietz).\n- MWR (XIRR): 13.13% (estimated inputs; 2025-10-31 to 2026-10-31; candidate; method=dated_external_flow_xirr).\n- XIRR solver: solved.\n- Account Risk: estimated (scope: investment_accounts; sampling: monthly; 2025-10-31 to 2026-10-31)\n- Total Return (Historical): 12.86%\n- Volatility (Annualized): 9.42%\n- Max Drawdown: -3.09%\n- Sharpe Ratio: 1.02\n- Sortino Ratio: 2.04\n- Calmar Ratio: 4.17\n- Data Points: 12 monthly returns\nCurrency (USD/CNY 6.6000, 2026-11-20, live):\n  rate change: 1M −0.7%, YTD −4.9%, 1Y −5.4%\n  foreign exposure: USD unknown (missing_native), HKD 2% of net worth; not included (QDII funds): 0%\n  currency effect: this month unknown (missing_native); YTD unknown (missing_native); all time unknown (missing_native)\n  asset P&L figures are in local-currency price terms; the currency effect is reported separately.\n\n### Holdings Detail\n| Asset | Market Value (CNY) | Lifetime P&L | Unrealized % (on cost) | Lifetime % (on invested) | Weight % |\n|------|-----------|--------------|----------|----------|-------|\n| HOME | ¥300,000 | — | — | — | 62.4% |\n| VTI | ¥72,600 | ¥6,600 | 10.0% | 10.0% | 15.1% |\n| Deposit_CNY | ¥50,000 | ¥0 | — | — | 10.4% |\n| Deposit_BankB_USD | ¥26,635 | ¥0 | — | — | 5.5% |\n| 1 | ¥12,500 | ¥4,900 | 25.0% | 28.8% | 2.6% |\n| NONAT | ¥6,600 | ¥660 | 11.1% | — | 1.4% |\n| USD | ¥6,600 | ¥0 | — | — | 1.4% |\n| QDII | ¥5,500 | ¥500 | 10.0% | — | 1.1% |"
+   ],
+   [
+    "review",
+    "Amounts in CNY; USD/CNY 6.6000 (2026-11-20, stored). Trade prices and trade amounts are in each asset's own currency.\n\n## Investor Profile\n- Risk Profile: Balanced\n- Target Allocation: Equity 55%, Fixed Income 20%, Cash 10%, Commodity 10%, Alternative 5%\n\n## Current Asset Allocation\n- Equity: 50.2% (¥90,600)\n- Cash: 46.1% (¥83,235)\n- Intl Equity: 3.7% (¥6,600)\n- Excluded from allocation: Real Estate ¥300,000\n\n### Largest Allocation Drift\n- Cash: current 46.1% vs target 10.0% (drift 36.1%)\n- Equity: current 50.2% vs target 55.0% (drift 4.8%)\n\n## Performance & Risk Metrics\n- Net Worth: ¥480,435\n- Cost Basis: ¥170,175\n- Unrealized P&L: ¥10,260 (6.03%)\n- Realized P&L: ¥4,644\n- Lifetime P&L: ¥14,904\nInvestment-account returns — fixed investment_accounts scope; CNY.\nIncludes Schwab, IBKR, TTFund, vested RSU, paper gold and their cash/receivables; excludes household cash, bank investments, pension, insurance and property.\nMonthly values and some flow dates are approximate.\n- TWR (Cumulative): 12.86% (estimated inputs; 2025-10-31 to 2026-10-31; candidate; method=monthly_modified_dietz).\n- TWR (Annualized): 12.86% (estimated inputs; 2025-10-31 to 2026-10-31; candidate; method=monthly_modified_dietz).\n- MWR (XIRR): 13.13% (estimated inputs; 2025-10-31 to 2026-10-31; candidate; method=dated_external_flow_xirr).\n- XIRR solver: solved.\n- Account Risk: estimated (scope: investment_accounts; sampling: monthly; 2025-10-31 to 2026-10-31)\n- Total Return (Historical): 12.86%\n- Volatility (Annualized): 9.42%\n- Max Drawdown: -3.09%\n- Sharpe Ratio: 1.02\n- Sortino Ratio: 2.04\n- Calmar Ratio: 4.17\n- Data Points: 12 monthly returns\nCurrency (USD/CNY 6.6000, 2026-11-20, live):\n  rate change: 1M −0.7%, YTD −4.9%, 1Y −5.4%\n  foreign exposure: USD unknown (missing_native), HKD 2% of net worth; not included (QDII funds): 0%\n  currency effect: this month unknown (missing_native); YTD unknown (missing_native); all time unknown (missing_native)\n  asset P&L figures are in local-currency price terms; the currency effect is reported separately.\n\n### Holdings Detail\n| Asset | Market Value (CNY) | Lifetime P&L | Unrealized % (on cost) | Lifetime % (on invested) | Weight % |\n|------|-----------|--------------|----------|----------|-------|\n| HOME | ¥300,000 | — | — | — | 62.4% |\n| VTI | ¥72,600 | ¥6,600 | 10.0% | 10.0% | 15.1% |\n| Deposit_CNY | ¥50,000 | ¥0 | — | — | 10.4% |\n| Deposit_BankB_USD | ¥26,635 | ¥0 | — | — | 5.5% |\n| 1 | ¥12,500 | ¥4,900 | 25.0% | 28.8% | 2.6% |\n| NONAT | ¥6,600 | ¥660 | 11.1% | — | 1.4% |\n| USD | ¥6,600 | ¥0 | — | — | 1.4% |\n| QDII | ¥5,500 | ¥500 | 10.0% | — | 1.1% |\n\n---\n\nNo trades this period (2026-10-01 to 2026-10-31).\n\n---\n\nInvestor review Q&A:\n\n\n\nFrom the information above, produce a structured investment review report containing all 5 specified sections. Judge each trade against the strategy memos in force: credit trades that executed a memo directive or a recorded reason as plan adherence, and name deviations from the plan explicitly."
+   ],
+   [
+    "analysis",
+    "## 单资产价值投资分析请求\n\n**资产**: US_STK_VTI (US_STK_VTI)\n\n### 估值数据 (主要决策依据)\n- 无可用估值数据（valuation_judgment填\"无估值数据\"，rule_bucket填\"不适用\"）\n\n### 当前持仓 (市值单位: CNY)\n- 持有数量: 50 份/股\n- 成本价: 200.00 | 现价: 220.00 | 市值: ¥72,600\n- 配置比例: 占组合 15.1%\n\n### 近期交易记录 (最近5笔)\n- 2026-11-12: BUY 3 份/股 @ 205.00 (金额: 615)\n- 2026-11-10: SELL 5 份/股 @ 215.00 (金额: 1,075)\n\n### 技术指标 (参考信息，非决策依据)\n- 综合评分: Trend:STRONG_BULL MA5>MA10>MA20 RSI=100.0(OVERBOUGHT) MACD=BULLISH Vol=1.0x(NORMAL) Score=75\n- MA5: 106.2 | MA10: 105.95 | MA20: 105.45\n- RSI(14): 100.0 | MACD hist: 0.0062\n- 支撑位: [100.5, 102.1, 103.7]\n- 阻力位: [106.4, 104.8, 103.2]\n\n请基于以上估值数据和持仓状态，给出价值投资视角的分析。技术指标仅供参考。"
+   ]
+  ]
+ ],
+ "review_by_id": [
+  200,
+  {
+   "content_json": {
+    "advice_accuracy": "Reviewed.",
+    "insight_links": [],
+    "lessons_learned": "Reviewed.",
+    "north_star": {
+     "contributions": {
+      "monthly_series": [
+       {
+        "amount": 5000.0,
+        "month": "2026-01"
+       },
+       {
+        "amount": 9900.0,
+        "month": "2026-02"
+       },
+       {
+        "amount": 20310.39,
+        "month": "2026-03"
+       },
+       {
+        "amount": 49000.0,
+        "month": "2026-10"
+       }
+      ],
+      "trailing_12m_sum": 84210.39,
+      "unclassified_count": 6,
+      "ytd_sum": 84210.39
+     },
+     "glide_path": {
+      "assumptions": {
+       "amounts_rate_basis": "today",
+       "current_nw": 180434.72,
+       "current_run_rate_monthly": 6053.13,
+       "evaluation_currency": "CNY",
+       "expected_return": 0.05,
+       "goal_id": 2,
+       "goal_name": "Retirement (persona)",
+       "goal_source": "goals",
+       "month_count": 12,
+       "monthly_contribution": 0.0,
+       "note": "deterministic compounding; all inputs are assumptions, not forecasts",
+       "nw_basis": "liquid (rebalanceable) assets",
+       "return_basis": "assumption",
+       "return_currency": "CNY",
+       "run_rate_basis": "(月度收支 net_external_ttm + RSU retained-in-window) / 12 (ADR-025 §5.2)",
+       "run_rate_status": "available",
+       "target": 3000000.0,
+       "target_currency": "CNY",
+       "trailing_twr_pct": null,
+       "twr_basis": "long-run assumption: north_star.long_run_return",
+       "volatility": 0.12,
+       "window_end": "2026-10-31",
+       "window_start": "2025-10-31"
+      },
+      "headline": {
+       "contribution_monthly": 6053.13,
+       "scenario_used": "current_run_rate",
+       "years_to_target": 20.3
+      },
+      "reachable": true,
+      "required_cagr_grid": [
+       {
+        "horizon_years": 10,
+        "required_cagr_pct": {
+         "current_run_rate": 19.14,
+         "scenario": 32.46,
+         "zero": 32.46
+        }
+       },
+       {
+        "horizon_years": 15,
+        "required_cagr_pct": {
+         "current_run_rate": 9.44,
+         "scenario": 20.61,
+         "zero": 20.61
+        }
+       },
+       {
+        "horizon_years": 20,
+        "required_cagr_pct": {
+         "current_run_rate": 5.18,
+         "scenario": 15.09,
+         "zero": 15.09
+        }
+       }
+      ],
+      "run_rate_monthly": 6053.13,
+      "run_rate_status": "available",
+      "years_to_target": 57.61,
+      "years_to_target_by_scenario": {
+       "run_rate": 20.3,
+       "scenario": null,
+       "zero": 57.61
+      }
+     },
+     "time_in_market": {
+      "insufficient_data": true
+     },
+     "unforced_errors": [
+      {
+       "cost_edit_history": [],
+       "deleted_at": null,
+       "description": "Sold a core fund on a routine signal",
+       "error_date": "2026-10-12",
+       "est_cost_cny": 900.0,
+       "est_cost_in_view": 900.0,
+       "est_cost_in_view_reason": null,
+       "id": 1,
+       "linked_rule": "Never sell a LOW-valuation core holding",
+       "root_cause": "Skipped the valuation check",
+       "source_id": null,
+       "source_key": null,
+       "source_type": null
+      },
+      {
+       "cost_edit_history": [],
+       "deleted_at": null,
+       "description": "Missed a rebalance window",
+       "error_date": "2026-09-03",
+       "est_cost_cny": null,
+       "est_cost_in_view": null,
+       "est_cost_in_view_reason": null,
+       "id": 2,
+       "linked_rule": null,
+       "root_cause": null,
+       "source_id": null,
+       "source_key": null,
+       "source_type": null
+      },
+      {
+       "cost_edit_history": [],
+       "deleted_at": null,
+       "description": "Bought on a headline",
+       "error_date": "2024-06-01",
+       "est_cost_cny": 1500.0,
+       "est_cost_in_view": 1500.0,
+       "est_cost_in_view_reason": null,
+       "id": 3,
+       "linked_rule": null,
+       "root_cause": "Chased momentum",
+       "source_id": null,
+       "source_key": null,
+       "source_type": null
+      }
+     ]
+    },
+    "portfolio_performance": "Reviewed.",
+    "rule_updates": "Reviewed.",
+    "trade_summary": "Reviewed."
+   },
+   "content_markdown": "## North Star (contributions, time-in-market, glide path)\n- Contributions — YTD: ¥84,210, trailing 12m: ¥84,210 (6 unclassified flow(s))\n- Time in market: insufficient data\n- Unforced errors logged: 3\n- Glide path: reachable — years to target: 57.61 (assumptions: current_nw=¥180,435, trailing_twr=None%)\n\n## Trade summary\nReviewed.\n\n## Advice accuracy\nReviewed.\n\n## Portfolio performance\nReviewed.\n\n## Lessons learned\nReviewed.\n\n## Proposed rule updates\nReviewed.",
+   "id": 2,
+   "model_used": "fake/model",
+   "period_end": "2026-10-31",
+   "period_start": "2026-10-01",
+   "prompt_text": "Amounts in CNY; USD/CNY 6.6000 (2026-11-20, stored). Trade prices and trade amounts are in each asset's own currency.\n\n## Investor Profile\n- Risk Profile: Balanced\n- Target Allocation: Equity 55%, Fixed Income 20%, Cash 10%, Commodity 10%, Alternative 5%\n\n## Current Asset Allocation\n- Equity: 50.2% (¥90,600)\n- Cash: 46.1% (¥83,235)\n- Intl Equity: 3.7% (¥6,600)\n- Excluded from allocation: Real Estate ¥300,000\n\n### Largest Allocation Drift\n- Cash: current 46.1% vs target 10.0% (drift 36.1%)\n- Equity: current 50.2% vs target 55.0% (drift 4.8%)\n\n## Performance & Risk Metrics\n- Net Worth: ¥480,435\n- Cost Basis: ¥170,175\n- Unrealized P&L: ¥10,260 (6.03%)\n- Realized P&L: ¥4,644\n- Lifetime P&L: ¥14,904\nInvestment-account returns — fixed investment_accounts scope; CNY.\nIncludes Schwab, IBKR, TTFund, vested RSU, paper gold and their cash/receivables; excludes household cash, bank investments, pension, insurance and property.\nMonthly values and some flow dates are approximate.\n- TWR (Cumulative): 12.86% (estimated inputs; 2025-10-31 to 2026-10-31; candidate; method=monthly_modified_dietz).\n- TWR (Annualized): 12.86% (estimated inputs; 2025-10-31 to 2026-10-31; candidate; method=monthly_modified_dietz).\n- MWR (XIRR): 13.13% (estimated inputs; 2025-10-31 to 2026-10-31; candidate; method=dated_external_flow_xirr).\n- XIRR solver: solved.\n- Account Risk: estimated (scope: investment_accounts; sampling: monthly; 2025-10-31 to 2026-10-31)\n- Total Return (Historical): 12.86%\n- Volatility (Annualized): 9.42%\n- Max Drawdown: -3.09%\n- Sharpe Ratio: 1.02\n- Sortino Ratio: 2.04\n- Calmar Ratio: 4.17\n- Data Points: 12 monthly returns\nCurrency (USD/CNY 6.6000, 2026-11-20, live):\n  rate change: 1M −0.7%, YTD −4.9%, 1Y −5.4%\n  foreign exposure: USD unknown (missing_native), HKD 2% of net worth; not included (QDII funds): 0%\n  currency effect: this month unknown (missing_native); YTD unknown (missing_native); all time unknown (missing_native)\n  asset P&L figures are in local-currency price terms; the currency effect is reported separately.\n\n### Holdings Detail\n| Asset | Market Value (CNY) | Lifetime P&L | Unrealized % (on cost) | Lifetime % (on invested) | Weight % |\n|------|-----------|--------------|----------|----------|-------|\n| HOME | ¥300,000 | — | — | — | 62.4% |\n| VTI | ¥72,600 | ¥6,600 | 10.0% | 10.0% | 15.1% |\n| Deposit_CNY | ¥50,000 | ¥0 | — | — | 10.4% |\n| Deposit_BankB_USD | ¥26,635 | ¥0 | — | — | 5.5% |\n| 1 | ¥12,500 | ¥4,900 | 25.0% | 28.8% | 2.6% |\n| NONAT | ¥6,600 | ¥660 | 11.1% | — | 1.4% |\n| USD | ¥6,600 | ¥0 | — | — | 1.4% |\n| QDII | ¥5,500 | ¥500 | 10.0% | — | 1.1% |\n\n---\n\nNo trades this period (2026-10-01 to 2026-10-31).\n\n---\n\nInvestor review Q&A:\n\n\n\nFrom the information above, produce a structured investment review report containing all 5 specified sections. Judge each trade against the strategy memos in force: credit trades that executed a memo directive or a recorded reason as plan adherence, and name deviations from the plan explicitly.",
+   "raw_response_text": "{\"trade_summary\": \"Reviewed.\", \"advice_accuracy\": \"Reviewed.\", \"portfolio_performance\": \"Reviewed.\", \"lessons_learned\": \"Reviewed.\", \"rule_updates\": \"Reviewed.\"}",
+   "title": "Investment review 2026-10-01 ~ 2026-10-31"
+  }
+ ],
+ "review_generate": [
+  200,
+  {
+   "content_json": {
+    "advice_accuracy": "Reviewed.",
+    "insight_links": [],
+    "lessons_learned": "Reviewed.",
+    "north_star": {
+     "contributions": {
+      "monthly_series": [
+       {
+        "amount": 5000.0,
+        "month": "2026-01"
+       },
+       {
+        "amount": 9900.0,
+        "month": "2026-02"
+       },
+       {
+        "amount": 20310.39,
+        "month": "2026-03"
+       },
+       {
+        "amount": 49000.0,
+        "month": "2026-10"
+       }
+      ],
+      "trailing_12m_sum": 84210.39,
+      "unclassified_count": 6,
+      "ytd_sum": 84210.39
+     },
+     "glide_path": {
+      "assumptions": {
+       "amounts_rate_basis": "today",
+       "current_nw": 180434.72,
+       "current_run_rate_monthly": 6053.13,
+       "evaluation_currency": "CNY",
+       "expected_return": 0.05,
+       "goal_id": 2,
+       "goal_name": "Retirement (persona)",
+       "goal_source": "goals",
+       "month_count": 12,
+       "monthly_contribution": 0.0,
+       "note": "deterministic compounding; all inputs are assumptions, not forecasts",
+       "nw_basis": "liquid (rebalanceable) assets",
+       "return_basis": "assumption",
+       "return_currency": "CNY",
+       "run_rate_basis": "(月度收支 net_external_ttm + RSU retained-in-window) / 12 (ADR-025 §5.2)",
+       "run_rate_status": "available",
+       "target": 3000000.0,
+       "target_currency": "CNY",
+       "trailing_twr_pct": null,
+       "twr_basis": "long-run assumption: north_star.long_run_return",
+       "volatility": 0.12,
+       "window_end": "2026-10-31",
+       "window_start": "2025-10-31"
+      },
+      "headline": {
+       "contribution_monthly": 6053.13,
+       "scenario_used": "current_run_rate",
+       "years_to_target": 20.3
+      },
+      "reachable": true,
+      "required_cagr_grid": [
+       {
+        "horizon_years": 10,
+        "required_cagr_pct": {
+         "current_run_rate": 19.14,
+         "scenario": 32.46,
+         "zero": 32.46
+        }
+       },
+       {
+        "horizon_years": 15,
+        "required_cagr_pct": {
+         "current_run_rate": 9.44,
+         "scenario": 20.61,
+         "zero": 20.61
+        }
+       },
+       {
+        "horizon_years": 20,
+        "required_cagr_pct": {
+         "current_run_rate": 5.18,
+         "scenario": 15.09,
+         "zero": 15.09
+        }
+       }
+      ],
+      "run_rate_monthly": 6053.13,
+      "run_rate_status": "available",
+      "years_to_target": 57.61,
+      "years_to_target_by_scenario": {
+       "run_rate": 20.3,
+       "scenario": null,
+       "zero": 57.61
+      }
+     },
+     "time_in_market": {
+      "insufficient_data": true
+     },
+     "unforced_errors": [
+      {
+       "cost_edit_history": [],
+       "deleted_at": null,
+       "description": "Sold a core fund on a routine signal",
+       "error_date": "2026-10-12",
+       "est_cost_cny": 900.0,
+       "est_cost_in_view": 900.0,
+       "est_cost_in_view_reason": null,
+       "id": 1,
+       "linked_rule": "Never sell a LOW-valuation core holding",
+       "root_cause": "Skipped the valuation check",
+       "source_id": null,
+       "source_key": null,
+       "source_type": null
+      },
+      {
+       "cost_edit_history": [],
+       "deleted_at": null,
+       "description": "Missed a rebalance window",
+       "error_date": "2026-09-03",
+       "est_cost_cny": null,
+       "est_cost_in_view": null,
+       "est_cost_in_view_reason": null,
+       "id": 2,
+       "linked_rule": null,
+       "root_cause": null,
+       "source_id": null,
+       "source_key": null,
+       "source_type": null
+      },
+      {
+       "cost_edit_history": [],
+       "deleted_at": null,
+       "description": "Bought on a headline",
+       "error_date": "2024-06-01",
+       "est_cost_cny": 1500.0,
+       "est_cost_in_view": 1500.0,
+       "est_cost_in_view_reason": null,
+       "id": 3,
+       "linked_rule": null,
+       "root_cause": "Chased momentum",
+       "source_id": null,
+       "source_key": null,
+       "source_type": null
+      }
+     ]
+    },
+    "portfolio_performance": "Reviewed.",
+    "rule_updates": "Reviewed.",
+    "trade_summary": "Reviewed."
+   },
+   "content_markdown": "## North Star (contributions, time-in-market, glide path)\n- Contributions — YTD: ¥84,210, trailing 12m: ¥84,210 (6 unclassified flow(s))\n- Time in market: insufficient data\n- Unforced errors logged: 3\n- Glide path: reachable — years to target: 57.61 (assumptions: current_nw=¥180,435, trailing_twr=None%)\n\n## Trade summary\nReviewed.\n\n## Advice accuracy\nReviewed.\n\n## Portfolio performance\nReviewed.\n\n## Lessons learned\nReviewed.\n\n## Proposed rule updates\nReviewed.",
+   "id": 2,
+   "model_used": "fake/model",
+   "period_end": "2026-10-31",
+   "period_start": "2026-10-01",
+   "prompt_text": "Amounts in CNY; USD/CNY 6.6000 (2026-11-20, stored). Trade prices and trade amounts are in each asset's own currency.\n\n## Investor Profile\n- Risk Profile: Balanced\n- Target Allocation: Equity 55%, Fixed Income 20%, Cash 10%, Commodity 10%, Alternative 5%\n\n## Current Asset Allocation\n- Equity: 50.2% (¥90,600)\n- Cash: 46.1% (¥83,235)\n- Intl Equity: 3.7% (¥6,600)\n- Excluded from allocation: Real Estate ¥300,000\n\n### Largest Allocation Drift\n- Cash: current 46.1% vs target 10.0% (drift 36.1%)\n- Equity: current 50.2% vs target 55.0% (drift 4.8%)\n\n## Performance & Risk Metrics\n- Net Worth: ¥480,435\n- Cost Basis: ¥170,175\n- Unrealized P&L: ¥10,260 (6.03%)\n- Realized P&L: ¥4,644\n- Lifetime P&L: ¥14,904\nInvestment-account returns — fixed investment_accounts scope; CNY.\nIncludes Schwab, IBKR, TTFund, vested RSU, paper gold and their cash/receivables; excludes household cash, bank investments, pension, insurance and property.\nMonthly values and some flow dates are approximate.\n- TWR (Cumulative): 12.86% (estimated inputs; 2025-10-31 to 2026-10-31; candidate; method=monthly_modified_dietz).\n- TWR (Annualized): 12.86% (estimated inputs; 2025-10-31 to 2026-10-31; candidate; method=monthly_modified_dietz).\n- MWR (XIRR): 13.13% (estimated inputs; 2025-10-31 to 2026-10-31; candidate; method=dated_external_flow_xirr).\n- XIRR solver: solved.\n- Account Risk: estimated (scope: investment_accounts; sampling: monthly; 2025-10-31 to 2026-10-31)\n- Total Return (Historical): 12.86%\n- Volatility (Annualized): 9.42%\n- Max Drawdown: -3.09%\n- Sharpe Ratio: 1.02\n- Sortino Ratio: 2.04\n- Calmar Ratio: 4.17\n- Data Points: 12 monthly returns\nCurrency (USD/CNY 6.6000, 2026-11-20, live):\n  rate change: 1M −0.7%, YTD −4.9%, 1Y −5.4%\n  foreign exposure: USD unknown (missing_native), HKD 2% of net worth; not included (QDII funds): 0%\n  currency effect: this month unknown (missing_native); YTD unknown (missing_native); all time unknown (missing_native)\n  asset P&L figures are in local-currency price terms; the currency effect is reported separately.\n\n### Holdings Detail\n| Asset | Market Value (CNY) | Lifetime P&L | Unrealized % (on cost) | Lifetime % (on invested) | Weight % |\n|------|-----------|--------------|----------|----------|-------|\n| HOME | ¥300,000 | — | — | — | 62.4% |\n| VTI | ¥72,600 | ¥6,600 | 10.0% | 10.0% | 15.1% |\n| Deposit_CNY | ¥50,000 | ¥0 | — | — | 10.4% |\n| Deposit_BankB_USD | ¥26,635 | ¥0 | — | — | 5.5% |\n| 1 | ¥12,500 | ¥4,900 | 25.0% | 28.8% | 2.6% |\n| NONAT | ¥6,600 | ¥660 | 11.1% | — | 1.4% |\n| USD | ¥6,600 | ¥0 | — | — | 1.4% |\n| QDII | ¥5,500 | ¥500 | 10.0% | — | 1.1% |\n\n---\n\nNo trades this period (2026-10-01 to 2026-10-31).\n\n---\n\nInvestor review Q&A:\n\n\n\nFrom the information above, produce a structured investment review report containing all 5 specified sections. Judge each trade against the strategy memos in force: credit trades that executed a memo directive or a recorded reason as plan adherence, and name deviations from the plan explicitly.",
+   "raw_response_text": "{\"trade_summary\": \"Reviewed.\", \"advice_accuracy\": \"Reviewed.\", \"portfolio_performance\": \"Reviewed.\", \"lessons_learned\": \"Reviewed.\", \"rule_updates\": \"Reviewed.\"}",
+   "report_type": "review",
+   "usage": {}
+  }
+ ],
+ "review_history": [
+  200,
+  [
+   {
+    "id": 2,
+    "model_used": "fake/model",
+    "period_end": "2026-10-31",
+    "period_start": "2026-10-01",
+    "title": "Investment review 2026-10-01 ~ 2026-10-31"
+   }
+  ]
+ ],
+ "review_latest": [
+  200,
+  {
+   "content_json": {
+    "advice_accuracy": "Reviewed.",
+    "insight_links": [],
+    "lessons_learned": "Reviewed.",
+    "north_star": {
+     "contributions": {
+      "monthly_series": [
+       {
+        "amount": 5000.0,
+        "month": "2026-01"
+       },
+       {
+        "amount": 9900.0,
+        "month": "2026-02"
+       },
+       {
+        "amount": 20310.39,
+        "month": "2026-03"
+       },
+       {
+        "amount": 49000.0,
+        "month": "2026-10"
+       }
+      ],
+      "trailing_12m_sum": 84210.39,
+      "unclassified_count": 6,
+      "ytd_sum": 84210.39
+     },
+     "glide_path": {
+      "assumptions": {
+       "amounts_rate_basis": "today",
+       "current_nw": 180434.72,
+       "current_run_rate_monthly": 6053.13,
+       "evaluation_currency": "CNY",
+       "expected_return": 0.05,
+       "goal_id": 2,
+       "goal_name": "Retirement (persona)",
+       "goal_source": "goals",
+       "month_count": 12,
+       "monthly_contribution": 0.0,
+       "note": "deterministic compounding; all inputs are assumptions, not forecasts",
+       "nw_basis": "liquid (rebalanceable) assets",
+       "return_basis": "assumption",
+       "return_currency": "CNY",
+       "run_rate_basis": "(月度收支 net_external_ttm + RSU retained-in-window) / 12 (ADR-025 §5.2)",
+       "run_rate_status": "available",
+       "target": 3000000.0,
+       "target_currency": "CNY",
+       "trailing_twr_pct": null,
+       "twr_basis": "long-run assumption: north_star.long_run_return",
+       "volatility": 0.12,
+       "window_end": "2026-10-31",
+       "window_start": "2025-10-31"
+      },
+      "headline": {
+       "contribution_monthly": 6053.13,
+       "scenario_used": "current_run_rate",
+       "years_to_target": 20.3
+      },
+      "reachable": true,
+      "required_cagr_grid": [
+       {
+        "horizon_years": 10,
+        "required_cagr_pct": {
+         "current_run_rate": 19.14,
+         "scenario": 32.46,
+         "zero": 32.46
+        }
+       },
+       {
+        "horizon_years": 15,
+        "required_cagr_pct": {
+         "current_run_rate": 9.44,
+         "scenario": 20.61,
+         "zero": 20.61
+        }
+       },
+       {
+        "horizon_years": 20,
+        "required_cagr_pct": {
+         "current_run_rate": 5.18,
+         "scenario": 15.09,
+         "zero": 15.09
+        }
+       }
+      ],
+      "run_rate_monthly": 6053.13,
+      "run_rate_status": "available",
+      "years_to_target": 57.61,
+      "years_to_target_by_scenario": {
+       "run_rate": 20.3,
+       "scenario": null,
+       "zero": 57.61
+      }
+     },
+     "time_in_market": {
+      "insufficient_data": true
+     },
+     "unforced_errors": [
+      {
+       "cost_edit_history": [],
+       "deleted_at": null,
+       "description": "Sold a core fund on a routine signal",
+       "error_date": "2026-10-12",
+       "est_cost_cny": 900.0,
+       "est_cost_in_view": 900.0,
+       "est_cost_in_view_reason": null,
+       "id": 1,
+       "linked_rule": "Never sell a LOW-valuation core holding",
+       "root_cause": "Skipped the valuation check",
+       "source_id": null,
+       "source_key": null,
+       "source_type": null
+      },
+      {
+       "cost_edit_history": [],
+       "deleted_at": null,
+       "description": "Missed a rebalance window",
+       "error_date": "2026-09-03",
+       "est_cost_cny": null,
+       "est_cost_in_view": null,
+       "est_cost_in_view_reason": null,
+       "id": 2,
+       "linked_rule": null,
+       "root_cause": null,
+       "source_id": null,
+       "source_key": null,
+       "source_type": null
+      },
+      {
+       "cost_edit_history": [],
+       "deleted_at": null,
+       "description": "Bought on a headline",
+       "error_date": "2024-06-01",
+       "est_cost_cny": 1500.0,
+       "est_cost_in_view": 1500.0,
+       "est_cost_in_view_reason": null,
+       "id": 3,
+       "linked_rule": null,
+       "root_cause": "Chased momentum",
+       "source_id": null,
+       "source_key": null,
+       "source_type": null
+      }
+     ]
+    },
+    "portfolio_performance": "Reviewed.",
+    "rule_updates": "Reviewed.",
+    "trade_summary": "Reviewed."
+   },
+   "id": 2,
+   "model_used": "fake/model",
+   "period_end": "2026-10-31",
+   "period_start": "2026-10-01",
+   "prompt_text": "Amounts in CNY; USD/CNY 6.6000 (2026-11-20, stored). Trade prices and trade amounts are in each asset's own currency.\n\n## Investor Profile\n- Risk Profile: Balanced\n- Target Allocation: Equity 55%, Fixed Income 20%, Cash 10%, Commodity 10%, Alternative 5%\n\n## Current Asset Allocation\n- Equity: 50.2% (¥90,600)\n- Cash: 46.1% (¥83,235)\n- Intl Equity: 3.7% (¥6,600)\n- Excluded from allocation: Real Estate ¥300,000\n\n### Largest Allocation Drift\n- Cash: current 46.1% vs target 10.0% (drift 36.1%)\n- Equity: current 50.2% vs target 55.0% (drift 4.8%)\n\n## Performance & Risk Metrics\n- Net Worth: ¥480,435\n- Cost Basis: ¥170,175\n- Unrealized P&L: ¥10,260 (6.03%)\n- Realized P&L: ¥4,644\n- Lifetime P&L: ¥14,904\nInvestment-account returns — fixed investment_accounts scope; CNY.\nIncludes Schwab, IBKR, TTFund, vested RSU, paper gold and their cash/receivables; excludes household cash, bank investments, pension, insurance and property.\nMonthly values and some flow dates are approximate.\n- TWR (Cumulative): 12.86% (estimated inputs; 2025-10-31 to 2026-10-31; candidate; method=monthly_modified_dietz).\n- TWR (Annualized): 12.86% (estimated inputs; 2025-10-31 to 2026-10-31; candidate; method=monthly_modified_dietz).\n- MWR (XIRR): 13.13% (estimated inputs; 2025-10-31 to 2026-10-31; candidate; method=dated_external_flow_xirr).\n- XIRR solver: solved.\n- Account Risk: estimated (scope: investment_accounts; sampling: monthly; 2025-10-31 to 2026-10-31)\n- Total Return (Historical): 12.86%\n- Volatility (Annualized): 9.42%\n- Max Drawdown: -3.09%\n- Sharpe Ratio: 1.02\n- Sortino Ratio: 2.04\n- Calmar Ratio: 4.17\n- Data Points: 12 monthly returns\nCurrency (USD/CNY 6.6000, 2026-11-20, live):\n  rate change: 1M −0.7%, YTD −4.9%, 1Y −5.4%\n  foreign exposure: USD unknown (missing_native), HKD 2% of net worth; not included (QDII funds): 0%\n  currency effect: this month unknown (missing_native); YTD unknown (missing_native); all time unknown (missing_native)\n  asset P&L figures are in local-currency price terms; the currency effect is reported separately.\n\n### Holdings Detail\n| Asset | Market Value (CNY) | Lifetime P&L | Unrealized % (on cost) | Lifetime % (on invested) | Weight % |\n|------|-----------|--------------|----------|----------|-------|\n| HOME | ¥300,000 | — | — | — | 62.4% |\n| VTI | ¥72,600 | ¥6,600 | 10.0% | 10.0% | 15.1% |\n| Deposit_CNY | ¥50,000 | ¥0 | — | — | 10.4% |\n| Deposit_BankB_USD | ¥26,635 | ¥0 | — | — | 5.5% |\n| 1 | ¥12,500 | ¥4,900 | 25.0% | 28.8% | 2.6% |\n| NONAT | ¥6,600 | ¥660 | 11.1% | — | 1.4% |\n| USD | ¥6,600 | ¥0 | — | — | 1.4% |\n| QDII | ¥5,500 | ¥500 | 10.0% | — | 1.1% |\n\n---\n\nNo trades this period (2026-10-01 to 2026-10-31).\n\n---\n\nInvestor review Q&A:\n\n\n\nFrom the information above, produce a structured investment review report containing all 5 specified sections. Judge each trade against the strategy memos in force: credit trades that executed a memo directive or a recorded reason as plan adherence, and name deviations from the plan explicitly.",
+   "raw_response_text": "{\"trade_summary\": \"Reviewed.\", \"advice_accuracy\": \"Reviewed.\", \"portfolio_performance\": \"Reviewed.\", \"lessons_learned\": \"Reviewed.\", \"rule_updates\": \"Reviewed.\"}",
+   "title": "Investment review 2026-10-01 ~ 2026-10-31"
+  }
+ ]
+}

@@ -1,0 +1,13 @@
+{
+ "avg_monthly_investment_12m": 4597.0,
+ "avg_monthly_investment_36m": 4656.0,
+ "expected_return": 0.05,
+ "month_count": 12,
+ "return_basis": "assumption",
+ "suggested_contribution_run_rate": 6053.13,
+ "suggested_return": 0.05,
+ "suggested_volatility": 0.12,
+ "volatility": 0.12,
+ "window_end": "2026-10-31",
+ "window_start": "2025-10-31"
+}

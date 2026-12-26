@@ -1,0 +1,16 @@
+{
+ "as_of": "2026-11-20",
+ "assets": [],
+ "currency_meta": {
+  "fx_basis": "stored",
+  "fx_pair": "USDCNY",
+  "fx_source": "live:yfinance",
+  "reason": null,
+  "requested": "CNY",
+  "requested_from": "default"
+ },
+ "eligible_assets": [],
+ "fx_as_of": "2026-11-20",
+ "fx_rate": 6.6,
+ "reporting_currency": "CNY"
+}

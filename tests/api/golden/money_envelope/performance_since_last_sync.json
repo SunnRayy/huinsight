@@ -1,0 +1,187 @@
+{
+ "computed_at": "2026-11-20T09:30:00+00:00",
+ "currency_meta": {
+  "fx_basis": "stored",
+  "fx_pair": "USDCNY",
+  "fx_source": "live:yfinance",
+  "reason": null,
+  "requested": "CNY",
+  "requested_from": "default"
+ },
+ "end": {
+  "as_of": "2026-11-20",
+  "recorded_at": "2026-11-20T09:00:00+00:00",
+  "snapshot_date": "2026-11-19",
+  "started_by": "owner",
+  "sync_audit_id": null,
+  "sync_id": 2,
+  "usd_cny": 6.6
+ },
+ "forecast": {
+  "change": -0.1,
+  "crossing_year_after": 2036,
+  "crossing_year_before": 2036,
+  "evaluation_currency": "CNY",
+  "inputs_after": {
+   "contribution_status": "available",
+   "current_nw": 160000.0,
+   "expected_return": 0.06,
+   "monthly_contribution": 2000.0,
+   "return_basis": "assumption",
+   "target": 500000.0,
+   "volatility": 0.12
+  },
+  "inputs_before": {
+   "contribution_status": "available",
+   "current_nw": 157000.0,
+   "expected_return": 0.06,
+   "monthly_contribution": 2000.0,
+   "return_basis": "assumption",
+   "target": 500000.0,
+   "volatility": 0.12
+  },
+  "steps": [
+   {
+    "change": -0.1,
+    "key": "net_worth",
+    "reason": null
+   },
+   {
+    "change": 0.0,
+    "key": "contribution",
+    "reason": null
+   },
+   {
+    "change": 0.0,
+    "key": "return",
+    "reason": null
+   },
+   {
+    "change": 0.0,
+    "key": "target",
+    "reason": null
+   }
+  ],
+  "years_after": 8.46,
+  "years_before": 8.56
+ },
+ "forecast_reason": null,
+ "fx_as_of": "2026-11-20",
+ "fx_rate": 6.6,
+ "net_worth": {
+  "after": 79200.0,
+  "assets": [
+   {
+    "asset_id": "CASH_USD",
+    "balances": 0.0,
+    "change": -100.0,
+    "constant_value": null,
+    "currency": -100.0,
+    "market": null,
+    "method": "exact",
+    "name": "USD cash and unassigned",
+    "name_cn": "美元现金及未分配",
+    "status": "continuing",
+    "top_class": "Cash",
+    "trades": 0.0,
+    "value_after": 6600.0,
+    "value_before": 6700.0
+   },
+   {
+    "asset_id": "US_STK_VTI",
+    "balances": null,
+    "change": 2250.0,
+    "constant_value": null,
+    "currency": -1050.0,
+    "market": 3300.0,
+    "method": "exact",
+    "name": "US_STK_VTI",
+    "name_cn": null,
+    "status": "continuing",
+    "top_class": "Equity",
+    "trades": 0.0,
+    "value_after": 72600.0,
+    "value_before": 70350.0
+   }
+  ],
+  "before": 77050.0,
+  "causes": [
+   {
+    "amount": -1150.0,
+    "asset_count": 2,
+    "key": "currency",
+    "reason": null
+   },
+   {
+    "amount": 0.0,
+    "asset_count": 0,
+    "key": "balances",
+    "reason": null
+   },
+   {
+    "amount": 0.0,
+    "asset_count": 0,
+    "key": "constant_value",
+    "reason": null
+   },
+   {
+    "amount": 0.0,
+    "asset_count": 0,
+    "key": "trades",
+    "reason": null
+   },
+   {
+    "amount": 3300.0,
+    "asset_count": 1,
+    "key": "market",
+    "reason": null
+   }
+  ],
+  "change": 2150.0,
+  "change_pct": 2.79,
+  "external_money_in": 0.0,
+  "new_assets": [],
+  "not_attributed": 0.0,
+  "not_included_note": null,
+  "reclassified": [],
+  "reclassified_reason": null,
+  "recorded_after": 160000.0,
+  "recorded_before": 157000.0,
+  "removed_assets": [],
+  "unknown_assets": [],
+  "valuation_basis_after": 80800.0,
+  "valuation_basis_before": 79950.0
+ },
+ "net_worth_reason": null,
+ "pnl": {
+  "lifetime": {
+   "after": 20000.0,
+   "before": 18000.0,
+   "change": 2000.0
+  },
+  "realized": {
+   "after": 0.0,
+   "before": 0.0,
+   "change": 0.0
+  },
+  "unrealized": {
+   "after": 20000.0,
+   "before": 18000.0,
+   "change": 2000.0
+  }
+ },
+ "pnl_reason": null,
+ "problems": [],
+ "reporting_currency": "CNY",
+ "scope": "rebalanceable",
+ "start": {
+  "as_of": "2026-11-13",
+  "recorded_at": "2026-11-13T09:00:00+00:00",
+  "snapshot_date": "2026-11-12",
+  "started_by": "owner",
+  "sync_audit_id": null,
+  "sync_id": 1,
+  "usd_cny": 6.7
+ },
+ "start_rule": "previous_day"
+}

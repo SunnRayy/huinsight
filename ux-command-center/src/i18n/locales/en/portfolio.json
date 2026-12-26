@@ -1,0 +1,325 @@
+{
+  "dashboard": {
+    "hero": {
+      "netWorth": "NET WORTH",
+      "days30": "30D",
+      "ytd": "YTD",
+      "xirr": "XIRR · INVESTMENT ACCOUNTS",
+      "drilldownXirr": "Inspect XIRR breakdown",
+      "notAvailable": "N/A",
+      "vsLastMonth": "VS LAST MONTH",
+      "change": "CHANGE",
+      "since": "SINCE",
+      "cashBuffer": "EMERGENCY FUND",
+      "cashTargetLine": "{{pct}}% of a {{target}}-month target",
+      "cashTargetOnly": "{{target}}-month target",
+      "marketStatus": "MARKET STATUS",
+      "detailsLink": "Details →",
+      "signals": "SIGNALS",
+      "redCount": "{{count}} red",
+      "allClear": "All clear",
+      "totalCount": "/ {{count}} total",
+      "noData": "No data",
+      "fallback": "fallback",
+      "cached": "cached",
+      "live": "live",
+      "usdCnyLabel": "USD/CNY {{rate}}",
+      "vsSince": "VS {{date}}",
+      "pricesUnpriced": "Prices not refreshed — {{pct}}% of market holdings are at the prices in your source files, so this total and its change are not market moves.",
+      "pricesStale": "Prices last refreshed {{date}} — this total may not reflect the market today.",
+      "monthsOfSpending": "mo of spending",
+      "verdicts": {
+        "Favorable": "Favorable",
+        "Neutral": "Neutral",
+        "Cautious": "Cautious",
+        "Risk-Off": "Risk-Off"
+      },
+      "fxStrip": {
+        "pair": "USD/CNY",
+        "unavailable": "USD/CNY —",
+        "asOf": "as of {{date}}",
+        "live": "live",
+        "official": "official",
+        "chips": {
+          "1m": "1M",
+          "ytd": "YTD",
+          "1y": "1Y"
+        },
+        "requestFailed": "The rate request failed.",
+        "reasons": {
+          "no_rate_stored": "No USD/CNY rate is stored."
+        }
+      },
+      "currencyEffect": {
+        "title": "CURRENCY EFFECT",
+        "ytd": "YTD",
+        "rate": "RATE",
+        "loading": "Loading…",
+        "detailsLink": "Details →"
+      }
+    },
+    "decisionsLink": "Decisions →",
+    "lessonsLink": "Lessons →",
+    "actionCenter": {
+      "title": "Action Center",
+      "openMonthlyCheck": "Monthly Check →",
+      "noActiveFlags": "No active flags",
+      "partial": "Some checks could not run, so this list may be incomplete.",
+      "byDesignCount_one": "{{count}} by-design deviation noted",
+      "byDesignCount_other": "{{count}} by-design deviations noted"
+    },
+    "movers": {
+      "title": "Top Movers",
+      "failedToLoad": "Failed to load movers",
+      "noData": "No movers data",
+      "colAsset": "ASSET",
+      "colSubClass": "SUB-CLASS",
+      "colTopClass": "CLASS",
+      "colPnl": "P&L",
+      "tabs": {
+        "7D": "7D",
+        "30D": "30D",
+        "3M": "3M",
+        "6M": "6M",
+        "12M": "12M",
+        "ALL": "ALL"
+      }
+    },
+    "intelligence": {
+      "title": "Intelligence",
+      "noInsights": "No recent insights"
+    },
+    "recentActivity": {
+      "title": "Recent Activity",
+      "subtitle": "latest decisions & events",
+      "viewAll": "View all →",
+      "noActivity": "No recent activity",
+      "tradeTitle": "{{action}} {{asset}}",
+      "actions": {
+        "buy": "Bought",
+        "sell": "Sold"
+      }
+    },
+    "allocation": {
+      "title": "Asset Allocation",
+      "summary": "{{count}} {{unit}} · drift vs target",
+      "classesUnit": "classes",
+      "subClassesUnit": "sub-classes",
+      "topClass": "Top-class",
+      "subClass": "Sub-class",
+      "openCompass": "Open Compass →",
+      "total": "TOTAL",
+      "legendTarget": "Target",
+      "legendCurrent": "Current",
+      "tolerance": "tolerance ±5.0%"
+    },
+    "netWorthTrend": {
+      "title": "Net Worth Trend",
+      "monthRolling": "{{count}}-month rolling",
+      "noHistory": "No performance history available",
+      "unknownMonths": "{{count}} month(s) unknown in {{currency}}",
+      "gainLabel": "{{count}}-MONTH CHANGE",
+      "peak": "PEAK",
+      "trough": "TROUGH",
+      "volatility": "VOLATILITY",
+      "annualizedSigma": "annualized σ",
+      "periods": {
+        "1Y": "1Y",
+        "2Y": "2Y",
+        "5Y": "5Y",
+        "ALL": "ALL"
+      }
+    },
+    "tags": {
+      "drift": "Drift",
+      "loss_review": "Loss review",
+      "valuation_review": "Valuation review",
+      "obligation": "Reminder",
+      "thesis_review": "Thesis review",
+      "exemption": "Exemption",
+      "strategy": "Strategy",
+      "verification": "Verification",
+      "trading": "Trading",
+      "data": "Data",
+      "high": "High",
+      "medium": "Medium",
+      "low": "Low",
+      "trade": "Trade",
+      "insight": "Insight"
+    },
+    "cardLoadFailed": "Could not be loaded. Please refresh."
+  },
+  "wealthOS": {
+    "xirrScopeAccounts": "Investment accounts",
+    "xirrScopeWithFixed": "Investment accounts + fixed assets",
+    "xirrAccountsOnly": "Investment accounts only",
+    "xirrFixedBasis": "House at its entered cost; insurance adds no gain or loss. Mortgage interest and insurance premiums are not counted.",
+    "xirrFixedUnknown": "The house's cost or value is not recorded, so this return is unknown.",
+    "asOf": "As of",
+    "loading": "Loading portfolio data...",
+    "title": "Lifetime Asset Performance",
+    "comingSoon": "Coming soon",
+    "hideTable": "Hide Table",
+    "filter": "Filter",
+    "exportAiContext": "Export AI Context",
+    "totalLifetimeGain": "Total Lifetime Gain",
+    "remainingCostBasis": "Remaining position cost",
+    "costRatioScope": "Active rows use remaining position cost; closed rows use recorded purchase cost. This P&L ratio does not account for time or cash-flow timing. Missing cost is shown as unavailable.",
+    "combinedRealized": "Combined realized & unrealized",
+    "annualizedReturn": "Annualized Return (XIRR)",
+    "notAvailable": "N/A",
+    "requiresFullHistory": "Requires full transaction history",
+    "overallPerformance": "Investment-account XIRR",
+    "activeAssets": "Active Assets",
+    "currentHoldingDistribution": "Current holding distribution",
+    "columns": {
+      "assetName": "Asset Name",
+      "assetClass": "Asset Class",
+      "holdingPeriod": "Holding Period",
+      "status": "Status",
+      "totalInvested": "Recorded cost",
+      "currentValue": "Current Value",
+      "profitLoss": "Profit/Loss",
+      "unrealizedCurrentLots": "Unrealized (current lots)",
+      "returnLifetime": "P&L / recorded cost (not annualized)",
+      "currencyEffect": "Currency effect",
+      "totalInclFx": "Total incl. currency"
+    },
+    "reviewDue": "Review due",
+    "openValueTrapReview": "Open value-trap review",
+    "costBasisUnknown": "Cost basis unknown — not recorded in the source",
+    "logPnl": {
+      "staleTitle": "The balance has moved since you entered this — the cost may be out of date",
+      "freshTitle": "You entered this figure — click to edit",
+      "loggedStale": "Logged · check",
+      "logged": "Logged",
+      "noLedgerTitle": "No broker or fund ledger covers this asset — log what you know",
+      "logPnl": "Log P&L"
+    },
+    "logPnlDialog": {
+      "ariaLabel": "Log profit and loss",
+      "editTitle": "Edit logged P&L",
+      "intro": "This asset has no cost and no transactions in any source, so its profit is unknown and shows as “—”. Enter what you know — both fields are optional, and amounts are in <strong>CNY</strong>.",
+      "costLabel": "Cost — what you put in",
+      "costPlaceholder": "e.g. 185000",
+      "unrealizedHint": "Gives an unrealized figure: current value − cost.",
+      "cashEquivalentHint": "Stored for reference only — this is a cash-equivalent holding, so it has no price basis and no unrealized gain.",
+      "profitLabel": "Profit earned to date",
+      "profitPlaceholder": "e.g. 4200",
+      "profitHint": "A cumulative total, so it counts toward lifetime P&L only — monthly and yearly views leave it out, because one running total cannot say what a single month earned.",
+      "asOfLabel": "As of (optional)",
+      "noteLabel": "Note (optional)",
+      "notePlaceholder": "e.g. Q3 coupon",
+      "staleWarning": "This holding was worth <strong1>¥{{marketValueAtLog}}</strong1> when you last entered these figures, and is now <strong2>¥{{currentMarketValue}}</strong2> ({{sign}}{{pct}}%). If you added money or took some out, update the cost to match — otherwise the difference is being counted as profit or loss.",
+      "supersededWarning": "This asset now has transactions from a broker/fund source, so the real ledger takes over and this entry is being ignored. Clearing it is safe.",
+      "supersededByFlowsWarning": "Superseded by cash flows — dated cash flows are active for this asset, so this legacy cumulative entry is no longer used for P&L.",
+      "tabCashFlows": "Cash Flows",
+      "tabLegacy": "Legacy Cumulative (V86)",
+      "modalTitle": "Cash Flows & P&L",
+      "close": "Close",
+      "errorNotNumbers": "Amounts must be numbers (or left blank).",
+      "errorNeitherFigure": "Enter a cost, a profit, or both. To remove the entry, use Clear.",
+      "errorSaveFailed": "Unable to save.",
+      "errorClearFailed": "Unable to clear.",
+      "clear": "Clear",
+      "cancel": "Cancel",
+      "saving": "Saving…",
+      "save": "Save"
+    },
+    "illiquidTitle": "Illiquid / Non-rebalanceable",
+    "errors": {
+      "assetsLoad": "Unable to load portfolio assets. The server returned an error.",
+      "load": "Unable to load WealthOS data.",
+      "summaryLoad": "The totals could not be loaded. The asset list below is not affected.",
+      "manualLoad": "Your logged P&L entries could not be loaded, so editing them is off. Refresh to try again."
+    },
+    "showFxColumns": "Show currency effect",
+    "drilldownTrigger": "Inspect breakdown"
+  },
+  "sinceLastSync": {
+    "title": "Since Last Sync",
+    "agent": "Agent",
+    "agentTitle": "The later sync was started by a coding agent, not from this app",
+    "loadError": "Could not load what changed since the last sync. {{message}}",
+    "previousRun": "Compared with the run before: no sync on an earlier day.",
+    "causes": {
+      "market": "Market",
+      "currency": "Currency",
+      "trades": "Trades and money moved",
+      "balances": "Balances",
+      "constant_value": "Insurance value updated"
+    },
+    "newMoney": "(of which {{amount}} new money)",
+    "insuranceNotRecorded": "(insurance value not recorded at the earlier sync)",
+    "gap": "Not explained by the causes: {{amount}}",
+    "newAssets": "New",
+    "removedAssets": "Removed",
+    "reclassified": "Reclassified",
+    "classesNotRecorded": "not recorded at the earlier sync",
+    "valuationBasis": "Dashboard net worth {{recorded}} (workbook rates and accounts outside the split: {{basis}})",
+    "qdiiNote_one": "{{count}} QDII fund: its currency is not split, it stays inside Market.",
+    "qdiiNote_other": "{{count}} QDII funds: their currency is not split, it stays inside Market.",
+    "unknownAssets_one": "{{count}} asset without a value at one of the syncs is not split.",
+    "unknownAssets_other": "{{count}} assets without a value at one of the syncs are not split.",
+    "yearsLine": "{{before}} → {{after}} years",
+    "steps": {
+      "net_worth": "Net worth",
+      "contribution": "Contribution",
+      "return": "Return",
+      "target": "Target"
+    },
+    "stepOrder": "Each input changed in this order; another order gives other steps with the same total.",
+    "contributionState": "Contribution: {{before}} → {{after}}",
+    "contributionStatus": {
+      "available": "measured",
+      "assumed": "assumed 0",
+      "unavailable": "unavailable"
+    },
+    "evaluatedIn": "Evaluated in {{currency}}",
+    "byAsset": "By asset ({{count}})",
+    "col": {
+      "asset": "Asset",
+      "change": "Change",
+      "other": "Balances / insurance"
+    },
+    "status": {
+      "new": "new",
+      "removed": "removed",
+      "traded": "bought and sold"
+    },
+    "showAll": "Show all {{count}}",
+    "showFewer": "Show fewer",
+    "reasons": {
+      "no_previous_sync_snapshot": "Needs two syncs with a snapshot. It appears after the next sync.",
+      "forecast_not_recorded": "The forecast is recorded from this version on; it appears after two more syncs.",
+      "evaluation_currency_changed": "The goal currency changed between the syncs, so the years are not compared.",
+      "stored_cny_only": "P&L is stored in CNY only; switch to CNY to see its change."
+    },
+    "yearsUnreachable": "{{before}} → {{after}} years (target not reached on these inputs)",
+    "notReached": "not reached",
+    "stepUnreachable": "not reached",
+    "subtitle": "Net worth, P&L and forecast between the last two syncs",
+    "loading": "Loading…",
+    "statusReconciled": "Reconciled",
+    "statusGap": "Gap",
+    "scope": {
+      "rebalanceable": "Rebalanceable",
+      "all_assets": "All assets"
+    },
+    "kpi": {
+      "netWorth": "Net worth Δ",
+      "netWorthSub": "{{pct}} · now {{after}}",
+      "pnl": "P&L Δ",
+      "pnlSub": "Lifetime P&L, realized and unrealized",
+      "forecast": "Forecast Δ",
+      "years": "{{value}} yrs",
+      "notShown": "CNY only",
+      "notRecorded": "Not recorded yet"
+    },
+    "valuationTip": "How this ties to the Dashboard net worth",
+    "forecastTip": "How the forecast steps are read",
+    "qdiiTip": "QDII funds",
+    "causesTitle": "Causes",
+    "none": "none"
+  }
+}

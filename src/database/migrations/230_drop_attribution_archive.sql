@@ -1,0 +1,12 @@
+-- V230: drop attribution_monthly_archive_v1, the fixed copy of Monthly Attribution that V214 kept from before the
+-- currency split (BACKLOG P9 (1), fx-effect.md A7: "kept until release 0.5.0, then dropped by a migration with
+-- The owner's OK"; the owner's OK 12-18). Nothing reads the table; the code checks only schema_version 214, which stays.
+-- Gated in connector.py: runs only once the one-time recompute the copy guarded has run (sync_state flag
+-- dcy_attribution_recomputed_v1). A DB that has not recomputed yet (a fresh one, or one upgrading from before
+-- 0.5.0) keeps its copy and is asked again at the next start.
+-- Retention (AGENTS.md Rule 25): this is the retention step; nothing is kept.
+-- Reversal: not from this DB. Restore the named cloud snapshot taken before the release (pre-v059-v230-drop)
+-- with scripts/maint_db.py --restore-cloud-backup NAME --to PATH, ATTACH it as snap and run
+-- CREATE TABLE attribution_monthly_archive_v1 AS SELECT * FROM snap.attribution_monthly_archive_v1.
+-- Keep the schema_version row 230: deleting it while the recompute flag is set would drop the table again.
+DROP TABLE IF EXISTS attribution_monthly_archive_v1;

@@ -1,0 +1,549 @@
+{
+ "as_of": "2026-11-20",
+ "checklist_summary": {
+  "anchors_alert_count": 0,
+  "blocker_reasons": [
+   "sources_unknown",
+   "valuation_gate_incomplete"
+  ],
+  "data_ready": false,
+  "deadlines_due_soon_count": 0,
+  "deadlines_overdue_count": 0,
+  "decisions_required_count": 0,
+  "exemptions_expired_count": 0,
+  "has_blockers": true,
+  "month_end_overdue": false,
+  "month_end_state": "in_progress",
+  "month_end_waiting_incomplete": false,
+  "overall_status": "blocked_data",
+  "partial": false,
+  "ratio_actions_count": 1,
+  "ratio_exception_count": 1,
+  "stale_sources_count": 0,
+  "theses_due_count": 0,
+  "unexempted_drifting_count": 4,
+  "unknown_sources_count": 5,
+  "valuation_incomplete_count": 6,
+  "valuation_not_assessed_count": 3,
+  "valuation_recheck_count": 0,
+  "valuation_vetoed_count": 0
+ },
+ "currency_meta": {
+  "fx_basis": "stored",
+  "fx_pair": "USDCNY",
+  "fx_source": "live:yfinance",
+  "reason": null,
+  "requested": "CNY",
+  "requested_from": "default"
+ },
+ "decisions_queue": {
+  "awaiting_verdict": {
+   "counts": {
+    "awaiting_verdict": 0,
+    "due_for_verdict": 0,
+    "due_not_verifiable": 0
+   },
+   "items": [],
+   "truncated": false
+  },
+  "links": {
+   "awaiting_verdict": "/advisor/decisions?tab=awaiting-verdict",
+   "loss_reviews": "/advisor/reviews?tab=loss-reviews",
+   "valuation_reviews": "/advisor/reviews?tab=valuation-reviews"
+  },
+  "loss_reviews": {
+   "counts": {
+    "due_for_recheck": 0,
+    "open": 0,
+    "overdue": 0
+   },
+   "items": []
+  },
+  "overvalued": {
+   "counts": {
+    "due_for_recheck": 0,
+    "needs_decision": 0,
+    "not_assessed": 3,
+    "resolved": 0,
+    "ruled_active": 0,
+    "unruled_high": 0
+   },
+   "items": []
+  }
+ },
+ "failed_sections": [],
+ "fx_as_of": "2026-11-20",
+ "fx_rate": 6.6,
+ "intake_and_freshness": {
+  "coverage": {
+   "blockers_count": 0,
+   "coverage_end": "2026-11-20",
+   "current_month_item": {
+    "end": "2026-11-30",
+    "month": "2026-11",
+    "state": "in_progress"
+   },
+   "frozen_end": "2026-11-20",
+   "in_progress": true,
+   "next_month": "2026-11-01",
+   "queued_open_count": 0
+  },
+  "latest_intake_run": null,
+  "links": {
+   "data_sources": "/data-sources#month-end",
+   "intake": "/import"
+  },
+  "sources_summary": {
+   "aging": 0,
+   "exempt": 0,
+   "fresh": 2,
+   "stale": 0,
+   "stale_sources": [],
+   "total_enabled": 7,
+   "unknown": 5,
+   "unknown_sources": [
+    {
+     "reader_key": "financial_summary",
+     "threshold_days": 46,
+     "web_managed": false
+    },
+    {
+     "reader_key": "gold",
+     "threshold_days": 46,
+     "web_managed": false
+    },
+    {
+     "reader_key": "ibkr",
+     "threshold_days": 46,
+     "web_managed": false
+    },
+    {
+     "reader_key": "insurance",
+     "threshold_days": 365,
+     "web_managed": false
+    },
+    {
+     "reader_key": "rsu",
+     "threshold_days": 46,
+     "web_managed": false
+    }
+   ]
+  }
+ },
+ "ratio_management": {
+  "allocation_summary": {
+   "by_design_deviations": [],
+   "drifting_count": 4,
+   "exempted_drifting_count": 0,
+   "risk_profile_name": "Balanced",
+   "unexempted_drifting_classes": [
+    {
+     "actual_pct": 0.0,
+     "class_name": "Commodity",
+     "class_name_cn": "商品",
+     "drift_pct": -10.0,
+     "status": "under",
+     "target_pct": 10.0
+    },
+    {
+     "actual_pct": 0.0,
+     "class_name": "Fixed Income",
+     "class_name_cn": "固定收益",
+     "drift_pct": -20.0,
+     "status": "under",
+     "target_pct": 20.0
+    },
+    {
+     "actual_pct": 39.94,
+     "class_name": "Cash",
+     "class_name_cn": "现金",
+     "drift_pct": 29.94,
+     "status": "over",
+     "target_pct": 10.0
+    },
+    {
+     "actual_pct": 60.06,
+     "class_name": "Equity",
+     "class_name_cn": "股票",
+     "drift_pct": 5.06,
+     "status": "over",
+     "target_pct": 55.0
+    }
+   ]
+  },
+  "links": {
+   "alignment": "/advisor/strategy?tab=alignment",
+   "compass": "/compass",
+   "settings": "/settings"
+  },
+  "status": {
+   "as_of_date": "2026-11-20",
+   "denominator": {
+    "basis": "net_of_emergency_fund",
+    "effective_denominator": 100000.0,
+    "effective_denominator_reason": null,
+    "emergency_fund_amount": 41700.0,
+    "emergency_fund_fixed_amount": 41700.0,
+    "emergency_fund_fixed_currency": "CNY",
+    "emergency_fund_linked_asset_ids": [],
+    "emergency_fund_notes": null,
+    "emergency_fund_reason": null,
+    "emergency_fund_status": "configured",
+    "emergency_fund_unmatched_asset_ids": [],
+    "investable_net_worth": 141700.0,
+    "investable_net_worth_reason": null,
+    "mode": "fixed_amount",
+    "total_net_worth": 441700.0,
+    "total_net_worth_reason": null
+   },
+   "excludes_pending_trades": true,
+   "groups": [
+    {
+     "action_amount": 8500.0,
+     "action_direction": "reduce",
+     "action_reason": null,
+     "action_target_pct": 4.0,
+     "buy_below_pct": 2.0,
+     "current_pct": 12.5,
+     "current_pct_reason": null,
+     "drift_from_target_pct": 9.5,
+     "exception_high_pct": 6.5,
+     "exception_low_pct": 1.0,
+     "excluded_emergency_fund_asset_ids": [],
+     "excluded_non_rebalanceable_asset_ids": [],
+     "funding_source_note": null,
+     "group_key": "alt_sleeve",
+     "group_value": 12500.0,
+     "group_value_reason": null,
+     "invalid_match_references": [],
+     "match_asset_ids": [],
+     "match_classes": [
+      "CN Equity"
+     ],
+     "matched_assets": [
+      {
+       "asset_class": "CN Equity",
+       "asset_id": "CN_FUND_1",
+       "asset_name": "CN_FUND_1",
+       "market_value": 12500.0,
+       "market_value_reason": null,
+       "share_pct": 12.5,
+       "snapshot_date": "2026-11-20"
+      }
+     ],
+     "name": "Alt Sleeve",
+     "name_cn": null,
+     "notes": null,
+     "oldest_snapshot_date": "2026-11-20",
+     "raw_action_amount": 8500.0,
+     "requires_exception_review": true,
+     "rounding_step": 100.0,
+     "sell_above_pct": 4.0,
+     "status": "exception_high",
+     "status_reason": null,
+     "target_pct": 3.0
+    },
+    {
+     "action_amount": null,
+     "action_direction": "none",
+     "action_reason": null,
+     "action_target_pct": null,
+     "buy_below_pct": 6.0,
+     "current_pct": 6.6,
+     "current_pct_reason": null,
+     "drift_from_target_pct": -0.4,
+     "exception_high_pct": 11.0,
+     "exception_low_pct": 4.0,
+     "excluded_emergency_fund_asset_ids": [],
+     "excluded_non_rebalanceable_asset_ids": [],
+     "funding_source_note": null,
+     "group_key": "metal_basket",
+     "group_value": 6600.0,
+     "group_value_reason": null,
+     "invalid_match_references": [],
+     "match_asset_ids": [
+      "CASH_USD"
+     ],
+     "match_classes": [],
+     "matched_assets": [
+      {
+       "asset_class": "Cash Checking",
+       "asset_id": "CASH_USD",
+       "asset_name": "CASH_USD",
+       "market_value": 6600.0,
+       "market_value_reason": null,
+       "share_pct": 6.6,
+       "snapshot_date": "2026-11-20"
+      }
+     ],
+     "name": "Metal Basket",
+     "name_cn": null,
+     "notes": null,
+     "oldest_snapshot_date": "2026-11-20",
+     "raw_action_amount": null,
+     "requires_exception_review": false,
+     "rounding_step": 100.0,
+     "sell_above_pct": 8.0,
+     "status": "hold",
+     "status_reason": null,
+     "target_pct": 7.0
+    }
+   ],
+   "oldest_snapshot_date": "2026-11-20",
+   "overlap_warnings": []
+  }
+ },
+ "reporting_currency": "CNY",
+ "valuation": {
+  "anchors": [],
+  "d1": {
+   "csi": [
+    {
+     "auto": null,
+     "code": "000016",
+     "dca_multiplier": null,
+     "dca_reason": "no_usable_value",
+     "in_use": null,
+     "is_manual": false,
+     "last_attempt": {
+      "attempted_at": null,
+      "error_code": null,
+      "status": "never"
+     },
+     "manual": null,
+     "max_age_days": 14,
+     "name": "SSE 50",
+     "name_cn": "上证50",
+     "needs_recheck": false,
+     "not_in_use_reason": "no_value",
+     "recheck_reasons": [],
+     "series_key": "csi_000016",
+     "veto_gate": "incomplete"
+    },
+    {
+     "auto": null,
+     "code": "000300",
+     "dca_multiplier": null,
+     "dca_reason": "no_usable_value",
+     "in_use": null,
+     "is_manual": false,
+     "last_attempt": {
+      "attempted_at": null,
+      "error_code": null,
+      "status": "never"
+     },
+     "manual": null,
+     "max_age_days": 14,
+     "name": "CSI 300",
+     "name_cn": "沪深300",
+     "needs_recheck": false,
+     "not_in_use_reason": "no_value",
+     "recheck_reasons": [],
+     "series_key": "csi_000300",
+     "veto_gate": "incomplete"
+    },
+    {
+     "auto": null,
+     "code": "000510",
+     "dca_multiplier": null,
+     "dca_reason": "no_usable_value",
+     "in_use": null,
+     "is_manual": false,
+     "last_attempt": {
+      "attempted_at": null,
+      "error_code": null,
+      "status": "never"
+     },
+     "manual": null,
+     "max_age_days": 14,
+     "name": "CSI A500",
+     "name_cn": "中证A500",
+     "needs_recheck": false,
+     "not_in_use_reason": "no_value",
+     "recheck_reasons": [],
+     "series_key": "csi_000510",
+     "veto_gate": "incomplete"
+    },
+    {
+     "auto": null,
+     "code": "000905",
+     "dca_multiplier": null,
+     "dca_reason": "no_usable_value",
+     "in_use": null,
+     "is_manual": false,
+     "last_attempt": {
+      "attempted_at": null,
+      "error_code": null,
+      "status": "never"
+     },
+     "manual": null,
+     "max_age_days": 14,
+     "name": "CSI 500",
+     "name_cn": "中证500",
+     "needs_recheck": false,
+     "not_in_use_reason": "no_value",
+     "recheck_reasons": [],
+     "series_key": "csi_000905",
+     "veto_gate": "incomplete"
+    },
+    {
+     "auto": null,
+     "code": "931139",
+     "dca_multiplier": null,
+     "dca_reason": "no_usable_value",
+     "in_use": null,
+     "is_manual": false,
+     "last_attempt": {
+      "attempted_at": null,
+      "error_code": null,
+      "status": "never"
+     },
+     "manual": null,
+     "max_age_days": 14,
+     "name": "CSI Consumer 50",
+     "name_cn": "中证消费50",
+     "needs_recheck": false,
+     "not_in_use_reason": "no_value",
+     "recheck_reasons": [],
+     "series_key": "csi_931139",
+     "veto_gate": "incomplete"
+    }
+   ],
+   "evaluated_for": "2026-11-20",
+   "hsi": {
+    "dca_pause": null,
+    "sources": [
+     {
+      "at_or_above_veto_line": null,
+      "auto": null,
+      "code": "HSI",
+      "in_use": null,
+      "is_manual": false,
+      "last_attempt": {
+       "attempted_at": null,
+       "error_code": null,
+       "status": "never"
+      },
+      "manual": null,
+      "max_age_days": 14,
+      "name": "Hang Seng Index",
+      "name_cn": "恒生指数",
+      "needs_recheck": false,
+      "not_in_use_reason": "no_value",
+      "recheck_reasons": [],
+      "series_key": "hsi_danjuan"
+     },
+     {
+      "at_or_above_veto_line": null,
+      "auto": null,
+      "code": "HSI",
+      "in_use": null,
+      "is_manual": false,
+      "last_attempt": {
+       "attempted_at": null,
+       "error_code": null,
+       "status": "never"
+      },
+      "manual": null,
+      "max_age_days": 14,
+      "name": "Hang Seng Index",
+      "name_cn": "恒生指数",
+      "needs_recheck": false,
+      "not_in_use_reason": "no_value",
+      "recheck_reasons": [],
+      "series_key": "hsi_official"
+     }
+    ],
+    "uses_manual": false,
+    "veto_gate": "incomplete"
+   },
+   "method": {
+    "dca_ladder": [
+     {
+      "max": null,
+      "max_inclusive": false,
+      "min": null,
+      "min_inclusive": false,
+      "multiplier": 1.0
+     }
+    ],
+    "dca_pause_rule": {
+     "line": 75,
+     "paused_when": "gt",
+     "sources_required": 2
+    },
+    "decision_lines": [
+     25,
+     50,
+     75
+    ],
+    "near_pp": 0.1,
+    "percentile_rule": "le",
+    "short_history_years": 9.9,
+    "veto_rules": {
+     "csi": {
+      "line": 75,
+      "sources_required": 1,
+      "vetoed_when": "gt"
+     },
+     "hsi": {
+      "line": 75,
+      "sources_required": 2,
+      "vetoed_when": "gte"
+     }
+    },
+    "window_years": 10
+   }
+  },
+  "links": {
+   "valuation": "/valuation"
+  }
+ },
+ "watchers": {
+  "active_earmarks": [],
+  "due_theses": [],
+  "earmarks_reconciliation": {
+   "active_earmarks_count": 0,
+   "active_earmarks_reason": null,
+   "active_earmarks_total": 0.0,
+   "emergency_fund_amount": 41700.0,
+   "emergency_fund_in_liquid": 41700.0,
+   "emergency_fund_in_liquid_reason": null,
+   "emergency_fund_linked_asset_ids": [],
+   "emergency_fund_mode": "fixed_amount",
+   "emergency_fund_non_liquid_asset_ids": [],
+   "emergency_fund_reason": null,
+   "emergency_fund_source": "ratio_management_1b",
+   "emergency_fund_status": "configured",
+   "liquid_cash_reason": null,
+   "liquid_cash_total": 56600.0,
+   "liquid_earmarks_reason": null,
+   "liquid_earmarks_total": 0.0,
+   "non_liquid_earmarks_reason": null,
+   "non_liquid_earmarks_total": 0.0,
+   "over_allocated_assets": [],
+   "overlap_warnings": [],
+   "unencumbered_cash": 14900.0,
+   "unencumbered_cash_reason": null
+  },
+  "expired_exemptions_count": 0,
+  "links": {
+   "watch_desk": "/advisor/strategy?tab=watch-desk"
+  },
+  "obligations_summary": {
+   "active": 0,
+   "completed": 0,
+   "due_soon": 0,
+   "overdue": 0,
+   "snoozed": 0
+  },
+  "theses_summary": {
+   "anchor_invalidated_count": 0,
+   "held_rebalanceable_non_cash_total": 2,
+   "held_with_thesis": 0,
+   "review_due_count": 0,
+   "total_active": 0
+  },
+  "urgent_obligations": []
+ }
+}

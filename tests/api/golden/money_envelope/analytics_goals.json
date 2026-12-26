@@ -1,0 +1,20 @@
+[
+ {
+  "created_at": "2026-11-20 09:30:00",
+  "current_amount": 0.0,
+  "goal_type": "retirement",
+  "id": 1,
+  "live": {
+   "current_amount": 141700.0,
+   "monthly_contribution": null,
+   "run_rate_status": "no contribution data available"
+  },
+  "monthly_contribution": 0.0,
+  "months_remaining": 110,
+  "name": "Persona goal",
+  "notes": null,
+  "status": "active",
+  "target_amount": 500000.0,
+  "target_date": "2036-01-01"
+ }
+]

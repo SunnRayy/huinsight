@@ -1,0 +1,47 @@
+# Currency exposure (docs/api-specs/native-values.md A4, fx-effect.md A10). Synthetic persona.
+# Column names below are those of the public demo workbook (tools/demo_data/generate.py ->
+# Financial_Summary_new.xlsx, sheet 资产负债); each asset_id is the fs_column mapping of its
+# cny_column (src/database/mapping_seeds.py). Copy to config/fx_exposure.yaml and use your own
+# workbook column names. Every column must appear in the workbook's balance-sheet payload and
+# every asset_id must be the mapping of its cny_column; anything else is reported as a problem.
+version: 1
+accounts:
+  us_brokers:          # exact method: holdings, dated money in and out
+    currency: USD
+    holdings_sources: [Schwab_CSV, Broker_IBKR, Consolidated]
+    flow_sources: [Schwab, IBKR]
+    month_end_native_columns: [投资资产_股票基金_美股基金_USD]
+    cash_asset_id: CASH_USD
+  rsu:
+    currency: USD
+    holdings_sources: [RSU_Excel]
+    flow_sources: [RSU]
+    month_end_native_columns: [投资资产_公司RSU_Amazon Stock_USD]
+  usd_deposits:        # estimate method: monthly balances only
+    currency: USD
+    assets:
+      - {asset_id: CASH_Deposit_BOC_USD, cny_column: 美元存款_中行, native_column: 美元存款_中行_USD}
+      - {asset_id: CASH_Deposit_Chase_USD, cny_column: 美元存款_Chase, native_column: 美元存款_Chase_USD}
+      - {asset_id: CASH_Deposit_Discover_USD, cny_column: 美元存款_Discover/Citi, native_column: 美元存款_Discover/Citi_USD}
+cny_accounts:          # exposure for a USD reader (fx-effect.md A10); currency CNY
+  cn_funds:            # exact: fund platform month ends, dated platform money in and out
+    holdings_sources: [CN_Fund_Excel]
+    flow_sources: [TTFund]
+    month_end_native_columns: [投资资产_股票基金_A股基金]
+    subtract_not_included: true        # QDII funds inside the platform are taken out (A10.4)
+  gold:
+    holdings_sources: [Gold_Excel]
+    flow_sources: [Gold]
+    month_end_native_columns: [投资资产_黄金_纸黄金(元)]
+  cny_balances:        # estimate: monthly balances only; native column = the CNY column
+    assets:
+      - {asset_id: CASH_Deposit_BOC_CNY, cny_column: RMB存款_中行}
+      - {asset_id: Wealth_CMB, cny_column: 投资资产_银行理财_招行}
+  insurance:           # estimate: the policy's latest reader value, held constant over the period (A10.14)
+    holdings_sources: [Insurance_Excel]
+    value: latest_constant             # not a workbook column: the policy's own value is the source
+not_included:          # CNY funds holding foreign assets (QDII): shown, never split
+  sub_classes: [US Equity, HK ETF]
+  holdings_sources: [CN_Fund_Excel]
+workbook_rate_columns: {USD: USD Rate}
+workbook_rate_tolerance_pct: 0.5

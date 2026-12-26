@@ -1,0 +1,3 @@
+# Temporary allowlist for verify.sh check [l] (scripts/check_live_rate_calls.py).
+# One file per line, marked "# WS-5r". Empty since WS-5r part 2: every request and job path
+# uses the stored "today" rate (money-conversion-layer.md A5). Do not add entries.
